@@ -86,6 +86,9 @@ CLIENT = {
     )
 }
 
+ALWAYS_EAT = Path("kubejs/startup_scripts/expedition/AlwaysEat.js")
+SHARED[ALWAYS_EAT] = ROOT / "current/client" / ALWAYS_EAT
+
 FOUNDRY_BIODIESEL_FUEL = Path("kubejs/data/expedition/recipe/tconstruct/fuel/biodiesel.json")
 SHARED[FOUNDRY_BIODIESEL_FUEL] = ROOT / "current/server" / FOUNDRY_BIODIESEL_FUEL
 

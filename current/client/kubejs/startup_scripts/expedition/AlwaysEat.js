@@ -1,16 +1,17 @@
 // priority: -200
-// Full client and server restart required. Run after the pack's food modifications.
-// Copy existing properties explicitly: the callback overload resets food values.
-// Only remove the full-hunger limit.
-// Consumption, hunger, saturation, effects, containers and eat time remain native.
-const ExpeditionAlwaysEatFoodBuilder = Java.loadClass('dev.latvian.mods.kubejs.item.FoodBuilder')
+// Apply after the pack's other food changes and retain the original food values.
+const ExpeditionFoodComponent = Java.loadClass('net.minecraft.core.component.DataComponents').FOOD
+const ExpeditionFoodProperties = Java.loadClass('net.minecraft.world.food.FoodProperties')
+
 ItemEvents.modification(event => {
   let changed = 0
-  ForgeRegistries.ITEMS.getEntries().forEach(entry => {
-    let item = entry.getValue()
-    let food = item.getFoodProperties()
+  event.modify('*', modify => {
+    const food = modify.item().components().get(ExpeditionFoodComponent)
     if (food !== null && !food.canAlwaysEat()) {
-      event.modify(item, modify => modify.setFoodProperties(new ExpeditionAlwaysEatFoodBuilder(food).alwaysEdible().build()))
+      modify.setFood(new ExpeditionFoodProperties(
+        food.nutrition(), food.saturation(), true, food.eatSeconds(),
+        food.usingConvertsTo(), food.effects()
+      ))
       changed++
     }
   })
