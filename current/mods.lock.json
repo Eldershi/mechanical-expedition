@@ -1,5 +1,5 @@
 {
-  "version": "1.21.1-test.19",
+  "version": "1.21.1-test.20",
   "minecraft": "1.21.1",
   "neoforge": "21.1.267",
   "client": {
@@ -6982,13 +6982,6 @@
         "sha512": "647b35fe1e86a50a9070831648c4a156c07d436e74206d3e784a507263e8197cf09f455713a6c8f1e1ede521632dec8b60653f001ac40629db3b896e27255773"
       },
       {
-        "filename": "expedition-chunky-startup-guard-neoforge-1.0.0.jar",
-        "bytes": 1856,
-        "sha1": "dc747fcd01c79ade3032d2dabf3052592a974fe6",
-        "sha256": "0040cfea68a20683d1e7f443e68b708cd8e65a4c812be602f6daf3a704808970",
-        "sha512": "e23f1581f05a00494c05c3a2383b0f77d5d24f0f6e8dd67d197c9f0f113446eb81b3e2686cdc09d1d4b5090afe280e315d8dcbfb96c06faf63dd52ee5c09bf1f"
-      },
-      {
         "filename": "expedition-client-performance-neoforge-1.3.0.jar",
         "bytes": 10293,
         "sha1": "0eedac945bc1246f51338481cba8ed780f9fb175",
@@ -8441,6 +8434,75 @@
         "sha1": "608df709735eaa215ededfbfc2ae876f97ae4eff",
         "sha256": "5c3839fb593bee757ca29f1a22bf3b19ec4397989e7e6d5dd52efe4622a54719",
         "sha512": "fe47af51e6ae211318b048ffe503404e0b6cd682eab9871299885c2990b5401cac966e9dabf3bf176de7b9097382993498f965934ceeff97902b1d924d968f3e"
+      },
+      {
+        "filename": "the-illusioner-1.3.0-1.21.1-neoforge.jar",
+        "bytes": 16458124,
+        "sha1": "b78cedb474366d3ce567aac2bb76e6602a390ff4",
+        "sha256": "c33eb9024f490bd5cdc9a91af2de1bf3e4d8e1160f7854ef59c7aa1ad6bd4c25",
+        "sha512": "e95477d25a8c7cc484bfb8effbfb2d59eb01400091bccee09007e2f23d79751bd60b313b6e0be57681d98d861850fbfcc5a79ddfc6e0bd49399c57ea90d5e948",
+        "downloadUrl": "https://edge.forgecdn.net/files/9927/098/the-illusioner-1.3.0-1.21.1-neoforge.jar"
+      },
+      {
+        "filename": "the_beyond-1.0.1.jar",
+        "bytes": 13843490,
+        "sha1": "8b6dba68ae4cfb32e364daef3df4023ff56db495",
+        "sha256": "3f4e38f53163b8e278a3fb7f9a06701b34bbe190e8cac0a8000bafa751b8139e",
+        "sha512": "a5ef455761a877414763f791a4ffbbdddde22bf19bffa5f4c15a35fb4b151c788589453c630a626405aef85dfecb5c2abeb1fdac7e9f2673075b31aaacc1a6c6",
+        "downloadUrl": "https://cdn.modrinth.com/data/QFR0NFEH/versions/aBH0IbX3/the_beyond-1.0.1.jar"
+      },
+      {
+        "filename": "raidsenhanced-1.0.2-1.21.1.jar",
+        "bytes": 1042533,
+        "sha1": "c22960dc0786ddda5771f0a99fcdc1e2955c6f5d",
+        "sha256": "12311ddd5b66ee45bb64239dd6858f7e1554eb1c474515bfe483d498b5c13bcd",
+        "sha512": "b80abf667c5ced3980eca5405e40e34274015dd68a16617a1b2c80ad437cd0f9957d11065edafe94dc6a7acdd6ae84e6c56841ecc27c4bcdcc537557e962dcf8",
+        "downloadUrl": "https://edge.forgecdn.net/files/7676/063/raidsenhanced-1.0.2-1.21.1.jar"
+      },
+      {
+        "filename": "fdlib-1.0.9-1.21.1.jar",
+        "bytes": 973335,
+        "sha1": "03a171d170b22a04e67d2cc7894ddddd8489a295",
+        "sha256": "84c2ba547695abbe488533681714ee53bc4412c6983f305d2d9deaa3ada0a710",
+        "sha512": "ab4c1d46190ce96468930d7db8340a42bf8f1848df116ef5ac08454a95f09d624d22e169fd074291cac0b791d0cec1520a497a7791db62550bf399dc8324aa9b",
+        "downloadUrl": "https://edge.forgecdn.net/files/7844/741/fdlib-1.0.9-1.21.1.jar"
+      },
+      {
+        "filename": "expedition-beyond-compat-neoforge-1.0.0.jar",
+        "bytes": 8554,
+        "sha1": "5f9bcbc633588d291499b5eb1ba9f03b323dfd5f",
+        "sha256": "0b5b61929bfade0ebe75956dd1d478d47bf2f380015454400c3d11e365dfe1c6",
+        "sha512": "e7c4d7809fcf9ffe5ce3160f4e785d376dea90bdb3846423155a4fc46bfcb48fb39a470ab6d7e585f0b07fcc06c0fa465e652dec01e1bbb022a15467df48df4e"
+      },
+      {
+        "filename": "expedition-chunky-startup-guard-neoforge-1.0.1.jar",
+        "bytes": 1854,
+        "sha1": "38a30e992485a64583065d986804dd8867517a74",
+        "sha256": "990731b31d35e56644e9a29cf14a8713f37538a91e14bbefab753319f30cca2f",
+        "sha512": "50d3f10dcbed299b4d32cf49c6b56ef8a463968c30ee8f164a69825ff840f5b09310cbe5b1b769d72536ae2fbe5f9742c9f81b1f9b2b8b7418acedc1127254a5"
+      },
+      {
+        "filename": "expedition-raids-compat-neoforge-1.0.0.jar",
+        "bytes": 1954,
+        "sha1": "70ccc8582fa81e47949183b70519d341255ac6e6",
+        "sha256": "0fca91fcf815ddd4f377e2431ced5a2586c6d0b90e2483755cde6c6b7725ac27",
+        "sha512": "b692e9f0878a9d6aee972d134aa4287a4d276a218fad76f8f20f72e93777117f48e762391bc8db46c8e1021c4edaa0b265b36ffe51c538e68def53856a82b04b"
+      },
+      {
+        "filename": "Nullscape_1.21.x_v1.2.14.jar",
+        "bytes": 355748,
+        "sha1": "ae8e1cbd5de6cf6f450bb44cd69cd284dad690dd",
+        "sha256": "8749c6fdda659335e50116c18e012cdf8699b3789859c82559af2c6f425c93ae",
+        "sha512": "b35a9dfdc7180ca851aea378ee4687e18b3aae717c16870a7762afc67dc0c77598fb2c4a62cb12d6ed0eacf7c9166520e0a3e7dce20da09817065d27e62c8b44",
+        "downloadUrl": "https://cdn.modrinth.com/data/LPjGiSO4/versions/3fv8O3xX/Nullscape_1.21.x_v1.2.14.jar"
+      },
+      {
+        "filename": "YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar",
+        "bytes": 398130,
+        "sha1": "832f2c17425debe74a9f267f4136f1a0f0221d19",
+        "sha256": "8005f1ea798d09fc05dad07a21ed1f393a523a718197cdbd37b1ce6d9a17e4a4",
+        "sha512": "02923a1a97eb81ec13d69bdc6b7e8b36dfb9e6f1a98adfcf103707ec3afde35831ccd4b210e9b3a9c7662541c38ea593a3d94c12171b4072ea7feafa75c95f96",
+        "downloadUrl": "https://cdn.modrinth.com/data/2BwBOmBQ/versions/I52NZ1qK/YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar"
       }
     ]
   },
@@ -13663,13 +13725,6 @@
         "sha512": "135b4d91e4eedac6221e00bd094a5e89ec41454c1568d3eddf2bcaf754e96a82dc76c08dc4935dd061cda61cb1d00031d729690bf43761e46cd7595c08b8bb84"
       },
       {
-        "filename": "expedition-chunky-startup-guard-neoforge-1.0.0.jar",
-        "bytes": 1856,
-        "sha1": "dc747fcd01c79ade3032d2dabf3052592a974fe6",
-        "sha256": "0040cfea68a20683d1e7f443e68b708cd8e65a4c812be602f6daf3a704808970",
-        "sha512": "e23f1581f05a00494c05c3a2383b0f77d5d24f0f6e8dd67d197c9f0f113446eb81b3e2686cdc09d1d4b5090afe280e315d8dcbfb96c06faf63dd52ee5c09bf1f"
-      },
-      {
         "filename": "expedition-create-logistics-neoforge-1.0.0.jar",
         "bytes": 15386,
         "sha1": "ebb903042c6dec72e43a9fbff57bcd1605ec5ec0",
@@ -14928,6 +14983,63 @@
         "sha256": "36ee58475c46c56e76c199eebe48dc95aacaa1133512617dcc46053339c2fb5d",
         "sha512": "23c50dc3d75da96d87b065381e32a979528017f872d056bf1cb012e085122734ab218ea8af7b5570403d83c88ebfb53296969af47198fdb637058753d3974278",
         "downloadUrl": "https://cdn.modrinth.com/data/OnlVIpq5/versions/9vSFkDAr/zfastnoise-1.0.13%2B1.21.1%2Bneoforge.jar"
+      },
+      {
+        "filename": "the-illusioner-1.3.0-1.21.1-neoforge.jar",
+        "bytes": 16458124,
+        "sha1": "b78cedb474366d3ce567aac2bb76e6602a390ff4",
+        "sha256": "c33eb9024f490bd5cdc9a91af2de1bf3e4d8e1160f7854ef59c7aa1ad6bd4c25",
+        "sha512": "e95477d25a8c7cc484bfb8effbfb2d59eb01400091bccee09007e2f23d79751bd60b313b6e0be57681d98d861850fbfcc5a79ddfc6e0bd49399c57ea90d5e948",
+        "downloadUrl": "https://edge.forgecdn.net/files/9927/098/the-illusioner-1.3.0-1.21.1-neoforge.jar",
+        "serverDownload": true
+      },
+      {
+        "filename": "the_beyond-1.0.1.jar",
+        "bytes": 13843490,
+        "sha1": "8b6dba68ae4cfb32e364daef3df4023ff56db495",
+        "sha256": "3f4e38f53163b8e278a3fb7f9a06701b34bbe190e8cac0a8000bafa751b8139e",
+        "sha512": "a5ef455761a877414763f791a4ffbbdddde22bf19bffa5f4c15a35fb4b151c788589453c630a626405aef85dfecb5c2abeb1fdac7e9f2673075b31aaacc1a6c6",
+        "downloadUrl": "https://cdn.modrinth.com/data/QFR0NFEH/versions/aBH0IbX3/the_beyond-1.0.1.jar",
+        "serverDownload": true
+      },
+      {
+        "filename": "raidsenhanced-1.0.2-1.21.1.jar",
+        "bytes": 1042533,
+        "sha1": "c22960dc0786ddda5771f0a99fcdc1e2955c6f5d",
+        "sha256": "12311ddd5b66ee45bb64239dd6858f7e1554eb1c474515bfe483d498b5c13bcd",
+        "sha512": "b80abf667c5ced3980eca5405e40e34274015dd68a16617a1b2c80ad437cd0f9957d11065edafe94dc6a7acdd6ae84e6c56841ecc27c4bcdcc537557e962dcf8",
+        "downloadUrl": "https://edge.forgecdn.net/files/7676/063/raidsenhanced-1.0.2-1.21.1.jar",
+        "serverDownload": true
+      },
+      {
+        "filename": "fdlib-1.0.9-1.21.1.jar",
+        "bytes": 973335,
+        "sha1": "03a171d170b22a04e67d2cc7894ddddd8489a295",
+        "sha256": "84c2ba547695abbe488533681714ee53bc4412c6983f305d2d9deaa3ada0a710",
+        "sha512": "ab4c1d46190ce96468930d7db8340a42bf8f1848df116ef5ac08454a95f09d624d22e169fd074291cac0b791d0cec1520a497a7791db62550bf399dc8324aa9b",
+        "downloadUrl": "https://edge.forgecdn.net/files/7844/741/fdlib-1.0.9-1.21.1.jar",
+        "serverDownload": true
+      },
+      {
+        "filename": "expedition-beyond-compat-neoforge-1.0.0.jar",
+        "bytes": 8554,
+        "sha1": "5f9bcbc633588d291499b5eb1ba9f03b323dfd5f",
+        "sha256": "0b5b61929bfade0ebe75956dd1d478d47bf2f380015454400c3d11e365dfe1c6",
+        "sha512": "e7c4d7809fcf9ffe5ce3160f4e785d376dea90bdb3846423155a4fc46bfcb48fb39a470ab6d7e585f0b07fcc06c0fa465e652dec01e1bbb022a15467df48df4e"
+      },
+      {
+        "filename": "expedition-chunky-startup-guard-neoforge-1.0.1.jar",
+        "bytes": 1854,
+        "sha1": "38a30e992485a64583065d986804dd8867517a74",
+        "sha256": "990731b31d35e56644e9a29cf14a8713f37538a91e14bbefab753319f30cca2f",
+        "sha512": "50d3f10dcbed299b4d32cf49c6b56ef8a463968c30ee8f164a69825ff840f5b09310cbe5b1b769d72536ae2fbe5f9742c9f81b1f9b2b8b7418acedc1127254a5"
+      },
+      {
+        "filename": "expedition-raids-compat-neoforge-1.0.0.jar",
+        "bytes": 1954,
+        "sha1": "70ccc8582fa81e47949183b70519d341255ac6e6",
+        "sha256": "0fca91fcf815ddd4f377e2431ced5a2586c6d0b90e2483755cde6c6b7725ac27",
+        "sha512": "b692e9f0878a9d6aee972d134aa4287a4d276a218fad76f8f20f72e93777117f48e762391bc8db46c8e1021c4edaa0b265b36ffe51c538e68def53856a82b04b"
       }
     ]
   }

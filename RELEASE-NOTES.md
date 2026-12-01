@@ -1,12 +1,17 @@
-# 远征 1.21.1-test.19
+# 远征 1.21.1-test.20
 
 适用于 Minecraft 1.21.1、NeoForge 21.1.267 和 Java 21。
+
+- [The Illusioner 1.3.0](https://www.curseforge.com/minecraft/mc-mods/the-illusioner) 在新生成的原版林地府邸下提供幻术师挑战。使用模组自带的触发方式、战斗和奖励。
+- [The Beyond 1.0.1](https://modrinth.com/mod/the-beyond/version/aBH0IbX3) 的 Fumarole Uplands 局部出现在末地外岛。末地地形使用 Nullscape，主岛和龙战使用 YUNG’s Better End Island。
+- [Raids: Enhanced 1.0.2](https://www.curseforge.com/minecraft/mc-mods/raids-enhanced/files/7676063) 和 Illager Invasion 共同生成袭击波次。袭击之兆 II–V 分别在最后一波加入钻机、魔像、电击手、飞艇。魔像的直接破坏会跳过 FTB Chunks 已认领的方块。
+- 专用服和单人存档均会在 Chunky 初始化后启用 Distant Horizons 的 Chunky 监听。
+- 从配套的 `1.21.1-test.19` 专用服升级时先停服并备份存档，应用服务端增量包，移除旧版 `expedition-chunky-startup-guard-neoforge-1.0.0.jar`，然后运行 `python3 install-server-mods.py` 获取并校验四个上游模组。
 
 - 主菜单两侧的安山合金按钮顶边、小蓝按钮底边对齐中间按钮。间距统一为 4 个 GUI 像素，窄窗口自动换行。四个主要按钮的黑色描边占 1 个 GUI 像素。主菜单隐藏左下版本文字，原生版权文字贴右对齐。主菜单背景音乐关闭。Realms、Mods、Quark 和机械动力设置的文字或图标对齐到各自的按钮正面。
 - 「饰品」打开统一的 Curios 样式面板。通用饰品、天境及其他饰品共用一张网格，每个槽位只显示一次。蝴蝶结在同一网格切换外观，右侧保留护甲和随身合成。配方仍可从 JEI 查看，原版配方书遵循 NERB 的现有设置。
 - 七咒之戒的末影箱和磁戒开关分开排列。通用容器采用 Quark 的整理和转移按钮，普通点击转移全部，按住 Shift 转移匹配物品。
 - 生存物品栏、饰品面板和精妙背包默认显示 TrashSlot 销毁槽。饰品页的销毁槽贴在右下角。
-- 从测试版 1.21.1-test.12 更新专用服时，停止服务器并应用本页的服务端增量包，移除旧的饰品适配模组，再启动。客户端和服务端使用相同的新菜单协议。
 - 仓储管理员的下单选项移到独立一行，生产订单按钮避开地址收藏列。
 - 降低第一人称火焰遮罩的位置和不透明度，保留燃烧提示。
 

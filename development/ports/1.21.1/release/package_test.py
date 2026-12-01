@@ -19,6 +19,7 @@ TARGET = ("1.21.1", "21.1.267", 21)
 sys.path.insert(0, str(ROOT / "tools"))
 from publication_filter import privacy, skip_reason
 import production_overlay
+from install_server_mods import DOWNLOAD_HOSTS
 ASSET_DIRS = {"config", "defaultconfigs", "datapacks", "ldlib2", "kubejs", "hotai",
               "patchouli_books", "tlm_custom_pack", "moonlight-global-datapacks", "resourcepacks"}
 KUBEJS_DIRS = {"assets", "data", "config", "startup_scripts", "server_scripts", "client_scripts"}
@@ -29,6 +30,7 @@ SAFE_DOWNLOADS = {"cdn.modrinth.com", "edge.forgecdn.net", "mediafilez.forgecdn.
                   "media.forgecdn.net", "github.com", "maven.neoforged.net"}
 BSL_PRESET = Path("shaderpacks/BSL_v10.1.8.zip.txt")
 SERVER_DIAGNOSTICS = Path("config/expedition-diagnostics.json")
+SERVER_MOD_DOWNLOADS = "server-mod-downloads.json"
 MECHANISM_LANGUAGE = Path("kubejs/client_scripts/ExpeditionMechanismLanguage.js")
 MECHANISM_LANGUAGE_SOURCE = HERE.parent / "industry" / MECHANISM_LANGUAGE
 MECHANISM_TEXTURES = Path("kubejs/assets/cmi/textures/item/mechanism")
@@ -148,7 +150,9 @@ def known_downloads(inputs):
                 address = urlsplit(url)
                 github_release = address.hostname != "github.com" or "/releases/download/" in address.path
                 if address.scheme == "https" and address.hostname in SAFE_DOWNLOADS and github_release and not address.query:
-                    records[(filename, sha1.lower())] = url
+                    key = (filename, sha1.lower())
+                    required = records.get(key, (None, False))[1] or value.get("serverDownload") is True
+                    records[key] = (url, required)
             for item in value.values():
                 collect(item)
 
@@ -193,9 +197,12 @@ def snapshot(instance, downloads, client=False):
     for file in mod_inputs(instance, client):
         hashes = fingerprints(file)
         row = {"filename": file.name, "bytes": file.stat().st_size, **hashes}
-        url = downloads.get((file.name, hashes["sha1"]))
-        if url:
+        download = downloads.get((file.name, hashes["sha1"]))
+        if download:
+            url, server_download = download
             row["downloadUrl"] = url
+            if server_download and not client:
+                row["serverDownload"] = True
         mods.append(row)
     files = {relative.as_posix(): hashlib.sha256(data).hexdigest()
              for relative, data in selected(instance, client=client)}
@@ -232,6 +239,17 @@ def index_for(meta, lock):
             "files": files, "dependencies": {key: meta[key] for key in ("minecraft", "neoforge")}}
 
 
+def server_download_files(meta, mods):
+    downloads = [{key: row[key] for key in ("filename", "bytes", "sha256", "downloadUrl")}
+                 for row in mods if row.get("serverDownload")]
+    if not downloads:
+        return {}
+    return {
+        Path(SERVER_MOD_DOWNLOADS): (json.dumps({"version": meta["version"], "mods": downloads}, indent=2) + "\n").encode(),
+        Path("install-server-mods.py"): HERE.joinpath("install_server_mods.py").read_bytes(),
+    }
+
+
 def build_archive(output, instance, lock, meta, client):
     overlay = dict(selected(instance, client=client))
     if {name.as_posix(): hashlib.sha256(data).hexdigest() for name, data in overlay.items()} != lock["files"]:
@@ -240,12 +258,14 @@ def build_archive(output, instance, lock, meta, client):
     if set(mods) != {row["filename"] for row in lock["mods"]}:
         raise ValueError("Mod inventory differs from its lock")
     prefix = "overrides/" if client else ""
+    if not client:
+        overlay.update(server_download_files(meta, lock["mods"]))
     for row in lock["mods"]:
         name = f"mods/{row['filename']}"
         actual = mods[row["filename"]]
         if fingerprints(actual) != {k: row[k] for k in ("sha1", "sha256", "sha512")} or actual.stat().st_size != row["bytes"]:
             raise ValueError(f"Mod hash mismatch: {actual.name}")
-        if not client or not row.get("downloadUrl"):
+        if (not client and not row.get("serverDownload")) or (client and not row.get("downloadUrl")):
             overlay[Path(name)] = actual
     if client:
         info = index_for(meta, lock)
@@ -291,6 +311,10 @@ def main():
                 if files.get(path.as_posix()) != hashlib.sha256(source.read_bytes()).hexdigest():
                     raise ValueError(f"The {side} lock must match the production overlay: {path}")
             for row in lock[side]["mods"]:
+                if side == "server" and row.get("serverDownload"):
+                    address = urlsplit(row.get("downloadUrl", ""))
+                    if address.scheme != "https" or address.hostname not in DOWNLOAD_HOSTS or address.query:
+                        raise ValueError(f"Invalid official server download: {row['filename']}")
                 snapshot = ROOT / "current" / side / "mods" / row["filename"]
                 if snapshot.is_file() and (snapshot.stat().st_size != row["bytes"] or
                                            fingerprints(snapshot)["sha256"] != row["sha256"]):

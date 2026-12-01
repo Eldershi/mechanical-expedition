@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "1.21.1-test.19",
+  "versionId": "1.21.1-test.20",
   "name": "机械动力：远征 · NeoForge 测试",
   "files": [
     {
@@ -5114,6 +5114,96 @@
         "https://cdn.modrinth.com/data/OnlVIpq5/versions/9vSFkDAr/zfastnoise-1.0.13%2B1.21.1%2Bneoforge.jar"
       ],
       "fileSize": 39526,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/the-illusioner-1.3.0-1.21.1-neoforge.jar",
+      "hashes": {
+        "sha1": "b78cedb474366d3ce567aac2bb76e6602a390ff4",
+        "sha512": "e95477d25a8c7cc484bfb8effbfb2d59eb01400091bccee09007e2f23d79751bd60b313b6e0be57681d98d861850fbfcc5a79ddfc6e0bd49399c57ea90d5e948"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/9927/098/the-illusioner-1.3.0-1.21.1-neoforge.jar"
+      ],
+      "fileSize": 16458124,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/the_beyond-1.0.1.jar",
+      "hashes": {
+        "sha1": "8b6dba68ae4cfb32e364daef3df4023ff56db495",
+        "sha512": "a5ef455761a877414763f791a4ffbbdddde22bf19bffa5f4c15a35fb4b151c788589453c630a626405aef85dfecb5c2abeb1fdac7e9f2673075b31aaacc1a6c6"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/QFR0NFEH/versions/aBH0IbX3/the_beyond-1.0.1.jar"
+      ],
+      "fileSize": 13843490,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/raidsenhanced-1.0.2-1.21.1.jar",
+      "hashes": {
+        "sha1": "c22960dc0786ddda5771f0a99fcdc1e2955c6f5d",
+        "sha512": "b80abf667c5ced3980eca5405e40e34274015dd68a16617a1b2c80ad437cd0f9957d11065edafe94dc6a7acdd6ae84e6c56841ecc27c4bcdcc537557e962dcf8"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/7676/063/raidsenhanced-1.0.2-1.21.1.jar"
+      ],
+      "fileSize": 1042533,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/fdlib-1.0.9-1.21.1.jar",
+      "hashes": {
+        "sha1": "03a171d170b22a04e67d2cc7894ddddd8489a295",
+        "sha512": "ab4c1d46190ce96468930d7db8340a42bf8f1848df116ef5ac08454a95f09d624d22e169fd074291cac0b791d0cec1520a497a7791db62550bf399dc8324aa9b"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/7844/741/fdlib-1.0.9-1.21.1.jar"
+      ],
+      "fileSize": 973335,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/Nullscape_1.21.x_v1.2.14.jar",
+      "hashes": {
+        "sha1": "ae8e1cbd5de6cf6f450bb44cd69cd284dad690dd",
+        "sha512": "b35a9dfdc7180ca851aea378ee4687e18b3aae717c16870a7762afc67dc0c77598fb2c4a62cb12d6ed0eacf7c9166520e0a3e7dce20da09817065d27e62c8b44"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/LPjGiSO4/versions/3fv8O3xX/Nullscape_1.21.x_v1.2.14.jar"
+      ],
+      "fileSize": 355748,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar",
+      "hashes": {
+        "sha1": "832f2c17425debe74a9f267f4136f1a0f0221d19",
+        "sha512": "02923a1a97eb81ec13d69bdc6b7e8b36dfb9e6f1a98adfcf103707ec3afde35831ccd4b210e9b3a9c7662541c38ea593a3d94c12171b4072ea7feafa75c95f96"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/2BwBOmBQ/versions/I52NZ1qK/YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar"
+      ],
+      "fileSize": 398130,
       "env": {
         "client": "required",
         "server": "unsupported"

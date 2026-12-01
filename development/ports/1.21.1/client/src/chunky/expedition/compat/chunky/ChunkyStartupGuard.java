@@ -7,7 +7,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-/** Leave the listener unbound until Chunky has set up the integrated server. */
+/** Leave the listener unbound until Chunky has initialized on the server. */
 @Mixin(targets = "com.seibel.distanthorizons.core.wrapperInterfaces.modAccessor.AbstractChunkyAccessor",
     remap = false)
 abstract class ChunkyStartupGuard {

@@ -20,6 +20,8 @@ MODULES = {
                "expedition.alpine.mixin", ["BiomeTemperatureMixin", "BiomeTemperatureAccess", "SurfaceSystemMixin"]),
     "backup-retention": ("expedition_backup_retention", "1.0.0", "Expedition Backup Retention",
                          "expedition.backup.mixin", ["BackupThreadMixin"]),
+    "beyond-compat": ("expedition_beyond_compat", "1.0.0", "Expedition Beyond Compatibility",
+                      "expedition.beyondcompat.mixin", ["AuroraciteFloorMixin"]),
     "block-catalog": ("expedition_block_catalog", "1.0.0", "Expedition Migration Block Catalog", "", []),
     "create-logistics": ("expedition_create_logistics", "1.0.0", "Expedition Create Logistics", "", []),
     "curse-rules": ("expedition_curse_rules", "1.0.0", "Expedition Server Gameplay Rules",
@@ -34,6 +36,7 @@ MODULES = {
                                                             "FastSuiteRecipeManagerMixin"]),
     "motion-guard": ("expedition_player_motion_guard", "1.1.0", "Expedition Player Motion Guard",
                      "expedition.motionguard.mixin", ["PlayerMotionMixin", "TeleportObservationMixin"]),
+    "raids-compat": ("expedition_raids_compat", "1.0.0", "Expedition Raid Claim Protection", "", []),
     "railway": ("expedition_railway_avoidance", "1.0.0", "Expedition Railway Avoidance",
                 "expedition.railway.mixin", ["StructureStageMixin", "StructureCandidateMixin", "RailwayPlannerMixin"]),
     "teleport": ("expedition_teleport_fix", "1.0.0", "Expedition Async Teleport",
@@ -68,6 +71,7 @@ GUIDE_DEPENDENCIES = (
 )
 DEPENDENCIES = {
     "backup-retention": ("simplebackups", "[1.21-4.0.21]", "SimpleBackups-1.21-4.0.21.jar"),
+    "beyond-compat": ("the_beyond", "[1.0.1]", "the_beyond-1.0.1.jar"),
     "equipment": ("curios", "[9.5.1,10)", "curios-neoforge-9.5.1+1.21.1.jar"),
     "ie-machine": ("immersiveengineering", "[12.4.2-194]", "ImmersiveEngineering-1.21.1-12.4.2-194.jar"),
     "island-rail": ("create", "[6.0.10]", "create-1.21.1-6.0.10.jar"),
@@ -85,6 +89,11 @@ CREATE_LOGISTICS_DEPENDENCIES = (
 ALLOY_DEPENDENCIES = (
     ("mbd2", "[21.1.1.a]", "Multiblocked2-1.21-1.21.1-21.1.1.a-all.jar"),
     ("ldlib2", "[2.2.46.a]", "ldlib2-neoforge-1.21.1-2.2.46.a-all.jar"),
+)
+RAID_DEPENDENCIES = (
+    ("raidsenhanced", "[1.0.2]", "raidsenhanced-1.0.2-1.21.1.jar"),
+    ("ftbchunks", "[2101.1.24]", "ftb-chunks-neoforge-2101.1.24.jar"),
+    ("ftblibrary", "[2101.1.40]", "ftb-library-neoforge-2101.1.40.jar"),
 )
 SPACE_DEPENDENCIES = (
     ("ad_astra", "[1.16.26]", "adastra-1.21.1-1.16.26-neoforge.jar"),
@@ -130,6 +139,8 @@ def build(module, java, cp, output, mods, space_proof=False):
     sources = sorted((HERE / module / "src").rglob("*.java"))
     if module == "alloy-furnace":
         cp += os.pathsep + os.pathsep.join(str(mods / jar) for _, _, jar in ALLOY_DEPENDENCIES)
+    if module == "raids-compat":
+        cp += os.pathsep + os.pathsep.join(str(mods / jar) for _, _, jar in RAID_DEPENDENCIES)
     if module in DEPENDENCIES:
         dependency_id, dependency_version, dependency_jar = DEPENDENCIES[module]
         cp += os.pathsep + str(mods / dependency_jar)
@@ -153,7 +164,7 @@ def build(module, java, cp, output, mods, space_proof=False):
         cp += os.pathsep + os.pathsep.join(str(mods / jar) for _, _, jar in GUIDE_DEPENDENCIES)
     with tempfile.TemporaryDirectory() as temp:
         classes = Path(temp)
-        if module == "sift-compat":
+        if module in {"sift-compat", "beyond-compat"}:
             with ZipFile(mods / "supplementaries-1.21.1-4.1.2-neoforge.jar") as parent:
                 wrapper = BytesIO(parent.read("META-INF/jarjar/mixinsquared-forge-0.3.8.jar"))
             with ZipFile(wrapper) as jar:
@@ -213,6 +224,8 @@ side="{side}"
         module_dependencies = [DEPENDENCIES[module]] if module in DEPENDENCIES else []
         if module == "alloy-furnace":
             module_dependencies = ALLOY_DEPENDENCIES
+        if module == "raids-compat":
+            module_dependencies = RAID_DEPENDENCIES
         if module == "island-rail":
             module_dependencies.append(DEPENDENCIES["railway"])
         if module == "space":
@@ -233,6 +246,9 @@ side="{side}"
                 ("kaleidoscope_end", "[1.0.14-neoforge+mc1.21.1]", ""),
                 ("supplementaries", "[1.21.1-4.1.2]", ""),
             ]
+        if module == "beyond-compat":
+            module_dependencies += [("nullscape", "[1.2.14]", ""),
+                                    ("supplementaries", "[1.21.1-4.1.2]", "")]
         for dependency_id, dependency_version, _ in module_dependencies:
             metadata += f'''[[dependencies.{modid}]]
 modId="{dependency_id}"

@@ -5445,7 +5445,6 @@ f2ced7adfa7c11bf9acb0de77a3c3b2a9f8241d764b64cbed381c8f517776208  current/client
 ed83f72f7d2e3933a1c0e4bb68b70c9197aa504f6da069c42263904a09393cf1  current/client/mods/expedition-alloy-furnace-neoforge-1.0.0.jar
 44b01c12f6b4be699b48c4d91f5f79227bdb4fb28cf698243a16d3eb4000b676  current/client/mods/expedition-alpine-climate-1.0.0.jar
 c211a4fbf0b7f55fb21e82be0a961f86878fbecafe585129c70a8200f6e0d6ba  current/client/mods/expedition-armor-display-neoforge-1.1.0.jar
-0040cfea68a20683d1e7f443e68b708cd8e65a4c812be602f6daf3a704808970  current/client/mods/expedition-chunky-startup-guard-neoforge-1.0.0.jar
 5c3839fb593bee757ca29f1a22bf3b19ec4397989e7e6d5dd52efe4622a54719  current/client/mods/expedition-client-interface-neoforge-1.0.3.jar
 2c98ebe35c33f96cfacd670520704e034be1424009bf9abc416bb26764b80221  current/client/mods/expedition-client-performance-neoforge-1.3.0.jar
 0ba17242d2382cfbf0f5dc8325794870250cfd76801b17a5f28a6b29036aa9ff  current/client/mods/expedition-create-logistics-neoforge-1.0.0.jar
@@ -6870,7 +6869,6 @@ a15224165ae9aa92071a09033601305bbc9f4b12851ad02e580a883f3df49626  current/server
 7a4ea4e2c940230fc7cfcf4c6ef593eef709a591f53755ea8431b19fd265ab21  current/server/mods/expedition-accessory-entry-neoforge-1.2.0.jar
 ed83f72f7d2e3933a1c0e4bb68b70c9197aa504f6da069c42263904a09393cf1  current/server/mods/expedition-alloy-furnace-neoforge-1.0.0.jar
 47eabae55d38ee2753bd3683d2b3ff148c00d615195250e451f5f7f111224a2f  current/server/mods/expedition-backup-retention-neoforge-1.0.0.jar
-0040cfea68a20683d1e7f443e68b708cd8e65a4c812be602f6daf3a704808970  current/server/mods/expedition-chunky-startup-guard-neoforge-1.0.0.jar
 0ba17242d2382cfbf0f5dc8325794870250cfd76801b17a5f28a6b29036aa9ff  current/server/mods/expedition-create-logistics-neoforge-1.0.0.jar
 2be80c024309911b4853a18e13ad4ec75b7343ebd1e9c621bc5bac7f80579e5d  current/server/mods/expedition-curse-rules-neoforge-1.0.0.jar
 4eb01334a939aad413b0cfa4a831a0d1a2b3cf60dcb0353672f55db2e8379e5e  current/server/mods/expedition-guide-tome-neoforge-1.0.0.jar
@@ -6900,3 +6898,9 @@ e6f4e28b545202ba70bb82edba68bbd5a1a173eb7cfc398a0fc93108cea888f8  current/server
 f2116dd67cfc49894522177368059742b7ed5b6d7217c83a02cf112cc777c8b5  current/server/world-datapacks/expedition-catalog/data/expedition/tags/item/catalog/parts.json
 0fa954fa24f5915e807e2ae33df4f45349d3f46ba04f2e1990e810c24f72823c  current/server/world-datapacks/expedition-catalog/data/expedition/tags/item/catalog/special.json
 04a92519b7139cfb1ac3b7d692a1d86c62f6b10a8246ab8e40bd77ee7c8b25a2  current/server/world-datapacks/expedition-catalog/pack.mcmeta
+0b5b61929bfade0ebe75956dd1d478d47bf2f380015454400c3d11e365dfe1c6  current/client/mods/expedition-beyond-compat-neoforge-1.0.0.jar
+0fca91fcf815ddd4f377e2431ced5a2586c6d0b90e2483755cde6c6b7725ac27  current/client/mods/expedition-raids-compat-neoforge-1.0.0.jar
+990731b31d35e56644e9a29cf14a8713f37538a91e14bbefab753319f30cca2f  current/client/mods/expedition-chunky-startup-guard-neoforge-1.0.1.jar
+0b5b61929bfade0ebe75956dd1d478d47bf2f380015454400c3d11e365dfe1c6  current/server/mods/expedition-beyond-compat-neoforge-1.0.0.jar
+0fca91fcf815ddd4f377e2431ced5a2586c6d0b90e2483755cde6c6b7725ac27  current/server/mods/expedition-raids-compat-neoforge-1.0.0.jar
+990731b31d35e56644e9a29cf14a8713f37538a91e14bbefab753319f30cca2f  current/server/mods/expedition-chunky-startup-guard-neoforge-1.0.1.jar
