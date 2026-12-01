@@ -17,6 +17,7 @@
 - 客户端包含 Mielon’s The Sift 2.0.6、远征 Sift 兼容模组和 Lightman’s Currency 2.3.0.6。多人游戏请在启动器中导入本版 MRPACK。
 
 - 客户端切换到 Sodium 的 12 区块近景，加入 Gnetum 和叶片剔除，使用快速树叶和天气渲染。默认关闭光影、云和实体阴影。
+- 客户端加入 [Wakes Reforged 1.4.1](https://modrinth.com/mod/wakes-reforged/version/Z3Ic8n5N)。玩家和掉落物入水会产生波纹，游泳和划船会留下尾迹。
 - 客户端按区块缓存盔甲架、装甲装载平台和折叠蒸汽外骨骼，区块的展示发生变化时更新缓存。Xaero 世界地图默认在后台持续更新。
 - Xaero 小地图默认放在右上角，始终北朝上。左上角显示当前 FPS。
 - Paxi 启用地形、装备、模组外观和汉化材质。Create: mcGUI、Create Style HNN 等材质包由启动器从作者发布地址下载。

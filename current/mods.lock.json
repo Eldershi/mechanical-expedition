@@ -8364,6 +8364,14 @@
         "downloadUrl": "https://edge.forgecdn.net/files/8941/692/vintageimprovements-1.21.1-0.0.0.8.jar"
       },
       {
+        "filename": "wakes-1.21.1-NeoForge-1.4.1.jar",
+        "bytes": 222430,
+        "sha1": "e55b63465e733b0faee50c9c336b82a5bca857a8",
+        "sha256": "120b95470ed306fe8681ad0df732034ac80d3a5ee426d7f9dfb1af1ef2fc3dcd",
+        "sha512": "a3bc9480250b9a76ef53dec894f149b0528fd64ed81bcf7cd1570e4da022683eb7842e00e2aa84ae3235419684110da8bfa9d3ee57c2e21cc356dd47ba94406c",
+        "downloadUrl": "https://cdn.modrinth.com/data/E0SdeAoH/versions/Z3Ic8n5N/wakes-1.21.1-NeoForge-1.4.1.jar"
+      },
+      {
         "filename": "waystones-neoforge-1.21.1-21.1.47.jar",
         "bytes": 1254420,
         "sha1": "51c3390c2555416979905f9d1b05ebc1a4de29c8",
