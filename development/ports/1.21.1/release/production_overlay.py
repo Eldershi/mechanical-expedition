@@ -86,6 +86,10 @@ CLIENT = {
     )
 }
 
+for name in ("client.toml", "text.toml"):
+    path = Path("config/ModernUI") / name
+    CLIENT[path] = ROOT / "current/client" / path
+
 ALWAYS_EAT = Path("kubejs/startup_scripts/expedition/AlwaysEat.js")
 SHARED[ALWAYS_EAT] = ROOT / "current/client" / ALWAYS_EAT
 
