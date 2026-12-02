@@ -710,10 +710,7 @@
 			y: -14.24d
 		}
 		{
-			dependencies: [
-				"4A19D6FEC975D2B9"
-				"470156018DA261F4"
-			]
+			dependencies: ["470156018DA261F4"]
 			icon: "modernfoundry:foundry_controller"
 			id: "5095EB55709B5982"
 			quest_enhance_disable_scroll_paging: false
@@ -758,9 +755,7 @@
 			y: -15.629999999999999d
 		}
 		{
-			dependencies: [
-				"4A19D6FEC975D2B9"
-			]
+			dependencies: ["667B8EFCF3ACD51D"]
 			id: "04004B46385E2AF2"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.0d
