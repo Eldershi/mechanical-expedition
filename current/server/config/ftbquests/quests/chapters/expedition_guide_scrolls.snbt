@@ -1,0 +1,311 @@
+{
+	id: "4FBFFB5C2FC293BB"
+	filename: "expedition_guide_scrolls"
+	order_index: 9
+	group: "3F6F6965340D666F"
+	icon: {
+		id: "irons_spellbooks:scroll"
+	}
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	quests: [
+		{
+			id: "1D43B8D59443259E"
+			x: 0.0d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:emerald"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "6AE971813DE824F7"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "50F74989C9DE2AD1"
+				}
+			]
+		}
+		{
+			id: "32228B6828BD7982"
+			x: 3.1d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:poisonous_potato"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "5ECC929C3A0A6C2D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "57FBEC0FEFFC3675"
+				}
+			]
+		}
+		{
+			id: "54B832B8FADB7676"
+			x: 6.2d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "irons_spellbooks:divine_pearl"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "08A8C99ED971159F"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "419BE5F71B8FD7D0"
+				}
+			]
+		}
+		{
+			id: "15134A8244CEED35"
+			x: 9.3d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "irons_spellbooks:frozen_bone"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "28E5FFF253B2A6F2"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "06640BF3C4D38FBD"
+				}
+			]
+		}
+		{
+			id: "430780C5FCDFA773"
+			x: 12.4d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "irons_spellbooks:blood_vial"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "61F5BE9B8CC501D9"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "37B07189F80710A8"
+				}
+			]
+		}
+		{
+			id: "63DE808283FB46C6"
+			x: 15.5d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "7D2FB5B3F7F02C0D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "343AF4EDFE35E253"
+				}
+			]
+		}
+		{
+			id: "53C21F9ADC2ADD3F"
+			x: 18.6d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "00B254C46EE4015B"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "0E34DA6295EF78FF"
+				}
+			]
+		}
+		{
+			id: "00343CACD5873F97"
+			x: 21.7d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "irons_spellbooks:lightning_bottle"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "4CCF3DE3D04DC7AE"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "1A3FE08EE42E4B81"
+				}
+			]
+		}
+		{
+			id: "7333B2DF2549E5DC"
+			x: 24.8d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:echo_shard"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "7322C4D2F93FD2E1"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "32B2C6CAD68A25A4"
+				}
+			]
+		}
+		{
+			id: "52304CEDCEB72926"
+			x: 24.8d
+			y: 1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "irons_spellbooks:scroll"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "58251FCBD9640F71"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "2212064ED4E16620"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:1d43b8d59443259e"
+				"q:32228b6828bd7982"
+			]
+		}
+		{
+			nodes: [
+				"q:32228b6828bd7982"
+				"q:54b832b8fadb7676"
+			]
+		}
+		{
+			nodes: [
+				"q:54b832b8fadb7676"
+				"q:15134a8244ceed35"
+			]
+		}
+		{
+			nodes: [
+				"q:15134a8244ceed35"
+				"q:430780c5fcdfa773"
+			]
+		}
+		{
+			nodes: [
+				"q:430780c5fcdfa773"
+				"q:63de808283fb46c6"
+			]
+		}
+		{
+			nodes: [
+				"q:63de808283fb46c6"
+				"q:53c21f9adc2add3f"
+			]
+		}
+		{
+			nodes: [
+				"q:53c21f9adc2add3f"
+				"q:343cacd5873f97"
+			]
+		}
+		{
+			nodes: [
+				"q:343cacd5873f97"
+				"q:7333b2df2549e5dc"
+			]
+		}
+		{
+			nodes: [
+				"q:7333b2df2549e5dc"
+				"q:52304cedceb72926"
+			]
+		}
+	]
+	quest_links: [ ]
+}

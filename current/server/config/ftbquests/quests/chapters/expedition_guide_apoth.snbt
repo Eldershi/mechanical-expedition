@@ -1,0 +1,324 @@
+{
+	id: "335D32862962BEA5"
+	filename: "expedition_guide_apoth"
+	order_index: 12
+	group: "3F6F6965340D666F"
+	icon: {
+		id: "apotheosis:salvaging_table"
+	}
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	quests: [
+		{
+			id: "630D85379F80DC4D"
+			x: 0.0d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "apotheosis:salvaging_table"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "1A0FD2A6257A1AF1"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "75DE22D5D65D7514"
+				}
+			]
+		}
+		{
+			id: "4AC70FE48F635BCB"
+			x: 3.1d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "apotheosis:gem"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "5D54EDB832829FC8"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "0B3AB9AE7011E3A5"
+				}
+			]
+		}
+		{
+			id: "2531C123C577AE6C"
+			x: 3.1d
+			y: -1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "apotheosis:gem_fused_slate"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "0BCC255AD1852229"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "72AE92FBE3AAE1F0"
+				}
+			]
+		}
+		{
+			id: "618E6C9CE73846D4"
+			x: 6.2d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "apotheosis:salvaging_table"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "2D7B66F98462A5B7"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "3231A3B6960768E6"
+				}
+			]
+		}
+		{
+			id: "268DCF23A655E358"
+			x: 6.2d
+			y: -1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "apotheosis:gem_cutting_table"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "31273583A7D99671"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "7B3AB2700924EF3F"
+				}
+			]
+		}
+		{
+			id: "2C3E031C98AE1277"
+			x: 5.12d
+			y: -1.84d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "apotheosis:gem_cutting_table"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "0F26E3F2127453DC"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "60BE167FED01B35D"
+				}
+			]
+		}
+		{
+			id: "158F1DAAD000EF5D"
+			x: 9.3d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "apotheosis:simple_reforging_table"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "2A8B0163AF5EED70"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "6CF36D2AED75A6E1"
+				}
+			]
+		}
+		{
+			id: "2CA9B8CB15386732"
+			x: 12.4d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "apotheosis:augmenting_table"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "5DDDC2A57DBA3ED7"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "1CFC23A38493192F"
+				}
+			]
+		}
+		{
+			id: "6069C193F1A96E6D"
+			x: 0.0d
+			y: 1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "apothic_enchanting:infused_hellshelf"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "4189725A1DBA4953"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "0BEDA9A8A42A48E1"
+				}
+			]
+		}
+		{
+			id: "18EC5DC6CAB49C34"
+			x: 3.1d
+			y: 1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "apothic_enchanting:inert_trident"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "7A8427D655EAA13C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "73EE05058143872E"
+				}
+			]
+		}
+		{
+			id: "08C985EB3A6658AC"
+			x: 6.2d
+			y: 3.12d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "apothic_enchanting:library"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "275899FC8561BC35"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 6
+					id: "46013744BEF66A47"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:630d85379f80dc4d"
+				"q:4ac70fe48f635bcb"
+			]
+		}
+		{
+			nodes: [
+				"q:4ac70fe48f635bcb"
+				"q:2531c123c577ae6c"
+			]
+		}
+		{
+			nodes: [
+				"q:4ac70fe48f635bcb"
+				"q:618e6c9ce73846d4"
+			]
+		}
+		{
+			nodes: [
+				"q:618e6c9ce73846d4"
+				"q:268dcf23a655e358"
+			]
+		}
+		{
+			nodes: [
+				"q:268dcf23a655e358"
+				"q:2c3e031c98ae1277"
+			]
+		}
+		{
+			nodes: [
+				"q:618e6c9ce73846d4"
+				"q:158f1daad000ef5d"
+			]
+		}
+		{
+			nodes: [
+				"q:158f1daad000ef5d"
+				"q:2ca9b8cb15386732"
+			]
+		}
+		{
+			nodes: [
+				"q:6069c193f1a96e6d"
+				"q:18ec5dc6cab49c34"
+			]
+		}
+		{
+			nodes: [
+				"q:6069c193f1a96e6d"
+				"q:8c985eb3a6658ac"
+			]
+		}
+	]
+	quest_links: [ ]
+}

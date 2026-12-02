@@ -1,0 +1,105 @@
+{
+	id: "71456BD9A3918E58"
+	filename: "expedition_flight_workshop"
+	group: "3346A01E0EAFD002"
+	icon: {
+		id: "simulated:physics_assembler"
+	}
+	order_index: 30
+	quests: [
+		{
+			id: "16628D54D605B326"
+			icon: "simulated:physics_assembler"
+			x: 0.0d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "6E572D4EF58B3CB8"
+					type: "item"
+					item: "simulated:physics_assembler"
+					consume_items: false
+				}
+			]
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			id: "422B5C7DC655FB46"
+			icon: "aeronautics:adjustable_burner"
+			x: 0.0d
+			y: 1.73d
+			optional: true
+			dependencies: [
+				"16628D54D605B326"
+			]
+			tasks: [
+				{
+					id: "6578292E71D91512"
+					type: "item"
+					item: "aeronautics:adjustable_burner"
+					consume_items: false
+				}
+			]
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			id: "503527F8E2E720DD"
+			icon: "aeronautics:propeller_bearing"
+			x: 3.1d
+			y: 0.0d
+			optional: true
+			dependencies: [
+				"16628D54D605B326"
+			]
+			tasks: [
+				{
+					id: "170BAC053C619DC4"
+					type: "item"
+					item: "aeronautics:propeller_bearing"
+					consume_items: false
+				}
+				{
+					id: "17F861BE81B2B2EF"
+					type: "item"
+					item: "simulated:white_portable_engine"
+					consume_items: false
+				}
+			]
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			id: "57CC948E1D20AB0B"
+			icon: "aeronautics:gyroscopic_propeller_bearing"
+			x: 6.2d
+			y: 0.0d
+			optional: true
+			dependencies: [
+				"503527F8E2E720DD"
+			]
+			tasks: [
+				{
+					id: "43D02A02FA574F42"
+					type: "item"
+					item: "aeronautics:gyroscopic_propeller_bearing"
+					consume_items: false
+				}
+			]
+			size: 1.0d
+			shape: "square"
+		}
+	]
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:422b5c7dc655fb46"
+				"q:57cc948e1d20ab0b"
+			]
+		}
+	]
+	quest_links: [ ]
+}

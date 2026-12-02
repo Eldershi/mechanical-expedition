@@ -1,0 +1,446 @@
+{
+	id: "6ED2FFDDB0C845C9"
+	filename: "expedition_guide_alex"
+	order_index: 3
+	group: "54D4CAA40ADB5408"
+	icon: {
+		id: "alexscaves:cave_tablet"
+	}
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	quests: [
+		{
+			id: "35FBB3B3E76C4BE5"
+			x: 0.0d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "alexscaves:cave_tablet"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "7F4E905B87EEBD91"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "5321735C90CDFD0E"
+				}
+			]
+		}
+		{
+			id: "3A93E3B0A8712EC9"
+			x: 0.0d
+			y: -1.73d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "alexscaves:spelunkery_table"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "0EAC76F25760B36D"
+				}
+			]
+		}
+		{
+			id: "2FF9914EC0941B63"
+			x: 3.1d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "alexscaves:scarlet_magnet"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "53741A7592DA1091"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "5F148581B04C7EBF"
+				}
+			]
+		}
+		{
+			id: "5705A82EC15F42C0"
+			x: 3.1d
+			y: 1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "alexscaves:scarlet_magnet"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "2F944A39DEA27F24"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 10
+					id: "5E2C9B58B64D7FA2"
+				}
+			]
+		}
+		{
+			id: "3770876D54E6B801"
+			x: 4.18d
+			y: 1.99d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "alexscaves:galena_gauntlet"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "405FFC77BD75C01D"
+				}
+			]
+		}
+		{
+			id: "5BE56C29F03B12D7"
+			x: 0.0d
+			y: 1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "alexscaves:tree_star"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "3CA39CDF013662C4"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "73F758D32DEEB651"
+				}
+			]
+		}
+		{
+			id: "33D843582681A5C7"
+			x: -1.08d
+			y: 3.23d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "alexscaves:ominous_catalyst"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "7CFB47419299F9BF"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 12
+					id: "30BA72D7E0C3F9A3"
+				}
+			]
+		}
+		{
+			id: "46A88F214ECC9685"
+			x: -1.08d
+			y: 1.84d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "alexscaves:lanternfish"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "7EE754A2D1847BC8"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "57FBB08BCE1FF81F"
+				}
+			]
+		}
+		{
+			id: "286AC3ABB0DEB7F3"
+			x: 0.0d
+			y: 4.51d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "alexscaves:submarine"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "00B17AA86B15084F"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 10
+					id: "79BBFF0C3201BE4B"
+				}
+			]
+		}
+		{
+			id: "449239DCBE2408DE"
+			x: 1.08d
+			y: 1.99d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "alexscaves:uranium_rod"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "4249BE38071EBF96"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "20A467D5900D9B57"
+				}
+			]
+		}
+		{
+			id: "3196B062E38F9A0F"
+			x: 1.08d
+			y: 3.38d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "alexscaves:nuclear_furnace_component"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "52C42254BFA8EC85"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 10
+					id: "01D005B0E69BA39A"
+				}
+			]
+		}
+		{
+			id: "7E36A5E4AB1BF17B"
+			x: 1.08d
+			y: 4.77d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "alexscaves:nuclear_bomb"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "16A739D8C19322C4"
+				}
+			]
+		}
+		{
+			id: "51587185DFF63758"
+			x: 0.0d
+			y: 3.12d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "alexscaves:dark_tatters"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "23BB052FCB00B33A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "368F7F3F96162DD7"
+				}
+			]
+		}
+		{
+			id: "320DAF8F2D21E18E"
+			x: -1.08d
+			y: 4.62d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "alexscaves:hood_of_darkness"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "1CD32725E010742B"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 10
+					id: "3C755AA05AE2D393"
+				}
+			]
+		}
+		{
+			id: "06C6A5768F764FBD"
+			x: 6.2d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "alexscaves:scarlet_magnet"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "7ABB97A837EF385E"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "77A375781FF3559B"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:35fbb3b3e76c4be5"
+				"q:3a93e3b0a8712ec9"
+			]
+		}
+		{
+			nodes: [
+				"q:35fbb3b3e76c4be5"
+				"q:2ff9914ec0941b63"
+			]
+		}
+		{
+			nodes: [
+				"q:2ff9914ec0941b63"
+				"q:5705a82ec15f42c0"
+			]
+		}
+		{
+			nodes: [
+				"q:5705a82ec15f42c0"
+				"q:3770876d54e6b801"
+			]
+		}
+		{
+			nodes: [
+				"q:35fbb3b3e76c4be5"
+				"q:5be56c29f03b12d7"
+			]
+		}
+		{
+			nodes: [
+				"q:5be56c29f03b12d7"
+				"q:33d843582681a5c7"
+			]
+		}
+		{
+			nodes: [
+				"q:35fbb3b3e76c4be5"
+				"q:46a88f214ecc9685"
+			]
+		}
+		{
+			nodes: [
+				"q:46a88f214ecc9685"
+				"q:286ac3abb0deb7f3"
+			]
+		}
+		{
+			nodes: [
+				"q:35fbb3b3e76c4be5"
+				"q:449239dcbe2408de"
+			]
+		}
+		{
+			nodes: [
+				"q:449239dcbe2408de"
+				"q:3196b062e38f9a0f"
+			]
+		}
+		{
+			nodes: [
+				"q:5be56c29f03b12d7"
+				"q:7e36a5e4ab1bf17b"
+			]
+		}
+		{
+			nodes: [
+				"q:46a88f214ecc9685"
+				"q:7e36a5e4ab1bf17b"
+			]
+		}
+		{
+			nodes: [
+				"q:3196b062e38f9a0f"
+				"q:7e36a5e4ab1bf17b"
+			]
+		}
+		{
+			nodes: [
+				"q:35fbb3b3e76c4be5"
+				"q:51587185dff63758"
+			]
+		}
+		{
+			nodes: [
+				"q:51587185dff63758"
+				"q:320daf8f2d21e18e"
+			]
+		}
+		{
+			nodes: [
+				"q:2ff9914ec0941b63"
+				"q:6c6a5768f764fbd"
+			]
+		}
+		{
+			nodes: [
+				"q:449239dcbe2408de"
+				"q:6c6a5768f764fbd"
+			]
+		}
+	]
+	quest_links: [ ]
+}

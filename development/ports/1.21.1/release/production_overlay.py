@@ -3,6 +3,7 @@
 from hashlib import sha256
 import json
 from pathlib import Path
+import re
 import shutil
 from tempfile import TemporaryDirectory
 from urllib.request import urlopen
@@ -157,11 +158,52 @@ QUARK_CONFIG = Path("config/quark-common.toml")
 SHARED[QUARK_CONFIG] = ROOT / "current/client" / QUARK_CONFIG
 
 
+QUEST_DIRECTORY = Path("config/ftbquests/quests")
+QUEST_SOURCE = ROOT / "current/client"
+SHARED.update({
+    path.relative_to(QUEST_SOURCE): path
+    for path in (QUEST_SOURCE / QUEST_DIRECTORY).rglob("*.snbt")
+})
+# Quest images from installed mods resolve in their own resource namespaces.
+for texture in set(re.findall(r"\{image:([^ }]+)", (QUEST_SOURCE / QUEST_DIRECTORY / "lang/zh_cn.snbt").read_text())):
+    relative = Path("kubejs/assets") / texture.replace(":", "/")
+    if (QUEST_SOURCE / relative).is_file():
+        CLIENT[relative] = QUEST_SOURCE / relative
+
+RETIRED_QUEST_FILES = {
+    QUEST_DIRECTORY / "chapters/ascend_on_burning_oil 2.snbt",
+    QUEST_DIRECTORY / "chapters/expedition_technology 2.snbt",
+    QUEST_DIRECTORY / "chapters/fuel.snbt",
+    QUEST_DIRECTORY / "chapters/machine_iteration 2.snbt",
+    QUEST_DIRECTORY / "chapters/machine_iteration.snbt",
+    QUEST_DIRECTORY / "chapters/practical_mechanism 2.snbt",
+    QUEST_DIRECTORY / "chapters/prologue.snbt",
+    QUEST_DIRECTORY / "chapters/qwq.snbt",
+    QUEST_DIRECTORY / "chapters/staged_technology_a-network-expansion.snbt",
+    QUEST_DIRECTORY / "chapters/staged_technology_a-quantum-network.snbt",
+    QUEST_DIRECTORY / "chapters/staged_technology_basic-power.snbt",
+    QUEST_DIRECTORY / "chapters/staged_technology_eio-logistics.snbt",
+    QUEST_DIRECTORY / "chapters/staged_technology_eio-upgrade.snbt",
+    QUEST_DIRECTORY / "chapters/staged_technology_hnn-training.snbt",
+    QUEST_DIRECTORY / "chapters/staged_technology_tcon-space.snbt",
+    QUEST_DIRECTORY / "chapters/start.snbt",
+    QUEST_DIRECTORY / "chapters/steam_railway 2.snbt",
+    QUEST_DIRECTORY / "chapters/utilities 2.snbt",
+    QUEST_DIRECTORY / "chapters/utilities.snbt",
+    QUEST_DIRECTORY / "lang/en_us 2.snbt",
+    QUEST_DIRECTORY / "lang/en_us 3.snbt",
+    QUEST_DIRECTORY / "lang/en_us 4.snbt",
+    QUEST_DIRECTORY / "reward_tables/functionalstorage_io.snbt",
+}
+
+
 def files(client):
     return SHARED | (CLIENT if client else SERVER)
 
 
 def install_files(instance, client=False):
+    for relative in RETIRED_QUEST_FILES:
+        (instance / relative).unlink(missing_ok=True)
     for relative, source in files(client).items():
         destination = instance / relative
         destination.parent.mkdir(parents=True, exist_ok=True)

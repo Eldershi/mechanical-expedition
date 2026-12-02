@@ -1,166 +1,248 @@
 {
 	default_hide_dependency_lines: false
-	default_quest_shape: ""
+	default_quest_shape: "square"
 	filename: "ascend_on_burning_oil"
 	group: "050255AE19A93344"
-	icon: { id: "createdieselgenerators:oil_scanner" }
-	id: "13C115D0D37C8340"
-	images: [ ]
-	order_index: 10
-	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	icon: {
+		id: "createdieselgenerators:oil_scanner"
+	}
+	id: "1D9532E61D127AFA"
+	order_index: 13
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:6ed3e5867f2a90ab"
+				"q:2902da1d51bd15f5"
+			]
+		}
+		{
+			nodes: [
+				"q:7686008595b8c539"
+				"q:c55399cc674b4a"
+			]
+		}
+		{
+			nodes: [
+				"q:7686008595b8c539"
+				"q:7fa0a97798ccf465"
+			]
+		}
+	]
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "5F7FE5643EE885AA"
+			dependencies: [
+				"1570B04A1D692BCC"
+			]
+			id: "4FB2832A045C402D"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "277159F6EF93842E"
-				item: { count: 1, id: "create:mechanical_crafter" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 7.0d
+			tasks: [
+				{
+					id: "1D21928CE136B538"
+					item: "create:mechanical_crafter"
+					type: "item"
+				}
+			]
+			x: 11.32d
+			y: 4.62d
+			icon: "create:mechanical_crafter"
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["588CB73822918D10"]
-			id: "41DCA8B756100264"
+			icon: "alltheores:constantan_gear"
+			dependencies: [
+				"6CCEECDF932F5041"
+			]
+			id: "4A054CCC2FFE7258"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "075192D21599EA71"
-				item: { count: 1, id: "alltheores:invar_ingot" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["6CCEECDF932F5041"]
-			id: "0081EA24D52AD1DB"
-			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "0AC4FD56241818FE"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:gears/constantan)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.73d
 			require_sequential_tasks: false
-			tasks: [{
-				id: "2931CAC0AB179FC5"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:gears/constantan)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 6.0d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["541572E2CD225DD7"]
-			id: "4B92A14F36770FD1"
+			icon: "vintageimprovements:vanadium_sheet"
+			dependencies: [
+				"541572E2CD225DD7"
+			]
+			id: "1CE6C98F16861ADB"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7B2BB76C2749F1E0"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:plates/vanadium)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 8.0d
+			tasks: [
+				{
+					id: "6050878AEAB2DED8"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:plates/vanadium)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 2.02d
+			y: 1.84d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "3749B0A3EB0C58A3"
+			dependencies: [
+				"1570B04A1D692BCC"
+			]
+			id: "68D40E9E67F5C986"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4C4E2A5229F0CD32"
-				item: { count: 1, id: "create:mechanical_press" }
-				type: "item"
-			}]
-			x: 8.0d
-			y: 8.0d
+			tasks: [
+				{
+					id: "4150A0993CEA5ABD"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+			]
+			x: 11.32d
+			y: 6.010000000000001d
+			icon: "create:mechanical_press"
+			size: 1.0d
+			shape: "square"
 		}
 		{
+			dependencies: [
+				"1570B04A1D692BCC"
+			]
+			id: "19422BB1CF729FC7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "26A41852C3A8A65A"
+					item: "cmi:crystal_catalyt_bucket"
+					type: "item"
+				}
+			]
+			x: 11.32d
+			y: 7.3999999999999995d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			icon: "cmi:pure_quartz_dust"
+			dependencies: [
+				"20227AC2A1D37ED9"
+			]
+			id: "0468B914C2718A62"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "6F0ABC73BE8C8319"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:dusts/pure_quartz)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 11.32d
+			y: 8.79d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			icon: "cmi:pure_quartz_prism"
 			dependencies: [
 				"68D40E9E67F5C986"
 				"19422BB1CF729FC7"
 				"0468B914C2718A62"
 			]
-			id: "769811B07A4CC942"
+			id: "6A57D13406E9D6AA"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0004FF0ACD993E8D"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:prisms/pure_quartz)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 9.0d
+			tasks: [
+				{
+					id: "23ACB513D4F55A08"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:prisms/pure_quartz)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 12.4d
+			y: 7.289999999999999d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "139B280EC79FA929"
+			dependencies: [
+				"6A57D13406E9D6AA"
+			]
+			id: "7986071E20EEF73C"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "06E07713DA278B95"
-				item: { count: 1, id: "cmi:crystal_catalyt_bucket" }
-				type: "item"
-			}]
-			x: 8.0d
-			y: 10.0d
+			tasks: [
+				{
+					id: "3F011FD08ED46CA5"
+					item: "cmi:laser_diode"
+					type: "item"
+				}
+			]
+			x: 13.48d
+			y: 4.77d
+			icon: "cmi:laser_diode"
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["20227AC2A1D37ED9"]
-			id: "4B9631735249DBEC"
+			dependencies: [
+				"7986071E20EEF73C"
+			]
+			id: "6E87F1A6C2A966BD"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "42FDEA113688C95B"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:dusts/pure_quartz)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 11.0d
+			tasks: [
+				{
+					id: "398C6C44E8EA3201"
+					item: "immersiveengineering:component_electronic"
+					type: "item"
+				}
+			]
+			x: 12.940000000000001d
+			y: 9.11d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["6A57D13406E9D6AA"]
-			id: "3D44E21E9159D611"
+			dependencies: [
+				"1570B04A1D692BCC"
+			]
+			id: "6B467317FA711CD2"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "10DF30C3E0C6D419"
-				item: { count: 1, id: "cmi:laser_diode" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 8.0d
-		}
-		{
-			dependencies: ["7986071E20EEF73C"]
-			id: "20D686F2FBAA4E94"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "565A285093A6F792"
-				item: { count: 1, id: "immersiveengineering:component_electronic" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 10.0d
-		}
-		{
-			dependencies: ["042CA25C2CE9F78C"]
-			id: "276F15FDF8F57618"
-			quest_enhance_disable_scroll_paging: false
-			shape: "gear"
-			size: 2.0d
-			tasks: [{
-				id: "3E9AE1B4782A4F83"
-				item: { count: 1, id: "cmi:light_engineering_mechanism" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 4.0d
-		}
-		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "13E46C60CE71D140"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1823939428834360"
-				item: { count: 1, id: "immersiveengineering:component_iron" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: 5.0d
+			tasks: [
+				{
+					id: "6ED05BFDAA7DEB2C"
+					item: "immersiveengineering:component_iron"
+					type: "item"
+				}
+			]
+			x: 12.4d
+			y: 5.9d
+			size: 1.0d
+			shape: "square"
 		}
 		{
 			dependencies: [
@@ -168,88 +250,215 @@
 				"4FB2832A045C402D"
 				"7986071E20EEF73C"
 			]
-			id: "15C76941505C9A0A"
+			id: "042CA25C2CE9F78C"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "79A7056F8955E376"
-				item: { count: 1, id: "cmi:light_engineering_mechanism_augment" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 6.0d
+			tasks: [
+				{
+					id: "3871D745F47A972B"
+					item: "cmi:light_engineering_mechanism_augment"
+					type: "item"
+				}
+			]
+			x: 12.4d
+			y: 4.51d
+			size: 1.0d
+			shape: "square"
 		}
 		{
 			dependencies: [
-				"79461202D5061059"
-				"7AADB534F537AA83"
+				"042CA25C2CE9F78C"
 			]
-			icon_scale: 2.0d
-			id: "1DFC36404B5621BB"
+			icon: "cmi:light_engineering_mechanism"
+			id: "79461202D5061059"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "412E46F4F0469820"
-				item: {
-					count: 1
-					id: "createdieselgenerators:oil_scanner"
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "48989F809937C710"
+					item: "cmi:light_engineering_mechanism"
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
+			x: 12.4d
+			y: 1.73d
+		}
+		{
+			dependencies: [
+				"1570B04A1D692BCC"
+			]
+			id: "0CCAD3D0E6741560"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "204B1E7083C1DC84"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "or(item_tag(create:stone_types/limestone)item(minecraft:pointed_dripstone))"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.73d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			icon: "cmi:lime_dust"
+			dependencies: [
+				"0CCAD3D0E6741560"
+			]
+			id: "3279F199633ED633"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "66AA5B5E01D903D7"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:dusts/lime)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"78250BAEED3506BA"
+			]
+			id: "7E4CDE7C3CBA9410"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "09B8CE258FF56B4B"
+					item: "create:basin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "03EB27EF9CB7F43D"
+					item: "vintageimprovements:vacuum_chamber"
+					type: "item"
+				}
+			]
+			x: 6.2d
+			y: 1.73d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			icon: "immersiveengineering:dust_coke"
+			dependencies: [
+				"1570B04A1D692BCC"
+			]
+			id: "0FA1A601134C5105"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "1C5ADED58164F7A9"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:dusts/coal_coke)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 3.64d
+			y: 3.5500000000000003d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			icon: "cmi:cast_iron_ingot"
+			dependencies: [
+				"7E4CDE7C3CBA9410"
+				"0FA1A601134C5105"
+			]
+			id: "037CEC7A15BC0B2F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "4DCEE1A96D9C8974"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "or(item_tag(c:ingots/cast_iron)item_tag(c:dusts/cast_iron))"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 3.1d
+			y: 1.73d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"1570B04A1D692BCC"
+			]
+			icon: "immersiveengineering:ingot_steel"
+			icon_scale: 2.0d
+			id: "1CFE963288EAA71A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "630DD3536DFF8D25"
+					item: "immersiveengineering:graphite_electrode"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "476366A502EAAFF2"
+					item: "immersiveengineering:blastbrick_reinforced"
+					type: "item"
+				}
+			]
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [
 				{
-					id: "5B41FA16D7BE7453"
-					item: { count: 1, id: "createdieselgenerators:pumpjack_hole" }
+					count: 1
+					id: "2F19D15BFD9316C0"
+					item: "immersiveengineering:dust_hop_graphite"
 					type: "item"
 				}
 				{
-					count: 2L
-					id: "7B4654FAD59981D1"
-					item: { count: 1, id: "createdieselgenerators:pumpjack_bearing" }
+					count: 3
+					id: "294ADE90DEB83228"
+					item: "immersiveengineering:graphite_electrode"
 					type: "item"
 				}
 				{
-					id: "49BC4D5D76AACC65"
-					item: { count: 1, id: "createdieselgenerators:pumpjack_crank" }
+					count: 8
+					id: "4274680C9B3AE94B"
+					item: "immersiveengineering:sheetmetal_steel"
 					type: "item"
 				}
 				{
-					id: "303756197E1E7FEB"
-					item: { count: 1, id: "createdieselgenerators:pumpjack_head" }
+					id: "3D52F8CD9531BC55"
+					item: "immersiveengineering:ingot_steel"
 					type: "item"
+					count: 1
 				}
 			]
-			x: 14.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["3B2F46F5F77D366F"]
-			id: "75F0339EA8D160DF"
-			quest_enhance_disable_scroll_paging: false
-			shape: "gear"
-			size: 2.0d
-			tasks: [{
-				id: "450D7516F19B56E5"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:ingots/steel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: 4.0d
-		}
-		{
-			dependencies: [
-				"6DB900D5F5AF7298"
-				"7E4CDE7C3CBA9410"
-			]
-			id: "2E173BFD0840CCDF"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0EC32714562469E0"
-				item: { count: 1, id: "modernfoundry:molten_steel_bucket" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: 6.0d
+			x: 2.02d
+			y: 3.23d
 		}
 		{
 			dependencies: [
@@ -257,108 +466,77 @@
 				"037CEC7A15BC0B2F"
 				"1CFE963288EAA71A"
 			]
-			id: "76AA38C80B128123"
+			id: "6DB900D5F5AF7298"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7162D4EB27074031"
-				item: { count: 1, id: "cmi:refined_iron_bloom" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: 8.0d
-		}
-		{
-			dependencies: ["0CCAD3D0E6741560"]
-			id: "430830EE599BE30A"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5FF33135680EE2F2"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:dusts/lime)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: 9.0d
-		}
-		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "3D5D14599B59396F"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6ADA3BA1B66C5959"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(create:stone_types/limestone)item(minecraft:pointed_dripstone))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: 7.0d
-		}
-		{
-			dependencies: ["78250BAEED3506BA"]
-			id: "46EE3617A77AA091"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "40AE57CAFA6D20BC"
-				item: {
-					count: 1
-					id: "create:basin"
+			tasks: [
+				{
+					id: "72EF44A976706491"
+					item: "cmi:refined_iron_bloom"
+					type: "item"
 				}
-				type: "item"
-			}]
-			tasks: [{
-				id: "59FA793BD168F38A"
-				item: { count: 1, id: "vintageimprovements:vacuum_chamber" }
-				type: "item"
-			}]
-			x: 18.0d
-			y: 7.0d
+			]
+			x: 3.1d
+			y: 0.0d
+			size: 1.0d
+			shape: "square"
 		}
 		{
 			dependencies: [
+				"6DB900D5F5AF7298"
 				"7E4CDE7C3CBA9410"
-				"0FA1A601134C5105"
 			]
-			id: "7885CCA447E08A48"
+			id: "3B2F46F5F77D366F"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "65F1E1D252F0EF55"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:ingots/cast_iron)item_tag(c:dusts/cast_iron))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 18.0d
-			y: 9.0d
-		}
-		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "05630868986A3759"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "04E63B4A02B6F54E"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:dusts/coal_coke)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 18.0d
-			y: 11.0d
-		}
-		{
-			dependencies: ["1570B04A1D692BCC"]
-			icon_scale: 2.0d
-			id: "3221AB2896BDDD3C"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [
+			tasks: [
 				{
-					id: "0FDEF937ADC877C4"
+					id: "07C4FE5E8CB1AF68"
+					item: "modernfoundry:molten_steel_bucket"
+					type: "item"
+				}
+			]
+			x: 6.2d
+			y: 0.0d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			icon: "immersiveengineering:ingot_steel"
+			dependencies: [
+				"3B2F46F5F77D366F"
+			]
+			id: "7AADB534F537AA83"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "648D76926B4351AD"
 					item: {
+						id: "ftbfiltersystem:smart_filter"
 						count: 1
-						id: "immersiveengineering:graphite_electrode"
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:ingots/steel)"
+						}
 					}
 					type: "item"
 				}
+			]
+			x: 9.3d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"79461202D5061059"
+				"7AADB534F537AA83"
+			]
+			icon: "createdieselgenerators:pumpjack_crank"
+			icon_scale: 2.0d
+			id: "3640CEE4D21C8BB5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
 				{
-					count: 8
-					id: "0825574724C9768E"
-					item: {
-						count: 1
-						id: "immersiveengineering:blastbrick_reinforced"
-					}
+					id: "19DE357F198F5D18"
+					item: "createdieselgenerators:oil_scanner"
 					type: "item"
 				}
 			]
@@ -366,72 +544,103 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "25155921B6730073"
-					item: { count: 1, id: "immersiveengineering:dust_hop_graphite" }
+					id: "63611EF2A8ACC14D"
+					item: "createdieselgenerators:pumpjack_hole"
 					type: "item"
 				}
 				{
-					count: 3L
-					id: "09CF21C4910DA2E2"
-					item: { count: 1, id: "immersiveengineering:graphite_electrode" }
+					count: 2L
+					id: "68134852F0396DE8"
+					item: "createdieselgenerators:pumpjack_bearing"
 					type: "item"
 				}
 				{
-					count: 8L
-					id: "1826C7510A41FE80"
-					item: { count: 1, id: "immersiveengineering:sheetmetal_steel" }
+					id: "7D475B98886721FF"
+					item: "createdieselgenerators:pumpjack_crank"
 					type: "item"
 				}
 				{
-					id: "2221DBF3E63DDBB4"
-					item: { count: 1, id: "immersiveengineering:ingot_steel" }
+					id: "3FD141182ACE8854"
+					item: "createdieselgenerators:pumpjack_head"
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 10.0d
+			x: 12.4d
+			y: 0.0d
 		}
 		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "5947037268CDD8AA"
+			icon: "alltheores:raw_nickel"
+			dependencies: [
+				"1570B04A1D692BCC"
+			]
+			id: "588CB73822918D10"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
-					id: "782B5B60A11B589A"
-					item: { components: { "ftbfiltersystem:filter": "item_tag(c:raw_materials/nickel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					id: "31A2323304D3130A"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:raw_materials/nickel)"
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "1A1FB0EEEDE9875C"
-					item: { components: { "ftbfiltersystem:filter": "item_tag(c:raw_materials/silver)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					id: "15A547FCE6969A4C"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:raw_materials/silver)"
+						}
+					}
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 2.0d
+			x: 4.18d
+			y: 15.889999999999999d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["0FA1A601134C5105"]
+			dependencies: [
+				"588CB73822918D10"
+			]
+			id: "135EED5D795BB2D5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "27E89690B6DE4CAF"
+					item: "alltheores:invar_ingot"
+					type: "item"
+				}
+			]
+			x: 3.1d
+			y: 18.41d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"0FA1A601134C5105"
+			]
+			icon: "immersiveengineering:squeezer"
 			icon_scale: 2.0d
-			id: "1F5B092215CF8FB9"
+			id: "6ED3E5867F2A90AB"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
 				{
 					count: 4
-					id: "4AAB3F23D74B6427"
-					item: {
-						count: 1
-						id: "immersiveengineering:wooden_barrel"
-					}
+					id: "08E05DF4AA1FCE73"
+					item: "immersiveengineering:wooden_barrel"
 					type: "item"
 				}
 				{
 					count: 3
-					id: "7E16E4127F2633E1"
-					item: {
-						count: 1
-						id: "immersiveengineering:steel_fence"
-					}
+					id: "2516EA6F8C9E6720"
+					item: "immersiveengineering:steel_fence"
 					type: "item"
 				}
 			]
@@ -439,510 +648,729 @@
 			size: 1.5d
 			tasks: [
 				{
-					id: "167E9D5C27B42BB6"
-					item: { count: 1, id: "minecraft:piston" }
+					id: "256C2818587F03D3"
+					item: "minecraft:piston"
 					type: "item"
 				}
 				{
 					count: 6L
-					id: "577C4A176C02CDE3"
-					item: { count: 1, id: "immersiveengineering:steel_scaffolding_standard" }
+					id: "640B6571C9AD405C"
+					item: "immersiveengineering:steel_scaffolding_standard"
 					type: "item"
 				}
 				{
 					count: 2L
-					id: "2464F5AED9EC04F4"
-					item: { count: 1, id: "immersiveengineering:light_engineering" }
+					id: "6F8789CD10BF490D"
+					item: "immersiveengineering:light_engineering"
 					type: "item"
 				}
 				{
 					count: 2L
-					id: "08EBAE2F554A0BB5"
-					item: { count: 1, id: "immersiveengineering:fluid_pipe" }
+					id: "3C1D04F6F829A78E"
+					item: "immersiveengineering:fluid_pipe"
 					type: "item"
 				}
 				{
-					id: "4DECA4C367477C60"
-					item: { count: 1, id: "immersiveengineering:rs_engineering" }
+					id: "09E80A8EF681B8AC"
+					item: "immersiveengineering:rs_engineering"
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: 12.75d
+			x: 2.02d
+			y: 4.62d
 		}
 		{
-			dependencies: ["6095C38E6A48D0AE"]
-			id: "4B071F09B4956821"
+			dependencies: [
+				"0FA1A601134C5105"
+			]
+			icon: "cmi:silicon_mixture"
+			id: "2902DA1D51BD15F5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "7E7460A0423654B0"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "or(item(modernfoundry:seared_stone_bucket)item(modernfoundry:scorched_stone_bucket))"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2676DC87D68587E7"
+					item: "cmi:silicon_mixture"
+					type: "item"
+				}
+			]
+			x: 3.64d
+			y: 4.9399999999999995d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			icon: "ae2:silicon"
+			dependencies: [
+				"2902DA1D51BD15F5"
+			]
+			id: "59831FBE15050279"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "5AD0128863855339"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:silicon)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 2.02d
+			y: 6.010000000000001d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			icon: "ae2:printed_silicon"
+			dependencies: [
+				"59831FBE15050279"
+			]
+			id: "050A77C0A80CFE30"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "65534F07EFC45AEF"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:plates/silicon)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 2.02d
+			y: 7.3999999999999995d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"3640CEE4D21C8BB5"
+			]
+			icon: "createdieselgenerators:crude_oil_bucket"
+			id: "7CE3BF3F7F7FC1D9"
 			quest_enhance_disable_scroll_paging: false
 			shape: "gear"
 			size: 2.0d
 			tasks: [
 				{
-					id: "6091894FBD06669B"
-					item: { count: 1, id: "cmi:smart_mechanism" }
+					id: "22983485D0AAFB3A"
+					item: "createdieselgenerators:crude_oil_bucket"
 					type: "item"
 				}
 				{
-					id: "298167C139986E23"
-					item: { components: { "ftbfiltersystem:filter": "or(or(item(ae2:pattern_provider)item(extendedae:ex_pattern_provider)item(ae2:cable_pattern_provider)item(extendedae:ex_pattern_provider_part)item(advanced_ae:small_adv_pattern_provider)item(advanced_ae:adv_pattern_provider)item(advanced_ae:adv_pattern_provider_part)item(advanced_ae:small_adv_pattern_provider_part))or(item(ae2:formation_plane)item(extendedae:active_formation_plane))or(item(ae2:me_p2p_tunnel)item(ae2:redstone_p2p_tunnel)item(ae2:item_p2p_tunnel)item(ae2:fluid_p2p_tunnel)item(ae2:fe_p2p_tunnel)item(ae2:light_p2p_tunnel)item(appmek:chemical_p2p_tunnel))or(item(ae2:1k_crafting_storage)item(ae2:4k_crafting_storage)item(ae2:16k_crafting_storage)item(ae2:64k_crafting_storage)item(ae2:256k_crafting_storage)item(advanced_ae:quantum_storage_128)item(advanced_ae:quantum_storage_256))or(item(advanced_ae:stock_export_bus_part)item(ae2:export_bus)item(extendedae:ex_export_bus_part)item(extendedae:tag_export_bus)item(extendedae:mod_export_bus)item(extendedae:precise_export_bus)item(extendedae:threshold_export_bus))or(item(ae2:storage_bus)item(extendedae:tag_storage_bus)item(extendedae:mod_storage_bus)item(extendedae:precise_storage_bus))or(item(ae2:energy_acceptor)item(ae2:cable_energy_acceptor))or(item(ae2:interface)item(ae2:cable_interface))item(ae2:controller)item(ae2:chest)item(ae2:cell_workbench)item(ae2:io_port)item(ae2:annihilation_plane)item(ae2:terminal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					id: "00AD85B635EDDBC0"
+					item: "createdieselgenerators:distillation_controller"
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 17.0d
-		}
-		{
-			dependencies: ["59831FBE15050279"]
-			id: "7EE724ED9DF1EC5B"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "025EAAFB09C988EB"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:plates/silicon)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 12.0d
-		}
-		{
-			dependencies: ["2902DA1D51BD15F5"]
-			id: "4ED71E3B33B3767B"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "76E993A386C0CB42"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:silicon)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: 11.0d
+			x: 15.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
-				"3DFED24F6C44D5E5"
-				"28AFE3C3BEFB431A"
-				"507D9B36A230C6E4"
+				"7CE3BF3F7F7FC1D9"
 			]
-			id: "595763DE79D9D85C"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "58A4558EF6FE7F97"
-				item: { count: 1, id: "cmi:smart_mechanism_augment" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 15.0d
-		}
-		{
-			dependencies: ["0FA1A601134C5105"]
-			id: "61945930632D77AB"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [
-				{
-					id: "2DB393AC97011414"
-					item: { components: { "ftbfiltersystem:filter": "or(item(modernfoundry:seared_stone_bucket)item(modernfoundry:scorched_stone_bucket))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-					type: "item"
-				}
-				{
-					id: "6CA4942DA9B8E7C6"
-					item: { count: 1, id: "cmi:silicon_mixture" }
-					type: "item"
-				}
-			]
-			x: 16.0d
-			y: 12.0d
-		}
-		{
-			dependencies: ["7CE3BF3F7F7FC1D9"]
-			hide_dependency_lines: true
 			hide_until_deps_complete: false
-			id: "7871FD13E147C0BF"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "288092B20F7A5C1F"
-				item: { count: 1, id: "createdieselgenerators:distillation_controller" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: 18.0d
-		}
-		{
-			dependencies: ["3640CEE4D21C8BB5"]
-			hide_dependency_lines: true
-			id: "2E6AD12E1D0C0CAD"
-			quest_enhance_disable_scroll_paging: false
-			shape: "gear"
-			size: 2.0d
-			tasks: [
-				{
-					id: "02276399D505751E"
-					item: { count: 1, id: "createdieselgenerators:crude_oil_bucket" }
-					type: "item"
-				}
-				{
-					id: "0884998C70A7E324"
-					item: { count: 1, id: "createdieselgenerators:distillation_controller" }
-					type: "item"
-				}
-			]
-			x: 8.0d
-			y: 19.0d
-		}
-		{
-			dependencies: ["7CE3BF3F7F7FC1D9"]
-			id: "41BC9801DF4306F5"
+			id: "00C55399CC674B4A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
-					id: "6BA6515525903D15"
-					item: { count: 1, id: "cmi:kerosene_bucket" }
-					type: "item"
-				}
-				{
-					id: "4701F1173AD89966"
-					item: { count: 1, id: "cmi:sulfric_diesel_bucket" }
-					type: "item"
-				}
-				{
-					id: "6FE004A7432A4781"
-					item: { count: 1, id: "cmi:bitumen_bucket" }
+					id: "1B425C9A31C49825"
+					item: "createdieselgenerators:distillation_controller"
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 19.0d
-		}
-		{
-			dependencies: ["7CE3BF3F7F7FC1D9"]
-			id: "2FA097E7A6BC09C6"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3C3415BCFC55C1B5"
-				item: { count: 1, id: "cmi:conditioned_crude_oil_bucket" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 18.0d
-		}
-		{
-			dependencies: ["0E3481D80180E00C"]
-			id: "42E1247CAB9C154A"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7589D1CFFFE86122"
-				item: { count: 1, id: "cmi:lubricating_oil_bucket" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: 19.0d
-		}
-		{
-			dependencies: ["2916D3E15559DF0C"]
-			id: "7DE20B3E72E41BD0"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "556F070B0E8083BC"
-				item: { count: 1, id: "createdieselgenerators:gasoline_bucket" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: 17.0d
-		}
-		{
-			dependencies: ["7FA0A97798CCF465"]
-			id: "7E898FFFAF9649C3"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4437829E0F30633F"
-				item: { count: 1, id: "cmi:sulfric_diesel_bucket" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 20.0d
-		}
-		{
-			dependencies: ["7FA0A97798CCF465"]
-			id: "1152A30182414053"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3EFC35703CD51BD7"
-				item: { count: 1, id: "cmi:kerosene_bucket" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 21.0d
-		}
-		{
-			dependencies: ["11B2066810421699"]
-			id: "29D9124A693B9AD4"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5FC4800E5E935E8C"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:dusts/sulfur)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: 21.0d
-		}
-		{
-			dependencies: ["11B2066810421699"]
-			id: "3AB9D7ACE7343F55"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "08ED6786D29F6A81"
-				item: { count: 1, id: "createdieselgenerators:diesel_bucket" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 22.0d
-		}
-		{
-			dependencies: ["2916D3E15559DF0C"]
-			id: "47407E234B6C5840"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "234AB75B0DBD0437"
-				item: { count: 1, id: "cmi:naphtha_bucket" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 23.0d
-		}
-		{
-			dependencies: ["7CE3BF3F7F7FC1D9"]
-			id: "46ABF922DC2B2A21"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3C7931161B871AAD"
-				recipe_focus: { count: 1, id: "createcraftedbeginning:gas_canister" }
-				title: "取样轻烯烃（气罐或气球，至少 50 GU）"
-				type: "custom"
-			}]
-			x: 12.0d
-			y: 24.0d
-		}
-		{
-			dependencies: ["46ABF922DC2B2A21"]
-			id: "2AA48B9D62C40422"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "70D267E8514A316B"
-				item: { count: 1, id: "cmi:light_silicone_ether_bucket" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: 23.0d
-		}
-		{
-			dependencies: ["2B95E0E6947D013C"]
-			id: "5D9FCDBEE3B7C761"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7922AEC71B24966A"
-				item: { count: 1, id: "cmi:polysilicone_ether_bucket" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: 24.0d
+			x: 15.5d
+			y: -1.73d
+			size: 1.0d
+			shape: "square"
 		}
 		{
 			dependencies: [
-				"693C6976F07FA0F5"
-				"2809F6E25BE835B0"
-				"05D42E0B78A3982E"
+				"7CE3BF3F7F7FC1D9"
 			]
-			id: "7E0B459E8BE8DCD9"
+			id: "7FA0A97798CCF465"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
-					id: "751616D9B0DF7553"
-					item: { count: 1, id: "cmi:silicon_rubber" }
+					id: "03F8EAC3561F4B8B"
+					item: "cmi:kerosene_bucket"
 					type: "item"
 				}
 				{
-					id: "167F78678708A73C"
-					item: { components: { "ftbfiltersystem:filter": "item_tag(c:plates/silicon_rubber)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					id: "28BFAC296D5D0ADD"
+					item: "cmi:sulfric_diesel_bucket"
+					type: "item"
+				}
+				{
+					id: "679088313DB1050F"
+					item: "cmi:bitumen_bucket"
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: 23.0d
+			x: 21.7d
+			y: 0.0d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "2E7F8BEDA8150554"
+			dependencies: [
+				"7CE3BF3F7F7FC1D9"
+			]
+			id: "7686008595B8C539"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5CDC106691A5A188"
-				item: { count: 1, id: "modernfoundry:seared_table" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: 22.0d
+			tasks: [
+				{
+					id: "5E49295616ECBE70"
+					item: "cmi:conditioned_crude_oil_bucket"
+					type: "item"
+				}
+			]
+			x: 18.6d
+			y: 0.0d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"7FA0A97798CCF465"
+			]
+			id: "11B2066810421699"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "7901ED2D869D538F"
+					item: "cmi:sulfric_diesel_bucket"
+					type: "item"
+				}
+			]
+			x: 21.7d
+			y: 1.73d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"7FA0A97798CCF465"
+			]
+			id: "2916D3E15559DF0C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "46CF3BAB6BD25C65"
+					item: "cmi:kerosene_bucket"
+					type: "item"
+				}
+			]
+			x: 24.8d
+			y: 0.0d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"2916D3E15559DF0C"
+			]
+			id: "25726C8061FF0AB3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "2CDD7DCAB958CBFC"
+					item: "createdieselgenerators:gasoline_bucket"
+					type: "item"
+				}
+			]
+			x: 24.8d
+			y: -1.73d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			icon: "mekanism:dust_sulfur"
+			dependencies: [
+				"11B2066810421699"
+			]
+			id: "55A9C7A7B27A8822"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "22F3ED8D9B1F7F29"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:dusts/sulfur)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 20.619999999999997d
+			y: 1.84d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"11B2066810421699"
+			]
+			id: "19F77A03547567E0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "76CBEA89E9780792"
+					item: "createdieselgenerators:diesel_bucket"
+					type: "item"
+				}
+			]
+			x: 22.78d
+			y: 1.99d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"2916D3E15559DF0C"
+			]
+			id: "0E3481D80180E00C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "6432C2A563904E0E"
+					item: "cmi:naphtha_bucket"
+					type: "item"
+				}
+			]
+			x: 27.900000000000002d
+			y: 0.0d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"0E3481D80180E00C"
+			]
+			id: "16FAD51B29F98F9A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "0829F116AE03AA4A"
+					item: "cmi:lubricating_oil_bucket"
+					type: "item"
+				}
+			]
+			x: 31.0d
+			y: 0.0d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"7CE3BF3F7F7FC1D9"
+			]
+			id: "77C1F236B853FAAE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "5B9DB50FA362B833"
+					recipe_focus: {
+						count: 1
+						id: "createcraftedbeginning:gas_canister"
+					}
+					type: "custom"
+				}
+			]
+			x: 15.5d
+			y: 1.73d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"77C1F236B853FAAE"
+			]
+			id: "5E07A1EE010AE757"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "7B1DE22539E997C1"
+					item: "cmi:light_silicone_ether_bucket"
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 3.12d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"1570B04A1D692BCC"
+			]
+			id: "2809F6E25BE835B0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "1B6D05A70ECD89B5"
+					item: "modernfoundry:seared_table"
+					type: "item"
+				}
+			]
+			x: 16.58d
+			y: 4.77d
+			icon: "modernfoundry:seared_table"
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			id: "762D51AFDCA86F29"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "58ECA747E29861CF"
+					item: "cmi:vinegar_bucket"
+					type: "item"
+				}
+			]
+			x: 14.42d
+			y: 3.23d
+			size: 1.0d
+			shape: "square"
 		}
 		{
 			dependencies: [
 				"762D51AFDCA86F29"
 				"7CE3BF3F7F7FC1D9"
 			]
-			id: "05BBCB1A5B376B68"
+			id: "05D42E0B78A3982E"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6F9BB0C583CF8F7B"
-				item: { count: 1, id: "cmi:vinegar_acid_bucket" }
-				type: "item"
-			}]
-			x: 18.0d
-			y: 21.0d
+			tasks: [
+				{
+					id: "4613B0604744F0A8"
+					item: "cmi:vinegar_acid_bucket"
+					type: "item"
+				}
+			]
+			x: 14.42d
+			y: 1.84d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			id: "7E3BC52F5390745F"
+			dependencies: [
+				"1570B04A1D692BCC"
+			]
+			id: "5DE46B617DB0CEC6"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0BAA0002F5C76697"
-				item: { count: 1, id: "cmi:vinegar_bucket" }
-				type: "item"
-			}]
-			x: 18.0d
-			y: 19.0d
+			tasks: [
+				{
+					id: "018FA16EF8C96B5B"
+					item: "createdieselgenerators:distillation_controller"
+					type: "item"
+				}
+			]
+			x: 7.28d
+			y: 1.99d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "61D498B3961AF4C6"
+			dependencies: [
+				"2916D3E15559DF0C"
+			]
+			id: "6F36365885BD89B1"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4F512A8EB0BD9F9A"
-				item: { count: 1, id: "createdieselgenerators:distillation_controller" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: 20.0d
+			tasks: [
+				{
+					id: "226649FEDCCAACF6"
+					item: "createdieselgenerators:gasoline_bucket"
+					type: "item"
+				}
+			]
+			x: 24.8d
+			y: 1.73d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["2916D3E15559DF0C"]
-			id: "4F5E05F53B86A55F"
+			dependencies: [
+				"3D5497B8DC0ED5B6"
+			]
+			id: "3B09C0DEB5D3ECB2"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "55827ED5D3317A30"
-				item: { count: 1, id: "createdieselgenerators:gasoline_bucket" }
-				type: "item"
-			}]
-			x: 8.0d
-			y: 21.0d
-		}
-		{
-			dependencies: ["3D5497B8DC0ED5B6"]
-			id: "6C4BC9610FCB54CC"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1525A295150297C1"
-				item: { components: { "ftbquests:missing_item": "steam_letters:steam_bucket" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 23.0d
+			tasks: [
+				{
+					id: "32C9986340F70115"
+					item: "steampowered:steam_bucket"
+					type: "item"
+				}
+			]
+			x: 14.42d
+			y: 6.010000000000001d
+			size: 1.0d
+			shape: "square"
 		}
 		{
 			dependencies: [
 				"3B09C0DEB5D3ECB2"
 				"6F36365885BD89B1"
 			]
-			id: "43AA35FA82B64E7F"
+			id: "654FBA59B16DF4C6"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0305BBE61C26A73D"
-				item: { count: 1, id: "cmi:cracked_gasoline_bucket" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 21.0d
+			tasks: [
+				{
+					id: "36FDD379CBB1E1F7"
+					item: "cmi:cracked_gasoline_bucket"
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 5.9d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["654FBA59B16DF4C6"]
-			id: "76D2E702456DEA80"
+			dependencies: [
+				"654FBA59B16DF4C6"
+			]
+			id: "5B786D0B9FC5A444"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "36AF065D8673593B"
-				recipe_focus: { count: 1, id: "createcraftedbeginning:gas_canister" }
-				title: "取样轻烯烃（气罐或气球，至少 50 GU）"
-				type: "custom"
-			}]
-			x: 6.0d
-			y: 22.0d
+			tasks: [
+				{
+					id: "7A0344280C9F2302"
+					recipe_focus: {
+						count: 1
+						id: "createcraftedbeginning:gas_canister"
+					}
+					type: "custom"
+				}
+			]
+			x: 16.58d
+			y: 6.16d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["654FBA59B16DF4C6"]
-			id: "7D47C93B16633635"
+			dependencies: [
+				"654FBA59B16DF4C6"
+			]
+			id: "0FF8EDFBF1C6AF7A"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7C729A57999CB182"
-				item: { count: 1, id: "cmi:benzene_bucket" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 19.0d
+			tasks: [
+				{
+					id: "472003D510B6E410"
+					item: "cmi:benzene_bucket"
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 7.289999999999999d
+			size: 1.0d
+			shape: "square"
 		}
 		{
 			dependencies: [
 				"654FBA59B16DF4C6"
 				"7CE3BF3F7F7FC1D9"
 			]
-			id: "27DA70F2671FEDE7"
+			id: "660DD436C6CEFCBD"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "79936670E68A00B4"
-				item: { count: 1, id: "cmi:naphtha_bucket" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 20.0d
+			tasks: [
+				{
+					id: "4F144D9E1F5A7801"
+					item: "cmi:naphtha_bucket"
+					type: "item"
+				}
+			]
+			x: 16.58d
+			y: 1.99d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["7CE3BF3F7F7FC1D9"]
-			id: "14EB2EDABF23CB58"
+			dependencies: [
+				"7CE3BF3F7F7FC1D9"
+			]
+			id: "27CAE5D991F9DC02"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "79AF0A0E9ADC851A"
-				item: { count: 1, id: "cmi:phenol_bucket" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 18.0d
+			tasks: [
+				{
+					id: "5A8F40914C66D275"
+					item: "cmi:phenol_bucket"
+					type: "item"
+				}
+			]
+			x: 14.42d
+			y: -1.84d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["135EED5D795BB2D5"]
-			id: "5BB9A30B9E6608B3"
+			dependencies: [
+				"135EED5D795BB2D5"
+			]
+			id: "161C0524EEDE5FC5"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "28E5ED1D45FE6342"
-				item: { count: 1, id: "vintageimprovements:invar_sheet" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 5.0d
+			tasks: [
+				{
+					id: "11968EF567514C7A"
+					item: "vintageimprovements:invar_sheet"
+					type: "item"
+				}
+			]
+			x: 2.02d
+			y: 18.52d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["6229FE133326F148"]
-			id: "517D2D475C8A00A7"
+			dependencies: [
+				"050A77C0A80CFE30"
+			]
+			id: "6229FE133326F148"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5322DB98BA401728"
-				item: { count: 1, id: "ae2:logic_processor" }
-				type: "item"
-			}]
-			x: 8.0d
-			y: 14.0d
+			tasks: [
+				{
+					id: "0E42BAEE6224DCD1"
+					item: "cmi:inscribed_silicon"
+					type: "item"
+				}
+			]
+			x: 2.02d
+			y: 8.79d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["6229FE133326F148"]
+			dependencies: [
+				"6229FE133326F148"
+			]
+			id: "28AFE3C3BEFB431A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "0BB3CD78420BAA50"
+					item: "ae2:logic_processor"
+					type: "item"
+				}
+			]
+			x: 3.64d
+			y: 11.889999999999999d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"6229FE133326F148"
+			]
 			hide_dependent_lines: true
-			id: "2300391D130F6D32"
+			id: "3DFED24F6C44D5E5"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6364955A1673D7A2"
-				item: { count: 1, id: "ae2:calculation_processor" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 14.0d
+			tasks: [
+				{
+					id: "6215EF5AFE5962D2"
+					item: "ae2:calculation_processor"
+					type: "item"
+				}
+			]
+			x: 2.02d
+			y: 11.569999999999999d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"1570B04A1D692BCC"
+			]
+			id: "6681D48E57C00D0D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "07D3BBBF83331727"
+					item: "cmi:raw_etrium"
+					type: "item"
+				}
+				{
+					id: "336D8167387394D4"
+					item: "neoecoae:raw_aluminum_ore"
+					type: "item"
+				}
+			]
+			x: 3.1d
+			y: 17.02d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"6681D48E57C00D0D"
+			]
+			id: "575444E3A9FA8314"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "075C584BB3D96861"
+					item: "alltheores:sapphire_dust"
+					type: "item"
+				}
+			]
+			x: 2.02d
+			y: 17.13d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"575444E3A9FA8314"
+			]
+			id: "1019BCBAAF646D37"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "2A2141A28EC72B6C"
+					item: "alltheores:sapphire"
+					type: "item"
+				}
+			]
+			x: 3.1d
+			y: 14.24d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"6681D48E57C00D0D"
+			]
+			id: "668328B9C89163F6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "4FBC12F1958DFE9F"
+					item: "ad_astra:etrium_ingot"
+					type: "item"
+				}
+			]
+			x: 4.18d
+			y: 14.5d
+			size: 1.0d
+			shape: "square"
 		}
 		{
 			dependencies: [
@@ -950,202 +1378,386 @@
 				"1019BCBAAF646D37"
 				"668328B9C89163F6"
 			]
-			id: "54CDA4976B081386"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2F17E929E2807737"
-				item: { count: 1, id: "ae2:engineering_processor" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: 13.0d
-		}
-		{
-			dependencies: ["050A77C0A80CFE30"]
-			id: "58CE3E8C49655230"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7823F93AAF19797E"
-				item: { count: 1, id: "cmi:inscribed_silicon" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 13.0d
-		}
-		{
-			dependencies: ["575444E3A9FA8314"]
-			id: "077BA514BA867F79"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "33FD40848ADBB70A"
-				item: { count: 1, id: "alltheores:sapphire" }
-				type: "item"
-			}]
-			x: 14.0d
-			y: 15.0d
-		}
-		{
-			dependencies: ["6681D48E57C00D0D"]
-			id: "6EE126EBFC672C82"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7DB2E596D67D5472"
-				item: { count: 1, id: "alltheores:sapphire_dust" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: 16.0d
-		}
-		{
-			dependencies: ["6681D48E57C00D0D"]
-			id: "1AB03E415B07E154"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3F609555D1C1C274"
-				item: { count: 1, id: "ad_astra:etrium_ingot" }
-				type: "item"
-			}]
-			x: 16.0d
-			y: 14.0d
-		}
-		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "3E3731F59FE15D79"
+			id: "507D9B36A230C6E4"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
-					id: "15C11C3C93DD78ED"
-					item: { count: 1, id: "cmi:raw_etrium" }
-					type: "item"
-				}
-				{
-					id: "2561CD37B5DE2594"
-					item: { count: 1, id: "neoecoae:raw_aluminum_ore" }
+					id: "65FABCA7543BC2F0"
+					item: "ae2:engineering_processor"
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: 15.0d
+			x: 4.18d
+			y: 13.11d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["5E07A1EE010AE757"]
-			id: "28B4E3B4E92196AE"
+			dependencies: [
+				"3DFED24F6C44D5E5"
+				"28AFE3C3BEFB431A"
+				"507D9B36A230C6E4"
+			]
+			id: "6095C38E6A48D0AE"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				advancement: "immersiveengineering:multiblocks/mb_refinery"
-				criterion: ""
-				id: "3CB5A514C52116F9"
-				type: "advancement"
-			}]
-			x: 14.0d
-			y: 25.0d
+			tasks: [
+				{
+					id: "123249560536D83A"
+					item: "cmi:smart_mechanism_augment"
+					type: "item"
+				}
+			]
+			x: 2.02d
+			y: 14.35d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "2CD4BCA30516EAC1"
+			dependencies: [
+				"6095C38E6A48D0AE"
+			]
+			icon: "cmi:smart_mechanism"
+			id: "54B7DF3F4B9BD3A4"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3DDAC8174D77EBAC"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:raw_materials/aluminum)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 3.5d
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "6758C3D00AEEFE35"
+					item: "cmi:smart_mechanism"
+					type: "item"
+				}
+				{
+					id: "687C54C73C9BAE56"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "or(or(item(ae2:pattern_provider)item(extendedae:ex_pattern_provider)item(ae2:cable_pattern_provider)item(extendedae:ex_pattern_provider_part)item(advanced_ae:small_adv_pattern_provider)item(advanced_ae:adv_pattern_provider)item(advanced_ae:adv_pattern_provider_part)item(advanced_ae:small_adv_pattern_provider_part))or(item(ae2:formation_plane)item(extendedae:active_formation_plane))or(item(ae2:me_p2p_tunnel)item(ae2:redstone_p2p_tunnel)item(ae2:item_p2p_tunnel)item(ae2:fluid_p2p_tunnel)item(ae2:fe_p2p_tunnel)item(ae2:light_p2p_tunnel)item(appmek:chemical_p2p_tunnel))or(item(ae2:1k_crafting_storage)item(ae2:4k_crafting_storage)item(ae2:16k_crafting_storage)item(ae2:64k_crafting_storage)item(ae2:256k_crafting_storage)item(advanced_ae:quantum_storage_128)item(advanced_ae:quantum_storage_256))or(item(advanced_ae:stock_export_bus_part)item(ae2:export_bus)item(extendedae:ex_export_bus_part)item(extendedae:tag_export_bus)item(extendedae:mod_export_bus)item(extendedae:precise_export_bus)item(extendedae:threshold_export_bus))or(item(ae2:storage_bus)item(extendedae:tag_storage_bus)item(extendedae:mod_storage_bus)item(extendedae:precise_storage_bus))or(item(ae2:energy_acceptor)item(ae2:cable_energy_acceptor))or(item(ae2:interface)item(ae2:cable_interface))item(ae2:controller)item(ae2:chest)item(ae2:cell_workbench)item(ae2:io_port)item(ae2:annihilation_plane)item(ae2:terminal))"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 3.1d
+			y: 19.8d
 		}
 		{
+			dependencies: [
+				"5E07A1EE010AE757"
+			]
+			id: "2B95E0E6947D013C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "71C840F5E444303B"
+					type: "advancement"
+					advancement: "immersiveengineering:multiblocks/mb_refinery"
+					criterion: ""
+				}
+			]
+			x: 16.58d
+			y: 3.38d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"2B95E0E6947D013C"
+			]
+			id: "693C6976F07FA0F5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "5003F6F0E1694F3B"
+					item: "cmi:polysilicone_ether_bucket"
+					type: "item"
+				}
+			]
+			x: 14.42d
+			y: 7.3999999999999995d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"693C6976F07FA0F5"
+				"2809F6E25BE835B0"
+				"05D42E0B78A3982E"
+			]
+			id: "5D4F15DF8FB903D5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "2E90504FD93213E2"
+					item: "cmi:silicon_rubber"
+					type: "item"
+				}
+				{
+					id: "4711E5F4438D85B2"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:plates/silicon_rubber)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 4.51d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			icon: "neoecoae:raw_aluminum_ore"
+			dependencies: [
+				"1570B04A1D692BCC"
+			]
+			id: "16B82E736AC7FDCE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "17C274929566069F"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:raw_materials/aluminum)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 9.3d
+			y: 1.73d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"1570B04A1D692BCC"
+			]
+			hide_dependent_lines: true
+			id: "2849DC36ACEA7681"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "09D87AA6A3F7FF38"
+					item: "cmi:caustic_soda_solution_bucket"
+					type: "item"
+				}
+			]
+			x: 16.58d
+			y: 7.549999999999999d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			icon: "neoecoae:aluminum_dust"
 			dependencies: [
 				"16B82E736AC7FDCE"
 				"2849DC36ACEA7681"
 			]
-			id: "16581D3C88627C32"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "763FBE1B1B08AD36"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:dusts/aluminum)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 7.5d
-		}
-		{
-			dependencies: ["1570B04A1D692BCC"]
-			hide_dependent_lines: true
-			id: "10E04E1771ED7556"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6BC8ABC58D32AB81"
-				item: { count: 1, id: "cmi:caustic_soda_solution_bucket" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 5.5d
-		}
-		{
-			dependencies: ["3709AF32680BD5CD"]
-			id: "2AB4E75775B16268"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "448E2E619CE409B0"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:gears/aluminum)item_tag(c:ingots/aluminum)item_tag(c:nuggets/aluminum)item_tag(c:plates/aluminum)item_tag(c:rods/aluminum))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 6.5d
-		}
-		{
-			dependencies: ["6CCEECDF932F5041"]
-			id: "47A0F636C04ADCBF"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2FEFF4A44BFCF3A6"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:rods/constantan)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["588CB73822918D10"]
-			id: "49ED186698545175"
+			id: "3709AF32680BD5CD"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
-					id: "51D1FAA79B6EF737"
-					item: { components: { "ftbfiltersystem:filter": "item_tag(c:ingots/silver)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-					type: "item"
-				}
-				{
-					id: "7AF7D516252A9C61"
-					item: { components: { "ftbfiltersystem:filter": "item_tag(c:plates/silver)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					id: "78FB17A77B69DE5D"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:dusts/aluminum)"
+						}
+					}
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 12.5d
+			x: 11.32d
+			y: 11.569999999999999d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["407FD936195F18B0"]
-			id: "11BCF74BAF21F107"
+			icon: "alltheores:aluminum_gear"
+			dependencies: [
+				"3709AF32680BD5CD"
+			]
+			id: "2E67A0D67DC38E0A"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "48560F558B07C2F6"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:ingots/electrum)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 8.0d
-			y: 11.5d
+			tasks: [
+				{
+					id: "4BE96ADD16A8C4EC"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "or(item_tag(c:gears/aluminum)item_tag(c:ingots/aluminum)item_tag(c:nuggets/aluminum)item_tag(c:plates/aluminum)item_tag(c:rods/aluminum))"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 19.68d
+			y: 6.16d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["44580C9FC3A043D2"]
-			id: "6643E35EAB578F2C"
+			icon: "vintageimprovements:constantan_rod"
+			dependencies: [
+				"6CCEECDF932F5041"
+			]
+			id: "18830B989C4CB421"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "095579A0EAB28D2A"
-				item: { count: 1, id: "createaddition:electrum_spool" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 10.5d
+			tasks: [
+				{
+					id: "68F425A1BAD6DC96"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:rods/constantan)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 22.24d
+			y: 3.5500000000000003d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			icon: "alltheores:silver_ingot"
+			dependencies: [
+				"588CB73822918D10"
+			]
+			id: "407FD936195F18B0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "45273C1A29F94F3C"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:ingots/silver)"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "49A4D71534675C10"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:plates/silver)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 3.1d
+			y: 15.629999999999999d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			icon: "immersiveengineering:ingot_electrum"
+			dependencies: [
+				"407FD936195F18B0"
+			]
+			id: "44580C9FC3A043D2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "0D8C5A4E33CCFCE9"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:ingots/electrum)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 2.02d
+			y: 12.959999999999999d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"44580C9FC3A043D2"
+			]
+			id: "1C57F09A72DA8E22"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "43C186A840904D65"
+					item: "createaddition:electrum_spool"
+					type: "item"
+				}
+			]
+			x: 2.02d
+			y: 15.739999999999998d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			icon: "immersiveengineering:dust_hop_graphite"
+			dependencies: [
+				"6ED3E5867F2A90AB"
+			]
+			id: "430B1B3285C99CD3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "01D4DC16E9365AFC"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:dusts/hop_graphite)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 3.64d
+			y: 6.33d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			icon: "immersiveengineering:ingot_hop_graphite"
+			dependencies: [
+				"430B1B3285C99CD3"
+			]
+			id: "721C20E88A98122E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "1E82041A14AC257D"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:ingots/hop_graphite)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 3.64d
+			y: 7.719999999999999d
+			size: 1.0d
+			shape: "square"
 		}
 		{
 			dependencies: [
@@ -1153,97 +1765,110 @@
 				"721C20E88A98122E"
 				"050A77C0A80CFE30"
 			]
-			id: "761DCFAB934139FC"
+			id: "6A3204F0275C1DEA"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2DC6754A459579B8"
-				item: { count: 1, id: "ae2:logic_processor" }
-				type: "item"
-			}]
-			x: 10.0d
-			y: 12.5d
+			tasks: [
+				{
+					id: "29250608F682DF5B"
+					item: "ae2:logic_processor"
+					type: "item"
+				}
+			]
+			x: 3.64d
+			y: 9.11d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["430B1B3285C99CD3"]
-			id: "0A0940074FCD030A"
+			icon: "alltheores:silver_gear"
+			dependencies: [
+				"407FD936195F18B0"
+			]
+			id: "7FE4DF4D3DC699B1"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "46BA06DAC2A48C8C"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:ingots/hop_graphite)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 10.0d
+			tasks: [
+				{
+					id: "082396FFAEE8722C"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item_tag(c:gears/silver)"
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 4.18d
+			y: 17.28d
+			size: 1.0d
+			shape: "square"
+		}
+		{
+			dependencies: [
+				"050A77C0A80CFE30"
+			]
+			id: "2C9E29DF253C975B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "775070654F2CF022"
+					item: "create_connected:control_chip"
+					type: "item"
+				}
+			]
+			x: 3.64d
 			y: 10.5d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["6ED3E5867F2A90AB"]
-			id: "7DF74A88DCC34CAB"
+			dependencies: [
+				"721C20E88A98122E"
+			]
+			id: "38BB8180763D8FB1"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "659B38CB45CDD81B"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:dusts/hop_graphite)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 9.5d
+			tasks: [
+				{
+					id: "3BEA6334CAAF0E87"
+					item: {
+						Count: 1
+						id: "immersiveengineering:graphite_electrode"
+						tag: {
+							graphDmg: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			x: 2.02d
+			y: 10.18d
+			size: 1.0d
+			shape: "square"
 		}
 		{
-			dependencies: ["407FD936195F18B0"]
-			id: "42ACAB542757FC17"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2E84225943C108FB"
-				item: { components: { "ftbfiltersystem:filter": "item_tag(c:gears/silver)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
-				type: "item"
-			}]
-			x: 8.0d
-			y: 13.5d
-		}
-		{
-			dependencies: ["050A77C0A80CFE30"]
-			id: "2AE97CB3207A5C4E"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "54AACA21C424F472"
-				item: { count: 1, id: "create_connected:control_chip" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 13.5d
-		}
-		{
-			dependencies: ["721C20E88A98122E"]
-			id: "79FC289C6C976602"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3240CD3BE8C16190"
-				item: { count: 1, id: "immersiveengineering:graphite_electrode" }
-				type: "item"
-			}]
-			x: 8.0d
-			y: 9.5d
-		}
-		{
-			dependencies: ["3640CEE4D21C8BB5"]
-			hide_dependency_lines: true
-			id: "008BE133BC63E955"
+			dependencies: [
+				"3640CEE4D21C8BB5"
+			]
+			icon: "createdieselgenerators:crude_oil_bucket"
+			id: "3385196C9E4B2773"
 			quest_enhance_disable_scroll_paging: false
 			shape: "gear"
 			size: 2.0d
 			tasks: [
 				{
-					id: "786DD72155763A5C"
-					item: { count: 1, id: "createdieselgenerators:crude_oil_bucket" }
+					id: "5447DEFF8CD6B310"
+					item: "createdieselgenerators:crude_oil_bucket"
 					type: "item"
 				}
 				{
-					id: "2C4CA5D36A476C18"
-					item: { count: 1, id: "createdieselgenerators:distillation_controller" }
+					id: "68C183634E50EF3A"
+					item: "createdieselgenerators:distillation_controller"
 					type: "item"
 				}
 			]
-			x: 20.0d
-			y: 17.0d
+			x: 12.4d
+			y: 3.12d
 		}
 	]
 }

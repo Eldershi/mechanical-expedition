@@ -1,0 +1,403 @@
+{
+	id: "47D801AD0E467E60"
+	filename: "expedition_guide_l2"
+	order_index: 10
+	group: "3F6F6965340D666F"
+	icon: {
+		id: "l2hostility:detector_glasses"
+	}
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	quests: [
+		{
+			id: "30C8ABCF69147378"
+			x: 0.0d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "l2hostility:detector_glasses"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "0AF663FAE25424FF"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "039FA78732087E4D"
+				}
+			]
+		}
+		{
+			id: "4CEAF3775D717AA1"
+			x: 0.0d
+			y: -1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "l2hostility:bottle_of_curse"
+			}
+			tasks: [
+				{
+					type: "item"
+					item: "l2hostility:hostility_essence"
+					count: 1
+					consume_items: false
+					id: "1E40C62DEAEA63CF"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "46D67FA05F6E472E"
+				}
+			]
+		}
+		{
+			id: "1A4706D9E3B37CC2"
+			x: 3.1d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "l2hostility:charm_of_looting_1"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "59BDBB617CAA4C2D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "2CAD012FEE04C734"
+				}
+			]
+		}
+		{
+			id: "3B9CA86AD8C0E6C1"
+			x: -1.08d
+			y: -1.84d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "l2hostility:charm_of_looting_2"
+			}
+			tasks: [
+				{
+					type: "item"
+					item: "l2hostility:charm_of_looting_2"
+					count: 1
+					consume_items: false
+					id: "5FF5BEA36E9024CA"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "5771E6D2888DFBE2"
+				}
+			]
+		}
+		{
+			id: "1B01EA5078CD968B"
+			x: 6.2d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "l2hostility:chaos_ingot"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "7D1FFDBAD02713B4"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 6
+					id: "0726D751BCC5CC5A"
+				}
+			]
+		}
+		{
+			id: "5ACC0C851EC69F17"
+			x: 9.3d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "l2hostility:charm_of_looting_3"
+			}
+			tasks: [
+				{
+					type: "item"
+					item: "l2hostility:charm_of_looting_3"
+					count: 1
+					consume_items: false
+					id: "307AB89356FE951F"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "7988E2E26FD02D74"
+				}
+			]
+		}
+		{
+			id: "02F85DB85FAC125C"
+			x: 0.0d
+			y: 1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "l2complements:captured_wind"
+			}
+			tasks: [
+				{
+					type: "item"
+					item: "l2complements:captured_wind"
+					count: 1
+					consume_items: false
+					id: "234D681789C50A2E"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 6
+					id: "68DC6DE7AAB9DC54"
+				}
+			]
+		}
+		{
+			id: "1E9AB9FC3D07967C"
+			x: -1.08d
+			y: 1.84d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "l2hostility:miracle_ingot"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "6A45B03686CDEB70"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "3655CF3CC8D3E50B"
+				}
+			]
+		}
+		{
+			id: "3B01067EC57757FA"
+			x: 0.0d
+			y: 3.12d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "l2hostility:charm_of_looting_4"
+			}
+			tasks: [
+				{
+					type: "item"
+					item: "l2hostility:charm_of_looting_4"
+					count: 1
+					consume_items: false
+					id: "1F996E1D2F06BFA3"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "0EAD8ACDC0C92208"
+				}
+			]
+		}
+		{
+			id: "753DAA6C46149583"
+			x: 6.2d
+			y: -1.73d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "l2hostility:curse_of_envy"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "item"
+					item: "l2hostility:curse_of_envy"
+					count: 1
+					consume_items: false
+					id: "2D664DF34DBBE2E1"
+				}
+			]
+		}
+		{
+			id: "0C643051AF52BFCD"
+			x: -1.08d
+			y: 3.23d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "l2hostility:imagine_breaker"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "item"
+					item: "l2hostility:imagine_breaker"
+					count: 1
+					consume_items: false
+					id: "3D4B603B9E75384A"
+				}
+			]
+		}
+		{
+			id: "33C2CDD3226B1095"
+			x: 9.3d
+			y: 1.73d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "l2hostility:abrahadabra"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "2731A0D9EC354DDF"
+				}
+			]
+		}
+		{
+			id: "6D6772639D30ED44"
+			x: 1.08d
+			y: 1.99d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "l2hostility:divinity_light"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "1822EBC79ABA2489"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "7633DF73593720FB"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:30c8abcf69147378"
+				"q:4ceaf3775d717aa1"
+			]
+		}
+		{
+			nodes: [
+				"q:30c8abcf69147378"
+				"q:1a4706d9e3b37cc2"
+			]
+		}
+		{
+			nodes: [
+				"q:30c8abcf69147378"
+				"q:3b9ca86ad8c0e6c1"
+			]
+		}
+		{
+			nodes: [
+				"q:1a4706d9e3b37cc2"
+				"q:1b01ea5078cd968b"
+			]
+		}
+		{
+			nodes: [
+				"q:1b01ea5078cd968b"
+				"q:5acc0c851ec69f17"
+			]
+		}
+		{
+			nodes: [
+				"q:30c8abcf69147378"
+				"q:2f85db85fac125c"
+			]
+		}
+		{
+			nodes: [
+				"q:30c8abcf69147378"
+				"q:1e9ab9fc3d07967c"
+			]
+		}
+		{
+			nodes: [
+				"q:2f85db85fac125c"
+				"q:1e9ab9fc3d07967c"
+			]
+		}
+		{
+			nodes: [
+				"q:1e9ab9fc3d07967c"
+				"q:3b01067ec57757fa"
+			]
+		}
+		{
+			nodes: [
+				"q:1b01ea5078cd968b"
+				"q:753daa6c46149583"
+			]
+		}
+		{
+			nodes: [
+				"q:3b01067ec57757fa"
+				"q:c643051af52bfcd"
+			]
+		}
+		{
+			nodes: [
+				"q:5acc0c851ec69f17"
+				"q:33c2cdd3226b1095"
+			]
+		}
+		{
+			nodes: [
+				"q:3b01067ec57757fa"
+				"q:33c2cdd3226b1095"
+			]
+		}
+		{
+			nodes: [
+				"q:30c8abcf69147378"
+				"q:6d6772639d30ed44"
+			]
+		}
+	]
+	quest_links: [ ]
+}

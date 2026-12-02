@@ -1,173 +1,183 @@
 {
 	id: "5021A923B4BF260B"
 	filename: "research_technology_b_processing"
-	title: "常规加工、晶体与浇铸"
 	group: "050255AE19A93344"
 	order_index: 24
-	icon: { id: "create:crushing_wheel" }
+	icon: {
+		id: "create:crushing_wheel"
+	}
 	consume_items: false
 	default_quest_shape: "circle"
 	default_hide_dependency_lines: false
 	quests: [
 		{
 			id: "6C3E873376A0F04E"
-			title: "粉碎轮"
 			icon: "create:crushing_wheel"
-			x: -3.82d
-			y: -5.216d
+			x: 0.0d
+			y: 1.73d
 			optional: false
-			tasks: [{
-				id: "625668ADD162887C"
-				type: "item"
-				item: "create:crushing_wheel"
-				count: 1
-				consume_items: false
-				only_from_crafting: false
-				title: "粉碎轮"
-			}]
-			description: ["将成对粉碎轮相向驱动，用于矿物粉碎。"]
+			tasks: [
+				{
+					id: "625668ADD162887C"
+					type: "item"
+					item: "create:crushing_wheel"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
 		}
 		{
 			id: "612EDE8554525701"
-			title: "末影接口合金炉"
 			icon: "enderio:alloy_smelter"
-			x: -1.261d
-			y: -4.621d
+			x: 3.1d
+			y: 1.73d
 			optional: false
-			tasks: [{
-				id: "10688CFFC44AA551"
-				type: "item"
-				item: "enderio:alloy_smelter"
-				count: 1
-				consume_items: false
-				only_from_crafting: false
-				title: "末影接口合金炉"
-			}]
-			description: ["为合金炉接入电力并按配方放入原料。"]
+			tasks: [
+				{
+					id: "10688CFFC44AA551"
+					type: "item"
+					item: "enderio:alloy_smelter"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
 		}
 		{
 			id: "0F239BA7C812F3F0"
-			title: "通电熔炼机"
 			icon: "mekanism:energized_smelter"
-			x: -8.378d
-			y: 1.343d
+			x: 6.2d
+			y: 1.73d
 			optional: true
-			tasks: [{
-				id: "409B5C27935118BC"
-				type: "item"
-				item: "mekanism:energized_smelter"
-				count: 1
-				consume_items: false
-				only_from_crafting: false
-				title: "通电熔炼机"
-			}]
-			description: ["使用通电熔炼机完成电力烧炼。"]
+			tasks: [
+				{
+					id: "409B5C27935118BC"
+					type: "item"
+					item: "mekanism:energized_smelter"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
 		}
 		{
 			id: "4C03B80A782716C4"
-			title: "机械锯"
 			icon: "create:mechanical_saw"
-			x: -7.521d
-			y: 2.816d
+			x: 9.3d
+			y: 1.73d
 			optional: true
-			tasks: [{
-				id: "3E20D5A765941B2F"
-				type: "item"
-				item: "create:mechanical_saw"
-				count: 1
-				consume_items: false
-				only_from_crafting: false
-				title: "机械锯"
-			}]
-			description: ["给机械锯供给旋转动力，可锯切木料。"]
+			tasks: [
+				{
+					id: "3E20D5A765941B2F"
+					type: "item"
+					item: "create:mechanical_saw"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
 		}
 		{
 			id: "71540ED470BA2932"
-			title: "注液器"
 			icon: "create:spout"
-			x: -6.01d
-			y: 2.467d
+			x: 12.4d
+			y: 1.73d
 			optional: false
-			tasks: [{
-				id: "75E8DEF5FAC54F11"
-				type: "item"
-				item: "create:spout"
-				count: 1
-				consume_items: false
-				only_from_crafting: false
-				title: "注液器"
-			}]
-			description: ["由流体管供液，用注液器向传送带上的物品注液。"]
+			tasks: [
+				{
+					id: "75E8DEF5FAC54F11"
+					type: "item"
+					item: "create:spout"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
 		}
 		{
 			id: "00C17E01F2DA4B2A"
-			title: "浇铸时保留板模"
 			icon: "modernfoundry:seared_table"
-			x: 6.523d
-			y: 2.398d
+			x: 12.4d
+			y: 0.0d
 			optional: false
-			tasks: [{
-				id: "64FE34B55F0131F0"
-				type: "checkmark"
-				title: "完成操作"
-			}]
-			description: ["用 Hexa 浇铸台浇出硅橡胶板，检查可重复使用的板模仍在。"]
+			tasks: [
+				{
+					id: "64FE34B55F0131F0"
+					type: "checkmark"
+				}
+			]
+			size: 1.0d
+			shape: "circle"
 		}
 		{
 			id: "5450BE78E1AB7DF5"
-			title: "机械压机压制石英棱镜"
 			icon: "create:mechanical_press"
-			x: 4.039d
-			y: 5.793d
+			x: -1.08d
+			y: 1.84d
 			optional: false
-			tasks: [{
-				id: "5071D98DF1873387"
-				type: "checkmark"
-				title: "完成操作"
-			}]
-			description: ["使用压机和搅拌盆压实纯净石英粉与晶体催生剂。"]
+			tasks: [
+				{
+					id: "5071D98DF1873387"
+					type: "checkmark"
+				}
+			]
+			size: 1.0d
+			shape: "circle"
 		}
 		{
 			id: "0BAB052634EDF208"
-			title: "焦炉制焦与杂酚油"
 			icon: "immersiveengineering:cokebrick"
-			x: -0.431d
-			y: 3.255d
+			x: 0.0d
+			y: 0.0d
 			optional: false
-			tasks: [{
-				id: "4B91D458FA847053"
-				type: "item"
-				item: "immersiveengineering:cokebrick"
-				count: 1
-				consume_items: false
-				only_from_crafting: false
-			}]
-			description: ["用焦炉砖搭建沉浸工程焦炉。放入煤，收集焦炭和杂酚油。"]
+			tasks: [
+				{
+					id: "4B91D458FA847053"
+					type: "item"
+					item: "immersiveengineering:cokebrick"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
 		}
 		{
 			id: "5B02E6F0F60D4F82"
-			title: "冶炼炉控制器"
 			icon: "modernfoundry:smeltery_controller"
-			x: 3.033d
-			y: 2.182d
+			x: 3.1d
+			y: 0.0d
 			optional: true
-			tasks: [{
-				id: "3DB20DDD3ABA24EC"
-				type: "item"
-				item: "modernfoundry:smeltery_controller"
-				count: 1
-				consume_items: false
-				only_from_crafting: false
-				title: "冶炼炉控制器"
-			}]
-			description: ["搭建 Hexa 冶炼炉，可熔融材料并将流体引到浇铸部件。"]
+			tasks: [
+				{
+					id: "3DB20DDD3ABA24EC"
+					type: "item"
+					item: "modernfoundry:smeltery_controller"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
 		}
 		{
 			id: "421E9705D7334039"
-			title: "机械压机"
 			icon: "create:mechanical_press"
-			x: 3.123d
-			y: 3.672d
+			x: 9.3d
+			y: 0.0d
 			optional: false
 			tasks: [
 				{
@@ -177,744 +187,170 @@
 					count: 1
 					consume_items: false
 					only_from_crafting: false
-					title: "机械压机"
 				}
 				{
 					id: "10355AFE3E99D9E2"
 					type: "checkmark"
-					title: "完成操作"
 				}
 			]
-			description: ["将材料放在置物台或传送带上，在机械压机下进行压制。"]
+			size: 1.0d
+			shape: "circle"
 		}
 		{
 			id: "28AF43E6C8A64B86"
-			title: "离心机"
 			icon: "vintageimprovements:centrifuge"
-			x: -0.755d
-			y: 6.397d
+			x: 2.02d
+			y: 1.84d
 			optional: true
-			tasks: [{
-				id: "77B944C2713E84EF"
-				type: "item"
-				item: "vintageimprovements:centrifuge"
-				count: 1
-				consume_items: false
-				only_from_crafting: false
-				title: "离心机"
-			}]
-			description: ["给 Vintage 离心机供给旋转动力，按配方分离原料。"]
+			tasks: [
+				{
+					id: "77B944C2713E84EF"
+					type: "item"
+					item: "vintageimprovements:centrifuge"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
 		}
 		{
 			id: "11035EC084244524"
-			title: "两铁一镍制殷钢"
 			icon: "alltheores:invar_ingot"
-			x: -0.999d
-			y: -3.224d
+			x: 6.2d
+			y: 0.0d
 			optional: false
-			tasks: [{
-				id: "671AD7E2B708F831"
-				type: "checkmark"
-				title: "完成操作"
-			}]
-			description: [
-				"{image:expedition_research:textures/quests/b797c00bc73bd2c5f4916fb2.png width:32 height:32 align:center}"
-				"{image:expedition_research:textures/quests/e897aa687a46fea365bf2ad5.png width:240 height:98 align:center}"
-				"选定感应炉配方：2铁锭＋1镍锭，另有/粉末等路线可查。"
-				"配置感应炉运行一批并收3殷钢。"
-				"原料按选定配方消耗，得到3殷钢。不是把所有配方合并为全部满足。"
-				"按对应配方制金属板或用作不锈钢添加剂。"
+			tasks: [
+				{
+					id: "671AD7E2B708F831"
+					type: "checkmark"
+				}
 			]
+			size: 1.0d
+			shape: "circle"
 		}
 		{
 			id: "20269AD060F1C264"
-			title: "生产纯净石英棱镜"
 			icon: "cmi:pure_quartz_prism"
-			x: 5.525d
-			y: 6.73d
+			x: 5.12d
+			y: 1.84d
 			optional: false
-			tasks: [{
-				id: "611EB3CBB573FE61"
-				type: "item"
-				item: "cmi:pure_quartz_prism"
-				count: 1
-				consume_items: false
-				only_from_crafting: false
-			}]
-			description: ["在机械动力搅拌盆中用压机压实纯净石英粉与晶体催生剂。"]
+			tasks: [
+				{
+					id: "611EB3CBB573FE61"
+					type: "item"
+					item: "cmi:pure_quartz_prism"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
 		}
 		{
 			id: "0EBD5EBF7494202A"
-			title: "酿造台"
 			icon: "minecraft:brewing_stand"
-			x: -4.138d
-			y: -3.807d
+			x: 8.22d
+			y: 1.84d
 			optional: true
-			tasks: [{
-				id: "5E27D7AA09845E57"
-				type: "item"
-				item: "minecraft:brewing_stand"
-				count: 1
-				consume_items: false
-				only_from_crafting: false
-				title: "酿造台"
-			}]
-			description: ["用酿造台配制药水，自动化时可用漏斗接入原料。"]
+			tasks: [
+				{
+					id: "5E27D7AA09845E57"
+					type: "item"
+					item: "minecraft:brewing_stand"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
 		}
 	]
 	quest_links: [
 		{
 			id: "03D4BE1A75EF3455"
 			linked_quest: "304F1C5501224675"
-			x: -8.203d
-			y: -4.332d
+			x: 12.4d
+			y: -1.73d
 			size: 0.75d
 			shape: "rsquare"
 		}
 		{
 			id: "0205DD6EF78972D1"
 			linked_quest: "7986071E20EEF73C"
-			x: 8.525d
-			y: 6.73d
+			x: 11.32d
+			y: -1.84d
 			size: 0.75d
 			shape: "rsquare"
 		}
 		{
 			id: "5B70AAA61B0814AD"
 			linked_quest: "1671818ACB0646EB"
-			x: -0.475d
-			y: 8.43d
+			x: 13.48d
+			y: -1.99d
 			size: 0.75d
 			shape: "rsquare"
 		}
 		{
 			id: "35F49B0BA7119F1C"
 			linked_quest: "425F3F780114BFE2"
-			x: -8.525d
-			y: -7.87d
-			shape: "rsquare"
+			x: 12.4d
+			y: -3.12d
 			size: 1.0d
+			shape: "rsquare"
 		}
 		{
 			id: "65A156D7906FA0D1"
 			linked_quest: "0EE4E05A8A4330D6"
-			x: -4.439d
-			y: -7.202d
-			shape: "rsquare"
+			x: 11.32d
+			y: -3.23d
 			size: 1.0d
-		}
-		{
-			id: "5A2EF0F0E904F860"
-			linked_quest: "304F1C5501224675"
-			x: 6.0d
-			y: -10.4d
 			shape: "rsquare"
-			size: 1.0d
 		}
 		{
 			id: "0013B21715C73C0A"
 			linked_quest: "6E87F1A6C2A966BD"
-			x: 9.0d
-			y: -7.4d
+			x: 13.48d
+			y: -3.38d
 			size: 0.75d
 			shape: "rsquare"
 		}
 		{
 			id: "24D839F9B93DE812"
 			linked_quest: "3B327E8B7CC4A27E"
-			x: 0.0d
-			y: -10.4d
+			x: 12.4d
+			y: -4.51d
 			size: 0.75d
 			shape: "rsquare"
 		}
 	]
-	images: [
-		{
-			x: -7.56d
-			y: -5.645d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:84cb3322-91fe-573b-b7c7-bf5b5aece9b7"
-		}
-		{
-			x: -6.918d
-			y: -6.957d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:a2eb5c04-72d1-5eda-8bf5-0a56a4786ced"
-		}
-		{
-			x: -6.742d
-			y: -4.627d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:af733ffd-da3b-500b-b650-ef2500c6e629"
-		}
-		{
-			x: -5.281d
-			y: -4.921d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:c34b3257-b4f0-5271-908f-2431695bbb97"
-		}
-		{
-			x: -5.889d
-			y: -4.428d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:1a5cc110-227a-55c4-80f8-78fc4bcc1aec"
-		}
-		{
-			x: -3.575d
-			y: -4.525d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:d6bb95cf-219d-5038-948e-4a97ca5a164b"
-		}
-		{
-			x: -8.261d
-			y: -2.44d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:f7dbca0e-30a7-58f2-ba8a-599a557dd754"
-		}
-		{
-			x: -8.32d
-			y: -0.549d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:47f2d4a3-2308-5f22-a507-951fe5b01af2"
-		}
-		{
-			x: -7.976d
-			y: -1.949d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:3bad58d3-e0ba-50f7-851e-f0c0b42d8cb1"
-		}
-		{
-			x: -7.748d
-			y: 0.433d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:22859aa7-6248-5748-8454-99f1f16f8442"
-		}
-		{
-			x: -7.472d
-			y: -2.066d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:a286b1bc-85e2-546d-ab46-b14910811fae"
-		}
-		{
-			x: -6.741d
-			y: 0.201d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:880bcaa7-09cb-5132-9210-41a0a3261262"
-		}
-		{
-			x: -3.294d
-			y: -2.089d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:61395cb5-978b-5a71-b13c-da5aa6c4d300"
-		}
-		{
-			x: 1.614d
-			y: 0.155d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:e958cd80-62c6-5017-99a1-4ec0f3874687"
-		}
-		{
-			x: -4.122d
-			y: -0.957d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:18df94b6-0b93-5c7f-a260-145d5ccd104c"
-		}
-		{
-			x: -0.042d
-			y: 2.418d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:4c3add38-c58e-5176-9443-26a2eefdd297"
-		}
-		{
-			x: -5.612d
-			y: -1.803d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:8a7913f4-00b4-5068-8c04-3261d54b460b"
-		}
-		{
-			x: -3.022d
-			y: 0.726d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:eec88710-3993-5f9e-8a7e-e6c75000da13"
-		}
-		{
-			x: -4.458d
-			y: -2.161d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:960e5186-0f34-5bc2-9c69-77eab9fa0cf8"
-		}
-		{
-			x: -0.712d
-			y: 0.011d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:18cc92ad-454b-5ec9-8f62-23e9872de736"
-		}
-		{
-			x: -4.428d
-			y: -1.664d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:7ae91e15-476a-5ee7-9154-732d43c34811"
-		}
-		{
-			x: -0.652d
-			y: 1.004d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:b11f796f-046b-55aa-9ee3-af539c075681"
-		}
-		{
-			x: -5.72d
-			y: -0.756d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:6f435170-850d-505c-bda2-c9808e90f13f"
-		}
-		{
-			x: -3.238d
-			y: 2.821d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:65c57b58-52fe-5c1e-a270-435e5055b53d"
-		}
-		{
-			x: -8.31d
-			y: -5.511d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:e744fd49-f94f-5880-bfe7-5e540676bc38"
-		}
-		{
-			x: -8.418d
-			y: -6.691d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:3f05a893-503a-57fa-b516-9a87f728b450"
-		}
-		{
-			x: -6.948d
-			y: -5.289d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:9f825749-d280-5a76-aebb-cb0edd840309"
-		}
-		{
-			x: -5.694d
-			y: -6.245d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:b5f9f8a9-c2a7-581f-989b-39be2e97a9f7"
-		}
-		{
-			x: -7.01d
-			y: -5.698d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:b478ddbd-9578-571e-a21a-69f029184d51"
-		}
-		{
-			x: -5.818d
-			y: -7.064d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:6f3fb12f-1c95-51fb-a58e-13d3c015e464"
-		}
-		{
-			x: -3.669d
-			y: 3.085d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:12a8dcc7-7ced-5e6e-87b0-8c810004f8fd"
-		}
-		{
-			x: -1.327d
-			y: 3.703d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:9993872f-d80d-56b2-b821-5362365b30e5"
-		}
-		{
-			x: -3.704d
-			y: 3.591d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:4e8a98a7-d82f-51ac-a059-eef4571a57e1"
-		}
-		{
-			x: -1.398d
-			y: 4.715d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:d75b0d4d-1419-54e5-82a6-5f794505905e"
-		}
-		{
-			x: -3.35d
-			y: 1.054d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:98fa21dd-0d5a-5acd-8df8-bf7f0efdad55"
-		}
-		{
-			x: -0.689d
-			y: -0.359d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:5cae6d93-c8d8-5977-9f5d-2f3b5d512d5a"
-		}
-		{
-			x: -1.174d
-			y: -4.155d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:bd3baeab-daee-5483-885c-0798edf4f309"
-		}
-		{
-			x: -1.086d
-			y: -3.69d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:f802f352-d9cd-5057-9637-bb6cba5cd728"
-		}
-		{
-			x: 4.534d
-			y: 6.105d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:e3d01a6c-c0fc-59ed-9485-8bff85ce3499"
-		}
-		{
-			x: 5.03d
-			y: 6.418d
-			width: 0.0d
-			height: 0.0d
-			rotation: 0.0d
-			image: "quest_enhance:textures/icons/decorative_anchor.png"
-			dev: false
-			quest_enhance_exclude_from_box_selection: true
-			click_action: "none:quest_enhance:decorative_anchor:39ab8fd5-6dda-5487-b7de-23f86cc015ee"
-		}
-	]
 	quest_enhance_decorative_lines: [
 		{
-			nodes: ["l:3d4be1a75ef3455" "a:af733ffd-da3b-500b-b650-ef2500c6e629"]
+			nodes: [
+				"q:421e9705d7334039"
+				"q:c17e01f2da4b2a"
+			]
 		}
 		{
-			nodes: ["a:af733ffd-da3b-500b-b650-ef2500c6e629" "a:c34b3257-b4f0-5271-908f-2431695bbb97"]
+			nodes: [
+				"q:bab052634edf208"
+				"q:5b02e6f0f60d4f82"
+			]
 		}
 		{
-			nodes: ["a:c34b3257-b4f0-5271-908f-2431695bbb97" "q:6c3e873376a0f04e"]
+			nodes: [
+				"q:11035ec084244524"
+				"q:421e9705d7334039"
+			]
 		}
 		{
-			nodes: ["l:3d4be1a75ef3455" "a:1a5cc110-227a-55c4-80f8-78fc4bcc1aec"]
-		}
-		{
-			nodes: ["a:1a5cc110-227a-55c4-80f8-78fc4bcc1aec" "a:d6bb95cf-219d-5038-948e-4a97ca5a164b"]
-		}
-		{
-			nodes: ["a:d6bb95cf-219d-5038-948e-4a97ca5a164b" "q:612ede8554525701"]
-		}
-		{
-			nodes: ["l:3d4be1a75ef3455" "a:f7dbca0e-30a7-58f2-ba8a-599a557dd754"]
-		}
-		{
-			nodes: ["a:f7dbca0e-30a7-58f2-ba8a-599a557dd754" "a:47f2d4a3-2308-5f22-a507-951fe5b01af2"]
-		}
-		{
-			nodes: ["a:47f2d4a3-2308-5f22-a507-951fe5b01af2" "q:f239ba7c812f3f0"]
-		}
-		{
-			nodes: ["l:3d4be1a75ef3455" "a:3bad58d3-e0ba-50f7-851e-f0c0b42d8cb1"]
-		}
-		{
-			nodes: ["a:3bad58d3-e0ba-50f7-851e-f0c0b42d8cb1" "a:22859aa7-6248-5748-8454-99f1f16f8442"]
-		}
-		{
-			nodes: ["a:22859aa7-6248-5748-8454-99f1f16f8442" "q:4c03b80a782716c4"]
-		}
-		{
-			nodes: ["l:3d4be1a75ef3455" "a:a286b1bc-85e2-546d-ab46-b14910811fae"]
-		}
-		{
-			nodes: ["a:a286b1bc-85e2-546d-ab46-b14910811fae" "a:880bcaa7-09cb-5132-9210-41a0a3261262"]
-		}
-		{
-			nodes: ["a:880bcaa7-09cb-5132-9210-41a0a3261262" "q:71540ed470ba2932"]
-		}
-		{
-			nodes: ["l:3d4be1a75ef3455" "a:61395cb5-978b-5a71-b13c-da5aa6c4d300"]
-		}
-		{
-			nodes: ["a:61395cb5-978b-5a71-b13c-da5aa6c4d300" "a:e958cd80-62c6-5017-99a1-4ec0f3874687"]
-		}
-		{
-			nodes: ["a:e958cd80-62c6-5017-99a1-4ec0f3874687" "q:c17e01f2da4b2a"]
-		}
-		{
-			nodes: ["l:3d4be1a75ef3455" "a:18df94b6-0b93-5c7f-a260-145d5ccd104c"]
-		}
-		{
-			nodes: ["a:18df94b6-0b93-5c7f-a260-145d5ccd104c" "a:4c3add38-c58e-5176-9443-26a2eefdd297"]
-		}
-		{
-			nodes: ["a:4c3add38-c58e-5176-9443-26a2eefdd297" "q:5450be78e1ab7df5"]
-		}
-		{
-			nodes: ["l:3d4be1a75ef3455" "a:8a7913f4-00b4-5068-8c04-3261d54b460b"]
-		}
-		{
-			nodes: ["a:8a7913f4-00b4-5068-8c04-3261d54b460b" "a:eec88710-3993-5f9e-8a7e-e6c75000da13"]
-		}
-		{
-			nodes: ["a:eec88710-3993-5f9e-8a7e-e6c75000da13" "q:bab052634edf208"]
-		}
-		{
-			nodes: ["l:3d4be1a75ef3455" "a:960e5186-0f34-5bc2-9c69-77eab9fa0cf8"]
-		}
-		{
-			nodes: ["a:960e5186-0f34-5bc2-9c69-77eab9fa0cf8" "a:18cc92ad-454b-5ec9-8f62-23e9872de736"]
-		}
-		{
-			nodes: ["a:18cc92ad-454b-5ec9-8f62-23e9872de736" "q:5b02e6f0f60d4f82"]
-		}
-		{
-			nodes: ["l:3d4be1a75ef3455" "a:7ae91e15-476a-5ee7-9154-732d43c34811"]
-		}
-		{
-			nodes: ["a:7ae91e15-476a-5ee7-9154-732d43c34811" "a:b11f796f-046b-55aa-9ee3-af539c075681"]
-		}
-		{
-			nodes: ["a:b11f796f-046b-55aa-9ee3-af539c075681" "q:421e9705d7334039"]
-		}
-		{
-			nodes: ["l:3d4be1a75ef3455" "a:6f435170-850d-505c-bda2-c9808e90f13f"]
-		}
-		{
-			nodes: ["a:6f435170-850d-505c-bda2-c9808e90f13f" "a:65c57b58-52fe-5c1e-a270-435e5055b53d"]
-		}
-		{
-			nodes: ["a:65c57b58-52fe-5c1e-a270-435e5055b53d" "q:28af43e6c8a64b86"]
-		}
-		{
-			nodes: ["l:3d4be1a75ef3455" "a:e744fd49-f94f-5880-bfe7-5e540676bc38"]
-		}
-		{
-			nodes: ["a:e744fd49-f94f-5880-bfe7-5e540676bc38" "a:3f05a893-503a-57fa-b516-9a87f728b450"]
-		}
-		{
-			nodes: ["a:3f05a893-503a-57fa-b516-9a87f728b450" "l:35f49b0ba7119f1c"]
-		}
-		{
-			nodes: ["l:3d4be1a75ef3455" "a:9f825749-d280-5a76-aebb-cb0edd840309"]
-		}
-		{
-			nodes: ["a:9f825749-d280-5a76-aebb-cb0edd840309" "a:b5f9f8a9-c2a7-581f-989b-39be2e97a9f7"]
-		}
-		{
-			nodes: ["a:b5f9f8a9-c2a7-581f-989b-39be2e97a9f7" "l:65a156d7906fa0d1"]
-		}
-		{
-			nodes: ["q:20269ad060f1c264" "l:205dd6ef78972d1"]
-		}
-		{
-			nodes: ["l:5b70aaa61b0814ad" "q:5450be78e1ab7df5"]
-		}
-		{
-			nodes: ["q:612ede8554525701" "a:bd3baeab-daee-5483-885c-0798edf4f309"]
-		}
-		{
-			nodes: ["a:bd3baeab-daee-5483-885c-0798edf4f309" "a:f802f352-d9cd-5057-9637-bb6cba5cd728"]
-		}
-		{
-			nodes: ["a:f802f352-d9cd-5057-9637-bb6cba5cd728" "q:11035ec084244524"]
-		}
-		{
-			nodes: ["q:5450be78e1ab7df5" "a:e3d01a6c-c0fc-59ed-9485-8bff85ce3499"]
-		}
-		{
-			nodes: ["a:e3d01a6c-c0fc-59ed-9485-8bff85ce3499" "a:39ab8fd5-6dda-5487-b7de-23f86cc015ee"]
-		}
-		{
-			nodes: ["a:39ab8fd5-6dda-5487-b7de-23f86cc015ee" "q:20269ad060f1c264"]
-		}
-		{
-			nodes: ["l:3d4be1a75ef3455" "q:ebd5ebf7494202a"]
+			nodes: [
+				"q:5b02e6f0f60d4f82"
+				"q:11035ec084244524"
+			]
 		}
 	]
-	quest_enhance_hidden_dependency_lines: [ ]
 }

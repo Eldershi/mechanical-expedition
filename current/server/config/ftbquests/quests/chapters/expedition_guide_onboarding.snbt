@@ -1,0 +1,287 @@
+{
+	id: "2CC558531AB829E6"
+	filename: "expedition_guide_onboarding"
+	order_index: 0
+	group: "6A6C7C5BAEF247E2"
+	icon: {
+		id: "sophisticatedbackpacks:backpack"
+	}
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	quests: [
+		{
+			id: "115A71BDF7081B57"
+			x: 0.0d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "5B9BC314ED3ACB30"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: "sophisticatedbackpacks:backpack"
+					count: 1
+					team_reward: false
+					id: "29C7AA257D08BE2A"
+				}
+				{
+					type: "item"
+					item: "minecraft:bread"
+					count: 8
+					team_reward: false
+					id: "5E20680C894C9165"
+				}
+			]
+		}
+		{
+			id: "77EE6D54A6A56C9B"
+			x: 0.0d
+			y: -1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "sophisticatedbackpacks:pickup_upgrade"
+			}
+			dependencies: [
+				"115A71BDF7081B57"
+			]
+			tasks: [
+				{
+					type: "checkmark"
+					id: "6BB5670A883B3951"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: "sophisticatedbackpacks:pickup_upgrade"
+					count: 1
+					team_reward: false
+					id: "6C02CC98501AEE3B"
+				}
+			]
+		}
+		{
+			id: "7FF7AF8C51BD9EFC"
+			x: -1.08d
+			y: -1.84d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "sophisticatedbackpacks:feeding_upgrade"
+			}
+			dependencies: [
+				"77EE6D54A6A56C9B"
+			]
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "0A1D3FC5897AA28A"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: "sophisticatedbackpacks:feeding_upgrade"
+					count: 1
+					team_reward: false
+					id: "2514A2439F957DEF"
+				}
+			]
+		}
+		{
+			id: "10E52F669568E281"
+			x: 1.08d
+			y: -1.99d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "sophisticatedbackpacks:void_upgrade"
+			}
+			dependencies: [
+				"77EE6D54A6A56C9B"
+			]
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "75538656B4DF8BFD"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: "sophisticatedbackpacks:void_upgrade"
+					count: 1
+					team_reward: false
+					id: "7484403B42C9CC91"
+				}
+			]
+		}
+		{
+			id: "4C431B8FD75D94BC"
+			x: 3.1d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "create:andesite_alloy"
+			}
+			dependencies: [
+				"115A71BDF7081B57"
+			]
+			tasks: [
+				{
+					type: "checkmark"
+					id: "7711CEB51BC5466D"
+				}
+			]
+		}
+		{
+			id: "66387BEB5CF93737"
+			x: 6.2d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "create:wrench"
+			}
+			dependencies: [
+				"4C431B8FD75D94BC"
+			]
+			tasks: [
+				{
+					type: "checkmark"
+					id: "45E7C2E69BCBB97D"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: "create:wrench"
+					count: 1
+					team_reward: false
+					id: "76856C7EBFC8A693"
+				}
+			]
+		}
+		{
+			id: "2E99C8AB961F804B"
+			x: 9.3d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "create:goggles"
+			}
+			dependencies: [
+				"4C431B8FD75D94BC"
+			]
+			tasks: [
+				{
+					type: "checkmark"
+					id: "47B2A8FF2B3447A6"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: "create:goggles"
+					count: 1
+					team_reward: false
+					id: "13E3794D5A415127"
+				}
+			]
+		}
+		{
+			id: "750522D7E0EDC4D8"
+			x: 0.54d
+			y: 2.16d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:torch"
+			}
+			dependencies: [
+				"115A71BDF7081B57"
+			]
+			tasks: [
+				{
+					type: "checkmark"
+					id: "644AB88128102CD8"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: "minecraft:torch"
+					count: 16
+					team_reward: false
+					id: "6B3E8E67CC4A44D2"
+				}
+			]
+		}
+		{
+			id: "3720532F477AE669"
+			x: 12.4d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "create:andesite_alloy"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "15572ACB7EB19158"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:66387beb5cf93737"
+				"q:2e99c8ab961f804b"
+			]
+		}
+		{
+			nodes: [
+				"q:66387beb5cf93737"
+				"q:3720532f477ae669"
+			]
+		}
+		{
+			nodes: [
+				"q:2e99c8ab961f804b"
+				"q:3720532f477ae669"
+			]
+		}
+		{
+			nodes: [
+				"q:750522d7e0edc4d8"
+				"q:3720532f477ae669"
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "36753855499495EC"
+			linked_quest: "481F828E41661559"
+			x: 15.5d
+			y: 0.0d
+			size: 0.84d
+			shape: "diamond"
+		}
+	]
+}

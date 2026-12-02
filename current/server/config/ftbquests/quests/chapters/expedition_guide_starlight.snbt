@@ -1,0 +1,381 @@
+{
+	id: "475A9053FE89D68A"
+	filename: "expedition_guide_starlight"
+	order_index: 4
+	group: "54D4CAA40ADB5408"
+	icon: {
+		id: "minecraft:diamond_sword"
+	}
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	quests: [
+		{
+			id: "56755DD31BF79655"
+			x: 0.0d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "4458498960AE08C5"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "6363060C8F1F7FBF"
+				}
+			]
+		}
+		{
+			id: "0F0FACE60D3C600C"
+			x: 3.1d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "eternal_starlight:orb_of_prophecy"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "74AAEB9DE3BBC5E8"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "01EDFBA7B1C63415"
+				}
+			]
+		}
+		{
+			id: "68BE52A7436BE3B3"
+			x: 3.1d
+			y: -1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "eternal_starlight:amaramber_ingot"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "36C2A120ADEB6C9C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "104A93A2A45D6D2D"
+				}
+			]
+		}
+		{
+			id: "21A71C9E4DF936EA"
+			x: 3.1d
+			y: 1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "eternal_starlight:starfire_bird_nest"
+			}
+			tasks: [
+				{
+					type: "item"
+					item: "eternal_starlight:flowglaze"
+					count: 1
+					consume_items: false
+					id: "4A460602870460CB"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "0D76E052FB9FD186"
+				}
+			]
+		}
+		{
+			id: "009B5BE7FDAFF485"
+			x: 2.02d
+			y: 1.84d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "eternal_starlight:tooth_of_hunger"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "07B74E01F30E7935"
+				}
+			]
+		}
+		{
+			id: "58F6873960603D15"
+			x: 6.2d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "eternal_starlight:seeking_eye"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "30C72FE1B6C70748"
+				}
+			]
+		}
+		{
+			id: "1852BF950303DBD2"
+			x: 6.2d
+			y: -1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "eternal_starlight:starfire_upgrade_smithing_template"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "330DFB8E7E22F8CD"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "42FCA3D73C607D1E"
+				}
+			]
+		}
+		{
+			id: "015DF9A55E4F93B1"
+			x: 5.12d
+			y: -1.84d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "eternal_starlight:parasol_grass"
+			}
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "eternal_starlight:kill_lunar_monstrosity"
+					id: "3792D91FBCC7B1B0"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 12
+					id: "6F771F9CEA996F64"
+				}
+			]
+		}
+		{
+			id: "72DC570B931E6386"
+			x: 9.3d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "eternal_starlight:golem_steel_pillar"
+			}
+			tasks: [
+				{
+					id: "37D31175693B64AA"
+					type: "advancement"
+					advancement: "eternal_starlight:enter_golem_forge"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "4096DCF8823351EA"
+				}
+			]
+		}
+		{
+			id: "69214FF6D37385B5"
+			x: 12.4d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "eternal_starlight:chiseled_golem_steel_block"
+			}
+			tasks: [
+				{
+					id: "20426C55B85512FF"
+					type: "advancement"
+					advancement: "eternal_starlight:kill_golem"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 12
+					id: "1E2050F3FE0A9743"
+				}
+			]
+		}
+		{
+			id: "4F1E88AEAE4D3C46"
+			x: 15.5d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "eternal_starlight:oxidized_golem_steel_ingot"
+			}
+			tasks: [
+				{
+					id: "2C62FAD4660D74B6"
+					type: "item"
+					item: "eternal_starlight:golem_steel_ingot"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "552AC963486DBCFF"
+				}
+			]
+		}
+		{
+			id: "250F8D0B654F080B"
+			x: 12.4d
+			y: 1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "eternal_starlight:alloy_furnace"
+			}
+			tasks: [
+				{
+					id: "52924521322A0F24"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "608D910C483BEFC6"
+				}
+			]
+		}
+		{
+			id: "066EDF3E874F6129"
+			x: 4.18d
+			y: 1.99d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "eternal_starlight:orb_of_prophecy"
+			}
+			optional: true
+			tasks: [
+				{
+					id: "2D4ABE6A361F33C7"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:56755dd31bf79655"
+				"q:f0face60d3c600c"
+			]
+		}
+		{
+			nodes: [
+				"q:f0face60d3c600c"
+				"q:68be52a7436be3b3"
+			]
+		}
+		{
+			nodes: [
+				"q:f0face60d3c600c"
+				"q:21a71c9e4df936ea"
+			]
+		}
+		{
+			nodes: [
+				"q:f0face60d3c600c"
+				"q:9b5be7fdaff485"
+			]
+		}
+		{
+			nodes: [
+				"q:f0face60d3c600c"
+				"q:58f6873960603d15"
+			]
+		}
+		{
+			nodes: [
+				"q:58f6873960603d15"
+				"q:1852bf950303dbd2"
+			]
+		}
+		{
+			nodes: [
+				"q:1852bf950303dbd2"
+				"q:15df9a55e4f93b1"
+			]
+		}
+		{
+			nodes: [
+				"q:58f6873960603d15"
+				"q:72dc570b931e6386"
+			]
+		}
+		{
+			nodes: [
+				"q:72dc570b931e6386"
+				"q:69214ff6d37385b5"
+			]
+		}
+		{
+			nodes: [
+				"q:69214ff6d37385b5"
+				"q:4f1e88aeae4d3c46"
+			]
+		}
+		{
+			nodes: [
+				"q:69214ff6d37385b5"
+				"q:250f8d0b654f080b"
+			]
+		}
+		{
+			nodes: [
+				"q:f0face60d3c600c"
+				"q:66edf3e874f6129"
+			]
+		}
+	]
+	quest_links: [ ]
+}

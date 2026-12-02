@@ -1,0 +1,251 @@
+{
+	id: "27A8F5FBA9E91CE7"
+	filename: "staged_technology_anetworkexpansion"
+	group: "5B22564DA513617D"
+	order_index: 35
+	icon: {
+		id: "ae2:controller"
+	}
+	consume_items: false
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "153C1C0E00B07B8F"
+			icon: "ae2:controller"
+			x: 0.0d
+			y: 0.0d
+			optional: false
+			tasks: [
+				{
+					id: "593C82F44AE6040C"
+					type: "item"
+					item: "ae2:controller"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "2C89B9E03CB0FCDB"
+			icon: "ae2:me_p2p_tunnel"
+			x: 3.1d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "77642C73C30C7696"
+					type: "item"
+					item: "ae2:me_p2p_tunnel"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "50A822EA089E2261"
+			icon: "minecraft:book"
+			x: 6.2d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "2828877FF3B38339"
+					type: "checkmark"
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "5AFC0A738B6A68C9"
+			icon: "ae2:io_port"
+			x: 9.3d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "410907B60B703454"
+					type: "item"
+					item: "ae2:io_port"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "46232E7FAFB2584C"
+			icon: "ae2:wireless_access_point"
+			x: 12.4d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "765502A818174169"
+					type: "item"
+					item: "ae2:wireless_access_point"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "28ED1C912684EC46"
+			icon: "ae2:condenser"
+			x: 0.0d
+			y: 1.73d
+			optional: true
+			tasks: [
+				{
+					id: "5FE26FE7925A44AB"
+					type: "item"
+					item: "ae2:condenser"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "52CA348F51B691A6"
+			icon: "ae2:singularity"
+			x: 3.1d
+			y: 1.73d
+			optional: true
+			tasks: [
+				{
+					id: "5AF894A7F9FD73A8"
+					type: "item"
+					item: "ae2:singularity"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+	]
+	quest_links: [
+		{
+			id: "6F5B4D9D2AFAEB46"
+			linked_quest: "532403C34C70BA45"
+			x: 12.4d
+			y: -1.73d
+			size: 0.75d
+			shape: "rsquare"
+		}
+		{
+			id: "0C115F2A7CD67643"
+			linked_quest: "78E689F5D72AD3C4"
+			x: 11.32d
+			y: -1.84d
+			size: 0.75d
+			shape: "rsquare"
+		}
+		{
+			id: "033806E6761A9E70"
+			linked_quest: "3307636D8634B0DE"
+			x: 13.48d
+			y: -1.99d
+			size: 1.0d
+			shape: "rsquare"
+		}
+		{
+			id: "456A5314D3B70198"
+			linked_quest: "2C5DD7C116DE834A"
+			x: 12.4d
+			y: -3.12d
+			size: 1.0d
+			shape: "rsquare"
+		}
+		{
+			id: "2754E68AEA36A0A9"
+			linked_quest: "2238FE469E266CD2"
+			x: 11.32d
+			y: -3.23d
+			size: 1.0d
+			shape: "rsquare"
+		}
+		{
+			id: "104349CAF551D172"
+			linked_quest: "449F767EA8BC229D"
+			x: 13.48d
+			y: -3.38d
+			size: 1.0d
+			shape: "rsquare"
+		}
+		{
+			id: "2E8D92E0D39C9320"
+			linked_quest: "304F1C5501224675"
+			x: 12.4d
+			y: -4.51d
+			size: 1.0d
+			shape: "rsquare"
+		}
+		{
+			id: "3FB9308CF913293F"
+			linked_quest: "1484CE3E1DCDA5EA"
+			x: 11.32d
+			y: -4.62d
+			size: 1.0d
+			shape: "rsquare"
+		}
+		{
+			id: "41BE1996DFFD5D06"
+			linked_quest: "75197D36F4BB2971"
+			x: 13.48d
+			y: -4.77d
+			size: 1.0d
+			shape: "rsquare"
+		}
+		{
+			id: "738E448E6C87D514"
+			linked_quest: "1F998066C5E510F8"
+			x: 12.4d
+			y: -5.9d
+			size: 1.0d
+			shape: "rsquare"
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:153c1c0e00b07b8f"
+				"q:2c89b9e03cb0fcdb"
+			]
+		}
+		{
+			nodes: [
+				"q:2c89b9e03cb0fcdb"
+				"q:50a822ea089e2261"
+			]
+		}
+		{
+			nodes: [
+				"q:50a822ea089e2261"
+				"q:5afc0a738b6a68c9"
+			]
+		}
+		{
+			nodes: [
+				"q:5afc0a738b6a68c9"
+				"q:46232e7fafb2584c"
+			]
+		}
+	]
+}

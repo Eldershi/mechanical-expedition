@@ -1,0 +1,231 @@
+{
+	id: "7737990C201925CF"
+	filename: "staged_technology_aquantumnetwork"
+	group: "03D71190792A021E"
+	order_index: 44
+	icon: {
+		id: "mekanism:teleportation_core"
+	}
+	consume_items: false
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "38C86D732E0F7DFC"
+			icon: "mekanism:teleportation_core"
+			x: 0.0d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "12021D6AE8FB5E03"
+					type: "item"
+					item: "mekanism:teleportation_core"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "1F998066C5E510F8"
+			icon: "ae2:quantum_entangled_singularity"
+			x: 3.1d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "2D3CEA9E04D5445C"
+					type: "item"
+					item: "ae2:quantum_entangled_singularity"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "195471930091650D"
+			icon: "ae2:quantum_ring"
+			x: 6.2d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "6D4C1D70DC38250F"
+					type: "item"
+					item: "ae2:quantum_ring"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "67E9DC40A202D30E"
+			icon: "minecraft:book"
+			x: 9.3d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "0D08E94DFDBF07D6"
+					type: "checkmark"
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "31CD770C6162C6E3"
+			icon: "advanced_ae:quantum_core"
+			x: 12.4d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "747C1CB889152D0A"
+					type: "item"
+					item: "advanced_ae:quantum_core"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "78765308E2323275"
+			icon: "advanced_ae:quantum_crafter"
+			x: 15.5d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "084CF85864BBD9F8"
+					type: "item"
+					item: "advanced_ae:quantum_crafter"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "0233EB1AA893F914"
+			icon: "advanced_ae:quantum_chestplate"
+			x: 9.3d
+			y: 1.73d
+			optional: true
+			tasks: [
+				{
+					id: "13E5F3D90FC6C827"
+					type: "item"
+					item: "advanced_ae:quantum_chestplate"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+	]
+	quest_links: [
+		{
+			id: "176CD45387CC64EE"
+			linked_quest: "46232E7FAFB2584C"
+			x: 15.5d
+			y: -1.73d
+			size: 0.75d
+			shape: "rsquare"
+		}
+		{
+			id: "149690550EA47F23"
+			linked_quest: "0D54CCAFFA345070"
+			x: 14.42d
+			y: -1.84d
+			size: 0.75d
+			shape: "rsquare"
+		}
+		{
+			id: "226A03061898EBE6"
+			linked_quest: "37FB5D1A0B6D4E53"
+			x: 16.58d
+			y: -1.99d
+			size: 0.75d
+			shape: "rsquare"
+		}
+		{
+			id: "525BECB3FD20ECB2"
+			linked_quest: "2BF7E103DDD10828"
+			x: 15.5d
+			y: -3.12d
+			size: 0.75d
+			shape: "rsquare"
+		}
+		{
+			id: "31019248D3837CDF"
+			linked_quest: "449F767EA8BC229D"
+			x: 14.42d
+			y: -3.23d
+			size: 1.0d
+			shape: "rsquare"
+		}
+		{
+			id: "223CA11B75582711"
+			linked_quest: "52CA348F51B691A6"
+			x: 16.58d
+			y: -3.38d
+			size: 1.0d
+			shape: "rsquare"
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:38c86d732e0f7dfc"
+				"q:1f998066c5e510f8"
+			]
+		}
+		{
+			nodes: [
+				"q:1f998066c5e510f8"
+				"q:195471930091650d"
+			]
+		}
+		{
+			nodes: [
+				"q:195471930091650d"
+				"q:67e9dc40a202d30e"
+			]
+		}
+		{
+			nodes: [
+				"q:67e9dc40a202d30e"
+				"q:31cd770c6162c6e3"
+			]
+		}
+		{
+			nodes: [
+				"q:31cd770c6162c6e3"
+				"q:78765308e2323275"
+			]
+		}
+		{
+			nodes: [
+				"q:67e9dc40a202d30e"
+				"q:233eb1aa893f914"
+			]
+		}
+	]
+}

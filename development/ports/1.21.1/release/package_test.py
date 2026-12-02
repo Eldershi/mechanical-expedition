@@ -117,6 +117,8 @@ def selected(instance, client=False):
     for folder in sorted(ASSET_DIRS):
         for path in sorted((instance / folder).rglob("*")):
             relative = path.relative_to(instance)
+            if relative in production_overlay.RETIRED_QUEST_FILES:
+                continue
             if relative in production_files or relative.as_posix() in external_paths:
                 continue
             if relative == (MECHANISM_LANGUAGE if client else SERVER_DIAGNOSTICS):

@@ -1,0 +1,365 @@
+{
+	id: "0B005002223A9203"
+	filename: "expedition_guide_iron"
+	order_index: 8
+	group: "3F6F6965340D666F"
+	icon: {
+		id: "irons_spellbooks:scroll"
+	}
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	quests: [
+		{
+			id: "529C258D66203651"
+			x: 0.0d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "irons_spellbooks:scroll"
+			}
+			tasks: [
+				{
+					id: "05B277BC3123A210"
+					type: "item"
+					item: "irons_spellbooks:scroll"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "7D8D21FBA7E5AB54"
+				}
+			]
+		}
+		{
+			id: "7EC8CFB75A860033"
+			x: 3.1d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "irons_spellbooks:copper_spell_book"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "1CDAB942DE53E320"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "78916F830F30ADD6"
+				}
+			]
+		}
+		{
+			id: "52B09B690C87415B"
+			x: 6.2d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "irons_spellbooks:inscription_table"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "5679C0EC7E7317E5"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "4DD1711950817E9F"
+				}
+			]
+		}
+		{
+			id: "7C126A7B99BA7DD9"
+			x: 0.54d
+			y: -2.16d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "irons_spellbooks:common_ink"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "5ABB6D17C7EABC37"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "0F8497FF23AECFD4"
+				}
+			]
+		}
+		{
+			id: "505D42A7FCEF87F4"
+			x: 9.3d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "irons_spellbooks:divine_pearl"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "6A5C36DF5B43BF3C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "7EC7A5108ACD1609"
+				}
+			]
+		}
+		{
+			id: "79BB1D8E416218EA"
+			x: 12.4d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "irons_spellbooks:scroll_forge"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "4E48F151685504CF"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "4C1F55E87723D377"
+				}
+			]
+		}
+		{
+			id: "7DE69C0C04E53DC0"
+			x: 9.3d
+			y: 1.73d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "irons_spellbooks:eldritch_manuscript"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "4E25AA7DDCE549F3"
+				}
+			]
+		}
+		{
+			id: "480659C5CE74CB3C"
+			x: 15.5d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "irons_spellbooks:arcane_anvil"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "58325310DC60F8BD"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "07F8CA781ACB41B9"
+				}
+			]
+		}
+		{
+			id: "0BBA72CEAF035463"
+			x: 6.2d
+			y: -1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "irons_spellbooks:magic_cloth"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "0B12F079F32344D6"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "0DD388109A3D6029"
+				}
+			]
+		}
+		{
+			id: "5C47F8D0F204004F"
+			x: 5.12d
+			y: -1.84d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "irons_spellbooks:graybeard_staff"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "3EEE258EBA74CBB7"
+				}
+			]
+		}
+		{
+			id: "2D7B3C92AF71CF78"
+			x: 7.28d
+			y: -1.99d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "irons_spellbooks:wayward_compass"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "4633E55AAE80229B"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 12
+					id: "2630E007B401CB97"
+				}
+			]
+		}
+		{
+			id: "6A5F98947DE775F3"
+			x: 6.2d
+			y: 1.73d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "minecraft:book"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "6B5F5F87915ADB31"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 12
+					id: "7BD7407D0277C212"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:529c258d66203651"
+				"q:7ec8cfb75a860033"
+			]
+		}
+		{
+			nodes: [
+				"q:7ec8cfb75a860033"
+				"q:52b09b690c87415b"
+			]
+		}
+		{
+			nodes: [
+				"q:529c258d66203651"
+				"q:52b09b690c87415b"
+			]
+		}
+		{
+			nodes: [
+				"q:529c258d66203651"
+				"q:7c126a7b99ba7dd9"
+			]
+		}
+		{
+			nodes: [
+				"q:52b09b690c87415b"
+				"q:505d42a7fcef87f4"
+			]
+		}
+		{
+			nodes: [
+				"q:7c126a7b99ba7dd9"
+				"q:79bb1d8e416218ea"
+			]
+		}
+		{
+			nodes: [
+				"q:505d42a7fcef87f4"
+				"q:79bb1d8e416218ea"
+			]
+		}
+		{
+			nodes: [
+				"q:505d42a7fcef87f4"
+				"q:7de69c0c04e53dc0"
+			]
+		}
+		{
+			nodes: [
+				"q:79bb1d8e416218ea"
+				"q:480659c5ce74cb3c"
+			]
+		}
+		{
+			nodes: [
+				"q:52b09b690c87415b"
+				"q:bba72ceaf035463"
+			]
+		}
+		{
+			nodes: [
+				"q:52b09b690c87415b"
+				"q:5c47f8d0f204004f"
+			]
+		}
+		{
+			nodes: [
+				"q:52b09b690c87415b"
+				"q:2d7b3c92af71cf78"
+			]
+		}
+		{
+			nodes: [
+				"q:52b09b690c87415b"
+				"q:6a5f98947de775f3"
+			]
+		}
+	]
+	quest_links: [ ]
+}

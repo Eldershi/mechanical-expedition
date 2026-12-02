@@ -1,0 +1,233 @@
+{
+	id: "663500023663F413"
+	filename: "expedition_guide_filed"
+	order_index: 25
+	group: "55DF93ADBFA3CE14"
+	icon: {
+		id: "minecraft:nether_star"
+	}
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	quests: [
+		{
+			id: "3D425E0112CB77B2"
+			x: 0.0d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			tasks: [
+				{
+					type: "kill"
+					entity: "minecraft:wither"
+					value: 1
+					id: "07F2FB4AAECE348C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 10
+					id: "3699B88755CB759E"
+				}
+			]
+		}
+		{
+			id: "4AF77DCF55F8914F"
+			x: 2.65d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "cataclysm:void_eye"
+			}
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "cataclysm:kill_ender_guardian"
+					id: "6BD99B96D7FB790D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "7EE70D71DE3B8B2F"
+				}
+			]
+		}
+		{
+			id: "7ECC9802162C94A9"
+			x: 5.3d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "cataclysm:monstrous_eye"
+			}
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "cataclysm:kill_monstrosity"
+					id: "5853A9C6BD2CA121"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "76B727BA671A09AC"
+				}
+			]
+		}
+		{
+			id: "4918A32540824E95"
+			x: 7.949999999999999d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "cataclysm:flame_eye"
+			}
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "cataclysm:kill_ignis"
+					id: "7511703C40EAEE8B"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "359BD1275E980C33"
+				}
+			]
+		}
+		{
+			id: "71266477037A4216"
+			x: 10.6d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "cataclysm:mech_eye"
+			}
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "cataclysm:kill_harbinger"
+					id: "55B384267DD5C015"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "38A3BBEF1537BDCE"
+				}
+			]
+		}
+		{
+			id: "1E99FC9A84C5CC11"
+			x: 13.25d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "cataclysm:abyss_eye"
+			}
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "cataclysm:kill_leviathan"
+					id: "4D18743ABA50F1E6"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "2C72416EAF1D6D40"
+				}
+			]
+		}
+		{
+			id: "08615B15D171FC13"
+			x: 15.899999999999999d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "cataclysm:desert_eye"
+			}
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "cataclysm:kill_remnant"
+					id: "787BE03C7F0FEF27"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "24F3330D26751B39"
+				}
+			]
+		}
+		{
+			id: "57ECE09F85F6033A"
+			x: 18.55d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "cataclysm:cursed_eye"
+			}
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "cataclysm:kill_maledictus"
+					id: "4E373742320D0029"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "300238DF3D34E246"
+				}
+			]
+		}
+		{
+			id: "0DD60255C79D8CB1"
+			x: 21.2d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "cataclysm:storm_eye"
+			}
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "cataclysm:kill_scylla"
+					id: "3786FD3684776B1E"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "74AC1F6A8FAD42D4"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [ ]
+	quest_links: [ ]
+}

@@ -1,0 +1,214 @@
+{
+	id: "2B78A34E5F7600DC"
+	filename: "expedition_guide_oil"
+	order_index: 16
+	group: "0D66080BF0685EBF"
+	icon: {
+		id: "modernfoundry:steel_ingot"
+	}
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	quests: [
+		{
+			id: "7BEB09624DCB9CDB"
+			x: 9.3d
+			y: -3.12d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "modernfoundry:steel_ingot"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "4727103D7785C81B"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "593676811B662FE5"
+				}
+			]
+		}
+		{
+			id: "12EACFBABD047B15"
+			x: 0.0d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "createdieselgenerators:pumpjack_crank"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "4C0DD7D9C2D08FAD"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 6
+					id: "32B3E757342EA90D"
+				}
+			]
+		}
+		{
+			id: "2CCFF1658CA55E47"
+			x: 3.1d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "mekanism:dust_sulfur"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "627B74E79C0079EA"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "7B419113770767D2"
+				}
+			]
+		}
+		{
+			id: "7B75A1A2A60358CF"
+			x: 6.2d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "modernfoundry:seared_table"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "0A3B6D8E9D37CC69"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "0C177F24DEE4829B"
+				}
+			]
+		}
+		{
+			id: "20850AE21875DE1D"
+			x: 8.22d
+			y: -1.84d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "immersiveengineering:squeezer"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "61EB727FE733FCB2"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 6
+					id: "44B6713EC39CB158"
+				}
+			]
+		}
+		{
+			id: "5483C9E8EF4BD87B"
+			x: 9.3d
+			y: -1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "ae2:logic_processor"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "68D652E33453C33D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "54B95136DDE97A6A"
+				}
+			]
+		}
+		{
+			id: "3CB35114A2B10EB7"
+			x: 9.3d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "cmi:smart_mechanism"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "5EFACB8C25DEE57D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "3A1C22C26ADCA832"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:12eacfbabd047b15"
+				"q:2ccff1658ca55e47"
+			]
+		}
+		{
+			nodes: [
+				"q:2ccff1658ca55e47"
+				"q:7b75a1a2a60358cf"
+			]
+		}
+		{
+			nodes: [
+				"q:7beb09624dcb9cdb"
+				"q:20850ae21875de1d"
+			]
+		}
+		{
+			nodes: [
+				"q:20850ae21875de1d"
+				"q:5483c9e8ef4bd87b"
+			]
+		}
+		{
+			nodes: [
+				"q:5483c9e8ef4bd87b"
+				"q:3cb35114a2b10eb7"
+			]
+		}
+		{
+			nodes: [
+				"q:7b75a1a2a60358cf"
+				"q:3cb35114a2b10eb7"
+			]
+		}
+	]
+	quest_links: [ ]
+}

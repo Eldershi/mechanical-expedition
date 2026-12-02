@@ -1,0 +1,348 @@
+{
+	id: "45D8AE3D08CA0334"
+	filename: "staged_technology_eiologistics"
+	group: "050255AE19A93344"
+	order_index: 31
+	icon: {
+		id: "enderio:conduit_binder_composite"
+	}
+	consume_items: false
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "4E32CD6A95D89A53"
+			icon: "enderio:conduit_binder_composite"
+			x: 0.0d
+			y: 0.0d
+			optional: false
+			tasks: [
+				{
+					id: "40D8B353AA3631FE"
+					type: "item"
+					item: "enderio:conduit_binder_composite"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "6CAC077412BD216B"
+			icon: "enderio:conduit_binder"
+			x: 3.1d
+			y: 0.0d
+			optional: false
+			tasks: [
+				{
+					id: "6587286DFCDB5D93"
+					type: "item"
+					item: "enderio:conduit_binder"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "1820C70ACDFB8EC7"
+			icon: {
+				count: 1
+				components: {
+					"enderio:conduit": "enderio:energy"
+				}
+				id: "enderio:conduit"
+			}
+			x: 3.1d
+			y: -1.73d
+			optional: false
+			tasks: [
+				{
+					id: "20B67D07FEAD6211"
+					type: "item"
+					item: {
+						count: 1
+						components: {
+							"enderio:conduit": "enderio:energy"
+						}
+						id: "enderio:conduit"
+					}
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+					match_components: "strict"
+				}
+				{
+					id: "0F932D0C19FF0F58"
+					type: "checkmark"
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "085B7ADF31129BC6"
+			icon: {
+				count: 1
+				components: {
+					"enderio:conduit": "enderio:item"
+				}
+				id: "enderio:conduit"
+			}
+			x: 6.2d
+			y: 0.0d
+			optional: false
+			tasks: [
+				{
+					id: "548D1BC5E1E0D5DF"
+					type: "item"
+					item: {
+						count: 1
+						components: {
+							"enderio:conduit": "enderio:item"
+						}
+						id: "enderio:conduit"
+					}
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+					match_components: "strict"
+				}
+				{
+					id: "4E08B0081A455E37"
+					type: "checkmark"
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "43D807EFB4995E0F"
+			icon: {
+				count: 1
+				components: {
+					"enderio:conduit": "enderio:fluid"
+				}
+				id: "enderio:conduit"
+			}
+			x: 3.1d
+			y: 1.73d
+			optional: false
+			tasks: [
+				{
+					id: "2356D7EB594B97E5"
+					type: "item"
+					item: {
+						count: 1
+						components: {
+							"enderio:conduit": "enderio:fluid"
+						}
+						id: "enderio:conduit"
+					}
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+					match_components: "strict"
+				}
+				{
+					id: "1703FC258169C433"
+					type: "checkmark"
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "6E93D6029D63D3F9"
+			icon: {
+				count: 1
+				components: {
+					"enderio:conduit": "enderio:redstone"
+				}
+				id: "enderio:conduit"
+			}
+			x: 2.02d
+			y: 1.84d
+			optional: false
+			tasks: [
+				{
+					id: "37F709EAB0CDBDCA"
+					type: "item"
+					item: {
+						count: 1
+						components: {
+							"enderio:conduit": "enderio:redstone"
+						}
+						id: "enderio:conduit"
+					}
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+					match_components: "strict"
+				}
+				{
+					id: "50065D4D586DA822"
+					type: "checkmark"
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "1CB355BD89972160"
+			icon: "enderio:basic_item_filter"
+			x: 9.3d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "7EED9B54297D3A68"
+					type: "item"
+					item: "enderio:basic_item_filter"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+				{
+					id: "21330083B8CB21E0"
+					type: "checkmark"
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "3DE786DF7A59D46E"
+			icon: "enderio:wired_charger"
+			x: 2.02d
+			y: -1.84d
+			optional: true
+			tasks: [
+				{
+					id: "7CA87F622E72E708"
+					type: "item"
+					item: "enderio:wired_charger"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+	]
+	quest_links: [
+		{
+			id: "48CF8715B1A2FC65"
+			linked_quest: "79FCD81B386AA433"
+			x: 9.3d
+			y: -1.73d
+			size: 0.75d
+			shape: "rsquare"
+		}
+		{
+			id: "7B84F139265DA881"
+			linked_quest: "69F3D8A78308531D"
+			x: 8.22d
+			y: -1.84d
+			size: 0.75d
+			shape: "rsquare"
+		}
+		{
+			id: "05B24788D418DBE8"
+			linked_quest: "56D073BB3E76055E"
+			x: 10.38d
+			y: -1.99d
+			size: 0.75d
+			shape: "rsquare"
+		}
+		{
+			id: "5DB09239ADCF8586"
+			linked_quest: "0FCB5E1822B7AA4E"
+			x: 9.3d
+			y: -3.12d
+			size: 0.75d
+			shape: "rsquare"
+		}
+		{
+			id: "027A9980CBDD8E41"
+			linked_quest: "1D67966126372B96"
+			x: 8.22d
+			y: -3.23d
+			size: 1.0d
+			shape: "rsquare"
+		}
+		{
+			id: "18D0F3F998A922D3"
+			linked_quest: "007886A570B63016"
+			x: 10.38d
+			y: -3.38d
+			size: 1.0d
+			shape: "rsquare"
+		}
+		{
+			id: "19400CEC3D8F7B7E"
+			linked_quest: "0EB9C39BE200BF3A"
+			x: 9.3d
+			y: -4.51d
+			size: 1.0d
+			shape: "rsquare"
+		}
+		{
+			id: "1FBE4497D1CE77B5"
+			linked_quest: "6F6E8C0FABC99119"
+			x: 8.22d
+			y: -4.62d
+			size: 1.0d
+			shape: "rsquare"
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:4e32cd6a95d89a53"
+				"q:6cac077412bd216b"
+			]
+		}
+		{
+			nodes: [
+				"q:6cac077412bd216b"
+				"q:1820c70acdfb8ec7"
+			]
+		}
+		{
+			nodes: [
+				"q:6cac077412bd216b"
+				"q:85b7adf31129bc6"
+			]
+		}
+		{
+			nodes: [
+				"q:6cac077412bd216b"
+				"q:43d807efb4995e0f"
+			]
+		}
+		{
+			nodes: [
+				"q:6cac077412bd216b"
+				"q:6e93d6029d63d3f9"
+			]
+		}
+		{
+			nodes: [
+				"q:85b7adf31129bc6"
+				"q:1cb355bd89972160"
+			]
+		}
+		{
+			nodes: [
+				"q:1820c70acdfb8ec7"
+				"q:3de786df7a59d46e"
+			]
+		}
+	]
+}

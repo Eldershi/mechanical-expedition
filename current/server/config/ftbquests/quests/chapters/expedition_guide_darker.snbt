@@ -1,0 +1,250 @@
+{
+	id: "0FA7970D557F1D31"
+	filename: "expedition_guide_darker"
+	order_index: 7
+	group: "54D4CAA40ADB5408"
+	icon: {
+		id: "minecraft:deepslate_tiles"
+	}
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	quests: [
+		{
+			id: "45054C7E62334CC8"
+			x: 0.0d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:deepslate_tiles"
+			}
+			tasks: [
+				{
+					id: "28D523CC7C3394A6"
+					type: "advancement"
+					advancement: "deeperdarker:main/find_ancient_city"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "299D39B5BAEE9D4E"
+				}
+			]
+		}
+		{
+			id: "2424D15EBE547B78"
+			x: 0.0d
+			y: -1.73d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "deeperdarker:warden_carapace"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "item"
+					item: "deeperdarker:reinforced_echo_shard"
+					count: 1
+					consume_items: false
+					id: "50909E041129DFBA"
+				}
+			]
+		}
+		{
+			id: "418A304FCD4283B2"
+			x: 3.1d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			tasks: [
+				{
+					id: "559AFA34EE75A9ED"
+					type: "item"
+					item: "deeperdarker:heart_of_the_deep"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "191B019FD1BE1FEA"
+				}
+			]
+		}
+		{
+			id: "1EE458D2DD3B933D"
+			x: 6.2d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:reinforced_deepslate"
+			}
+			dependencies: [
+				"418A304FCD4283B2"
+			]
+			tasks: [
+				{
+					id: "7B23E8B6C8DC270F"
+					type: "advancement"
+					advancement: "deeperdarker:main/enter_otherside"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "223FF71F3893BB3F"
+				}
+			]
+		}
+		{
+			id: "3ED3390F89F30F7C"
+			x: 6.2d
+			y: -1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "deeperdarker:sculk_bone"
+			}
+			tasks: [
+				{
+					id: "27FA90CC11778761"
+					type: "item"
+					item: "deeperdarker:sculk_bone"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 6
+					id: "7DCB9AB1D97EF752"
+				}
+			]
+		}
+		{
+			id: "50A0A08EEBB5DFCD"
+			x: 5.12d
+			y: -1.84d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "deeperdarker:sonorous_staff"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "71E1314AEE98C16E"
+				}
+			]
+		}
+		{
+			id: "730740AE6A9664DC"
+			x: 9.3d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "deeperdarker:cut_sculk_stone"
+			}
+			tasks: [
+				{
+					id: "40B511C8F190AC84"
+					type: "advancement"
+					advancement: "deeperdarker:main/find_ancient_temple"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "06E1B5EE92A23942"
+				}
+			]
+		}
+		{
+			id: "6CAC05C9ADDF11E3"
+			x: 12.4d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "deeperdarker:sculk_transmitter"
+			}
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "deeperdarker:main/obtain_sculk_transmitter"
+					id: "0022399BD759EC80"
+				}
+				{
+					type: "checkmark"
+					id: "69204E6A644289DA"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "5ABA67C2A30C1910"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:45054c7e62334cc8"
+				"q:2424d15ebe547b78"
+			]
+		}
+		{
+			nodes: [
+				"q:45054c7e62334cc8"
+				"q:418a304fcd4283b2"
+			]
+		}
+		{
+			nodes: [
+				"q:1ee458d2dd3b933d"
+				"q:3ed3390f89f30f7c"
+			]
+		}
+		{
+			nodes: [
+				"q:3ed3390f89f30f7c"
+				"q:50a0a08eebb5dfcd"
+			]
+		}
+		{
+			nodes: [
+				"q:1ee458d2dd3b933d"
+				"q:730740ae6a9664dc"
+			]
+		}
+		{
+			nodes: [
+				"q:730740ae6a9664dc"
+				"q:6cac05c9addf11e3"
+			]
+		}
+	]
+	quest_links: [ ]
+}

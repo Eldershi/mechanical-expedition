@@ -1,0 +1,327 @@
+{
+	id: "73CA2BDCA60931E6"
+	filename: "expedition_guide_aether"
+	order_index: 5
+	group: "54D4CAA40ADB5408"
+	icon: {
+		id: "minecraft:glowstone"
+	}
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	quests: [
+		{
+			id: "402775E861D79883"
+			x: 0.0d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:glowstone"
+			}
+			tasks: [
+				{
+					id: "5FBA64A355D2E7CF"
+					type: "advancement"
+					advancement: "aether:enter_aether"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "210975D7F4A73CFD"
+				}
+			]
+		}
+		{
+			id: "698F3E8257927CD0"
+			x: 3.1d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "aether:skyroot_pickaxe"
+			}
+			tasks: [
+				{
+					id: "3F0D56652DD0E8B8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "73D066B05DD8B394"
+				}
+			]
+		}
+		{
+			id: "603C2EAC23919B15"
+			x: 3.1d
+			y: -1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "aether:altar"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "26BA6A3561069C37"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "2B7D8AD6F1B2F45F"
+				}
+			]
+		}
+		{
+			id: "6FF4E1B4DDCAC34B"
+			x: 4.18d
+			y: -1.99d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "aether:enchanted_gravitite"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "4A545044163EC204"
+				}
+			]
+		}
+		{
+			id: "596069043F783F33"
+			x: 3.1d
+			y: 1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "aether:incubator"
+			}
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "aether:incubate_moa"
+					id: "27A7BB5225B924BE"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "0E1024A10E151A23"
+				}
+			]
+		}
+		{
+			id: "3451B07EE55727C9"
+			x: 2.02d
+			y: 1.84d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "aether:freezer"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "3BD16B2DA4831DD4"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 6
+					id: "644A23F0ACE3658A"
+				}
+			]
+		}
+		{
+			id: "1A106BADEBD9D4F4"
+			x: 2.02d
+			y: -1.84d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "aether:bronze_dungeon_key"
+			}
+			tasks: [
+				{
+					id: "35545ED5C533EB88"
+					type: "advancement"
+					advancement: "aether:bronze_dungeon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 10
+					id: "4938D63550231670"
+				}
+			]
+		}
+		{
+			id: "1BDDB8ECF19291F8"
+			x: 6.2d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "aether:victory_medal"
+			}
+			tasks: [
+				{
+					type: "item"
+					item: "aether:victory_medal"
+					count: 10
+					consume_items: false
+					id: "49C77C8F33DB3C85"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "752988A432C7435E"
+				}
+			]
+		}
+		{
+			id: "45D1FEA62422A063"
+			x: 9.3d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "aether:silver_dungeon_key"
+			}
+			dependencies: [
+				"1BDDB8ECF19291F8"
+			]
+			tasks: [
+				{
+					id: "1FD4C8EAC8809569"
+					type: "advancement"
+					advancement: "aether:silver_dungeon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 10
+					id: "04C4D5E24189746E"
+				}
+			]
+		}
+		{
+			id: "235BA21708A8BF08"
+			x: 4.18d
+			y: 1.99d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "aether:gold_dungeon_key"
+			}
+			tasks: [
+				{
+					id: "7E0ACFE90D7D5340"
+					type: "advancement"
+					advancement: "aether:gold_dungeon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 12
+					id: "18F78909DDA70E4A"
+				}
+			]
+		}
+		{
+			id: "551B0E18EFC6CE6B"
+			x: 3.1d
+			y: 3.12d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "aether:sun_altar"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "5BD44601EE2E6CEE"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:402775e861d79883"
+				"q:698f3e8257927cd0"
+			]
+		}
+		{
+			nodes: [
+				"q:698f3e8257927cd0"
+				"q:603c2eac23919b15"
+			]
+		}
+		{
+			nodes: [
+				"q:603c2eac23919b15"
+				"q:6ff4e1b4ddcac34b"
+			]
+		}
+		{
+			nodes: [
+				"q:698f3e8257927cd0"
+				"q:596069043f783f33"
+			]
+		}
+		{
+			nodes: [
+				"q:698f3e8257927cd0"
+				"q:3451b07ee55727c9"
+			]
+		}
+		{
+			nodes: [
+				"q:698f3e8257927cd0"
+				"q:1a106badebd9d4f4"
+			]
+		}
+		{
+			nodes: [
+				"q:698f3e8257927cd0"
+				"q:1bddb8ecf19291f8"
+			]
+		}
+		{
+			nodes: [
+				"q:698f3e8257927cd0"
+				"q:235ba21708a8bf08"
+			]
+		}
+		{
+			nodes: [
+				"q:235ba21708a8bf08"
+				"q:551b0e18efc6ce6b"
+			]
+		}
+	]
+	quest_links: [ ]
+}

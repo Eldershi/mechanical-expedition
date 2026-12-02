@@ -1,0 +1,180 @@
+{
+	id: "18B5714A6E57F4D3"
+	filename: "expedition_guide_steam"
+	order_index: 14
+	group: "0D66080BF0685EBF"
+	icon: {
+		id: "modernfoundry:smeltery_controller"
+	}
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	quests: [
+		{
+			id: "3EF73CA77B115FE8"
+			x: 0.0d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "modernfoundry:smeltery_controller"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "171BF9D4DE239C36"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 6
+					id: "75359AEBC3151AE5"
+				}
+			]
+		}
+		{
+			id: "30BE31E89EB80977"
+			x: -1.08d
+			y: -1.84d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "immersiveengineering:coal_coke"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "10F8801B5A42F850"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "00A7B28CD7C721AF"
+				}
+			]
+		}
+		{
+			id: "3FA1927A7E434072"
+			x: 0.0d
+			y: -1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "steampowered:bronze_steam_engine"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "06B827080C2935D5"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "58813DF8A6385243"
+				}
+			]
+		}
+		{
+			id: "5BBE100AD4F22F69"
+			x: 0.0d
+			y: 1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:netherrack"
+			}
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "minecraft:story/enter_the_nether"
+					id: "26B2FFFA15C49CE4"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 6
+					id: "01247B936BE12681"
+				}
+			]
+		}
+		{
+			id: "4D025F4E772F1CFE"
+			x: 3.1d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "create:controls"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "71E3D24E3121DC83"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "18C4AB0E9AF6EAE1"
+				}
+			]
+		}
+		{
+			id: "1FFE03EC3C0550B4"
+			x: 6.2d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "create:portable_storage_interface"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "744D754F31E7C99C"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 10
+					id: "56D8E5F73E0CCBC0"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:3ef73ca77b115fe8"
+				"q:3fa1927a7e434072"
+			]
+		}
+		{
+			nodes: [
+				"q:30be31e89eb80977"
+				"q:3fa1927a7e434072"
+			]
+		}
+		{
+			nodes: [
+				"q:3ef73ca77b115fe8"
+				"q:4d025f4e772f1cfe"
+			]
+		}
+		{
+			nodes: [
+				"q:4d025f4e772f1cfe"
+				"q:1ffe03ec3c0550b4"
+			]
+		}
+	]
+	quest_links: [ ]
+}

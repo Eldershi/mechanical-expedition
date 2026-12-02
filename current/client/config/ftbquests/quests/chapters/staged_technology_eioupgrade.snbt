@@ -1,0 +1,129 @@
+{
+	id: "6D5422AD93E435A1"
+	filename: "staged_technology_eioupgrade"
+	group: "5B22564DA513617D"
+	order_index: 41
+	icon: {
+		id: "enderio:double_layer_capacitor"
+	}
+	consume_items: false
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "2079BDC520338C3C"
+			icon: "enderio:double_layer_capacitor"
+			x: 0.0d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "071D87B6723DC41E"
+					type: "item"
+					item: "enderio:double_layer_capacitor"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "484837AE407C28FA"
+			icon: "enderio:octadic_capacitor"
+			x: 3.1d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "62624471AAA2A167"
+					type: "item"
+					item: "enderio:octadic_capacitor"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "213EC933DFEF3B92"
+			icon: "enderio:end_steel_ingot"
+			x: 0.0d
+			y: 1.73d
+			optional: true
+			tasks: [
+				{
+					id: "3BD33C102C186D2C"
+					type: "item"
+					item: "enderio:end_steel_ingot"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+	]
+	quest_links: [
+		{
+			id: "7B5247D53F0E6200"
+			linked_quest: "182F442443FAC0F1"
+			x: 3.1d
+			y: -1.73d
+			size: 1.0d
+			shape: "rsquare"
+		}
+		{
+			id: "6459B63DA96AAEB8"
+			linked_quest: "6AB0D684D7502A14"
+			x: 2.02d
+			y: -1.84d
+			size: 1.0d
+			shape: "rsquare"
+		}
+		{
+			id: "72C6998A0A5D0E03"
+			linked_quest: "137A062E03ED7A3E"
+			x: 4.18d
+			y: -1.99d
+			size: 1.0d
+			shape: "rsquare"
+		}
+		{
+			id: "398C01198005E71A"
+			linked_quest: "632B57296ADEBE8E"
+			x: 3.1d
+			y: -3.12d
+			size: 1.0d
+			shape: "rsquare"
+		}
+		{
+			id: "21098883456F6F27"
+			linked_quest: "07EF583483D57FFB"
+			x: 2.02d
+			y: -3.23d
+			size: 1.0d
+			shape: "rsquare"
+		}
+		{
+			id: "546149879D3519BA"
+			linked_quest: "3BA36C9B0A8BF2CB"
+			x: 4.18d
+			y: -3.38d
+			size: 1.0d
+			shape: "rsquare"
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:2079bdc520338c3c"
+				"q:484837ae407c28fa"
+			]
+		}
+	]
+}

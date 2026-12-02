@@ -1,0 +1,264 @@
+{
+	id: "1E82BBD550840DD2"
+	filename: "expedition_guide_garden"
+	order_index: 6
+	group: "54D4CAA40ADB5408"
+	icon: {
+		id: "undergarden:catalyst"
+	}
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	quests: [
+		{
+			id: "7700D1041F1DF85B"
+			x: 0.0d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "undergarden:catalyst"
+			}
+			tasks: [
+				{
+					id: "03B50EF53F186693"
+					type: "item"
+					item: "undergarden:catalyst"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "49A199D1F83AD4A9"
+				}
+			]
+		}
+		{
+			id: "3FCE086DF15D28C7"
+			x: 3.1d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "undergarden:deepturf_block"
+			}
+			dependencies: [
+				"7700D1041F1DF85B"
+			]
+			tasks: [
+				{
+					id: "7AB4725724BA6180"
+					type: "advancement"
+					advancement: "undergarden:undergarden/enter_undergarden"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "1B655A930011F536"
+				}
+			]
+		}
+		{
+			id: "61990F64E3FB5CA6"
+			x: 3.1d
+			y: 1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "undergarden:gloomgourd_pie"
+			}
+			tasks: [
+				{
+					id: "3B793F7F72F4C8D2"
+					type: "item"
+					item: "undergarden:gloomgourd_pie"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "7205BEAC7818AA99"
+				}
+			]
+		}
+		{
+			id: "47FB062743B6D0B9"
+			x: 3.1d
+			y: -1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "undergarden:cloggrum_pickaxe"
+			}
+			tasks: [
+				{
+					type: "item"
+					item: "undergarden:cloggrum_pickaxe"
+					count: 1
+					consume_items: false
+					id: "2B245F5F1D957C09"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "38184E71D61F3213"
+				}
+			]
+		}
+		{
+			id: "2779781179191B85"
+			x: 2.02d
+			y: 1.84d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "undergarden:regalium_crystal"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "undergarden:undergarden/stoneborn_trade"
+					id: "0557B97519E43FF1"
+				}
+			]
+		}
+		{
+			id: "1771BEFC91007C61"
+			x: 6.2d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "undergarden:forgotten_block"
+			}
+			tasks: [
+				{
+					id: "5E2C23F12E1FBABF"
+					type: "advancement"
+					advancement: "undergarden:undergarden/kill_forgotten_guardian"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 10
+					id: "7BF1D91A8707A9C7"
+				}
+			]
+		}
+		{
+			id: "789C01ADAFDBE889"
+			x: 9.3d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "undergarden:forgotten_ingot"
+			}
+			tasks: [
+				{
+					id: "48B5921E6B725F08"
+					type: "item"
+					item: "undergarden:forgotten_ingot"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "3A6737A0D9EFFBAE"
+				}
+			]
+		}
+		{
+			id: "473B52F5DDF15022"
+			x: 12.4d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "undergarden:forgotten_pickaxe"
+			}
+			tasks: [
+				{
+					id: "69FC08AEECC8278D"
+					type: "item"
+					item: "undergarden:forgotten_pickaxe"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "42609B67B95B797F"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:3fce086df15d28c7"
+				"q:61990f64e3fb5ca6"
+			]
+		}
+		{
+			nodes: [
+				"q:3fce086df15d28c7"
+				"q:47fb062743b6d0b9"
+			]
+		}
+		{
+			nodes: [
+				"q:3fce086df15d28c7"
+				"q:2779781179191b85"
+			]
+		}
+		{
+			nodes: [
+				"q:3fce086df15d28c7"
+				"q:1771befc91007c61"
+			]
+		}
+		{
+			nodes: [
+				"q:1771befc91007c61"
+				"q:789c01adafdbe889"
+			]
+		}
+		{
+			nodes: [
+				"q:47fb062743b6d0b9"
+				"q:473b52f5ddf15022"
+			]
+		}
+		{
+			nodes: [
+				"q:789c01adafdbe889"
+				"q:473b52f5ddf15022"
+			]
+		}
+	]
+	quest_links: [ ]
+}

@@ -1,0 +1,438 @@
+{
+	id: "26DD2D459A7C3AA4"
+	filename: "expedition_guide_twilight"
+	order_index: 1
+	group: "54D4CAA40ADB5408"
+	icon: {
+		id: "minecraft:diamond"
+	}
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	quests: [
+		{
+			id: "6EBA07F445BC4927"
+			x: 0.0d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:diamond"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "295A2C4DF4EA3342"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "5DD0AF77922E170C"
+				}
+			]
+		}
+		{
+			id: "0F0C6DE9C33F20FB"
+			x: 0.0d
+			y: -1.73d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "twilightforest:magic_map_focus"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "item"
+					item: "twilightforest:magic_map"
+					count: 1
+					consume_items: false
+					id: "722EAEBCF45D4F88"
+				}
+			]
+		}
+		{
+			id: "08999C5A8FFB02DE"
+			x: 3.1d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "twilightforest:naga_courtyard_miniature_structure"
+			}
+			tasks: [
+				{
+					id: "218E1D9A27AD585E"
+					type: "advancement"
+					advancement: "twilightforest:progress_naga"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "3CA8CB5C96874B42"
+				}
+			]
+		}
+		{
+			id: "46EFF7F4C38410B5"
+			x: 6.2d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "twilightforest:lich_tower_miniature_structure"
+			}
+			dependencies: [
+				"08999C5A8FFB02DE"
+			]
+			tasks: [
+				{
+					id: "0AB0F5EB047E626D"
+					type: "advancement"
+					advancement: "twilightforest:progress_lich"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 10
+					id: "17616CFEBC715840"
+				}
+			]
+		}
+		{
+			id: "19EE73923172C929"
+			x: 6.2d
+			y: -1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "twilightforest:meef_stroganoff"
+			}
+			dependencies: [
+				"46EFF7F4C38410B5"
+			]
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "twilightforest:progress_labyrinth"
+					id: "7535228A191C9723"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "487AFC1A842A9194"
+				}
+			]
+		}
+		{
+			id: "71788CE37DCF6727"
+			x: 18.6d
+			y: -1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "twilightforest:hydra_trophy"
+			}
+			dependencies: [
+				"19EE73923172C929"
+			]
+			tasks: [
+				{
+					id: "07295AEC1B48F7F4"
+					type: "advancement"
+					advancement: "twilightforest:progress_hydra"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 12
+					id: "7A3E82AE1A9DD35B"
+				}
+			]
+		}
+		{
+			id: "72F7960057F404F0"
+			x: 6.2d
+			y: 1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "twilightforest:alpha_yeti_fur"
+			}
+			dependencies: [
+				"46EFF7F4C38410B5"
+			]
+			tasks: [
+				{
+					id: "6B18A427C640D60D"
+					type: "advancement"
+					advancement: "twilightforest:progress_yeti"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "5ED9A2817F3EFCE7"
+				}
+			]
+		}
+		{
+			id: "3308991A24EA29E0"
+			x: 19.68d
+			y: -3.38d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "twilightforest:snow_queen_trophy"
+			}
+			dependencies: [
+				"72F7960057F404F0"
+			]
+			tasks: [
+				{
+					id: "276EE8FB3C9F3B8F"
+					type: "advancement"
+					advancement: "twilightforest:progress_glacier"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 12
+					id: "2FF6E1E4EDFC4EC2"
+				}
+			]
+		}
+		{
+			id: "62FA2B4B39AAEACB"
+			x: 9.3d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "twilightforest:trophy_pedestal"
+			}
+			dependencies: [
+				"46EFF7F4C38410B5"
+			]
+			tasks: [
+				{
+					id: "229060BFCDD5E279"
+					type: "advancement"
+					advancement: "twilightforest:progress_trophy_pedestal"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "46877366E488D397"
+				}
+			]
+		}
+		{
+			id: "5B36064D6E214032"
+			x: 12.4d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "twilightforest:knight_phantom_trophy"
+			}
+			dependencies: [
+				"62FA2B4B39AAEACB"
+			]
+			tasks: [
+				{
+					id: "246ABF6DF58E584A"
+					type: "advancement"
+					advancement: "twilightforest:progress_knights"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "20E9876A3EB2ADCE"
+				}
+			]
+		}
+		{
+			id: "420E277432ACDA2C"
+			x: 15.5d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "twilightforest:tower_key"
+			}
+			dependencies: [
+				"5B36064D6E214032"
+			]
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "twilightforest:progress_ur_ghast"
+					id: "1A7E423A8EF4C3E4"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 12
+					id: "18691DD2D01F14D1"
+				}
+			]
+		}
+		{
+			id: "7E444B557CB480A3"
+			x: 15.5d
+			y: -3.12d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "twilightforest:fiery_ingot"
+			}
+			optional: true
+			tasks: [
+				{
+					id: "7A2FE061F9C68E9E"
+					type: "item"
+					item: "twilightforest:fiery_ingot"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+		}
+		{
+			id: "3C09002D5F3F7379"
+			x: 18.6d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "twilightforest:uberous_soil"
+			}
+			dependencies: [
+				"71788CE37DCF6727"
+				"3308991A24EA29E0"
+				"420E277432ACDA2C"
+			]
+			tasks: [
+				{
+					id: "50CC67791965028B"
+					type: "advancement"
+					advancement: "twilightforest:progress_merge"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "47E7CF4292B93F32"
+				}
+			]
+		}
+		{
+			id: "4B0B5F56C0230366"
+			x: 21.7d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "twilightforest:lamp_of_cinders"
+			}
+			dependencies: [
+				"3C09002D5F3F7379"
+			]
+			tasks: [
+				{
+					id: "4CEA74B60E1D2D9E"
+					type: "advancement"
+					advancement: "twilightforest:progress_troll"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 10
+					id: "42D1A0FAEE9A8DC2"
+				}
+			]
+		}
+		{
+			id: "1432DF137849B311"
+			x: 24.8d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:structure_void"
+			}
+			dependencies: [
+				"4B0B5F56C0230366"
+			]
+			tasks: [
+				{
+					id: "79A2EB5CA565346C"
+					type: "advancement"
+					advancement: "twilightforest:progression_end"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 12
+					id: "199728F7425257AE"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:6eba07f445bc4927"
+				"q:f0c6de9c33f20fb"
+			]
+		}
+		{
+			nodes: [
+				"q:6eba07f445bc4927"
+				"q:8999c5a8ffb02de"
+			]
+		}
+		{
+			nodes: [
+				"q:71788ce37dcf6727"
+				"q:7e444b557cb480a3"
+			]
+		}
+		{
+			nodes: [
+				"q:420e277432acda2c"
+				"q:7e444b557cb480a3"
+			]
+		}
+	]
+	quest_links: [ ]
+}

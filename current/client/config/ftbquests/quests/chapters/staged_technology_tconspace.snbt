@@ -1,0 +1,62 @@
+{
+	id: "5AB6403DFB3D93DC"
+	filename: "staged_technology_tconspace"
+	group: "3346A01E0EAFD002"
+	order_index: 49
+	icon: {
+		id: "minecraft:book"
+	}
+	consume_items: false
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "510B82E962411821"
+			icon: "minecraft:book"
+			x: 0.0d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "7E936398B94DDBA2"
+					type: "checkmark"
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "6FF3EDD26BE18273"
+			icon: "minecraft:book"
+			x: 3.1d
+			y: 0.0d
+			optional: true
+			tasks: [
+				{
+					id: "78C2B498D2E701A1"
+					type: "checkmark"
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+	]
+	quest_links: [
+		{
+			id: "0BCF61A1BD171B84"
+			linked_quest: "565F6DA622BFBC30"
+			x: 3.1d
+			y: -1.73d
+			size: 1.0d
+			shape: "rsquare"
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:510b82e962411821"
+				"q:6ff3edd26be18273"
+			]
+		}
+	]
+}

@@ -1,0 +1,359 @@
+{
+	id: "006C44300B143081"
+	filename: "expedition_guide_enigmatic"
+	order_index: 11
+	group: "3F6F6965340D666F"
+	icon: {
+		id: "enigmaticlegacyplus:cursed_ring"
+	}
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	quests: [
+		{
+			id: "0FB90E211E838CF9"
+			x: 0.0d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "enigmaticlegacyplus:cursed_ring"
+			}
+			tasks: [
+				{
+					id: "12FBCD2176847988"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "2BBEE4F8B548E794"
+				}
+			]
+		}
+		{
+			id: "4FB51AB868D3B222"
+			x: 3.1d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "enigmaticlegacyplus:the_acknowledgment"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "606120455A760AEE"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "1D0B2BECCEEF6CEF"
+				}
+			]
+		}
+		{
+			id: "2F8BCE092AF632DE"
+			x: 6.2d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "enigmaticlegacyplus:earth_heart"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "3964AD9FDF60ECFE"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "5964759A3C1BB7E0"
+				}
+			]
+		}
+		{
+			id: "2604B0EDF65B4B00"
+			x: 3.1d
+			y: 1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "enigmaticlegacyplus:magnet_ring"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "00568634990BCB51"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 6
+					id: "75E712435916BD7D"
+				}
+			]
+		}
+		{
+			id: "3D95E70B8537F9B4"
+			x: 2.02d
+			y: 1.84d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "enigmaticlegacyplus:ocean_stone"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "7E2BA65A3A62C0D8"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 6
+					id: "405D01EED57D125D"
+				}
+			]
+		}
+		{
+			id: "31C4CDDB32437675"
+			x: 4.18d
+			y: 1.99d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "enigmaticlegacyplus:twisted_mirror"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "2D5C9D6AEA1CE4BB"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "5FC24A89F0C1B36B"
+				}
+			]
+		}
+		{
+			id: "003F3795BCB0C46B"
+			x: 9.3d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "enigmaticlegacyplus:abyssal_heart"
+			}
+			tasks: [
+				{
+					id: "4C94EC191015D3BB"
+					type: "item"
+					item: "enigmaticlegacyplus:abyssal_heart"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "3417137D80239610"
+				}
+			]
+		}
+		{
+			id: "62DFD6AA7A3A307C"
+			x: 6.2d
+			y: 1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "enigmaticlegacyplus:evil_essence"
+			}
+			tasks: [
+				{
+					id: "2AAB354A822E458A"
+					type: "item"
+					item: "enigmaticlegacyplus:evil_essence"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "3A9D4AEE56A0BFC7"
+				}
+			]
+		}
+		{
+			id: "08594D6B39CC1385"
+			x: 12.4d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "enigmaticlegacyplus:etherium_ingot"
+			}
+			tasks: [
+				{
+					id: "247625183D4CF0FA"
+					type: "item"
+					item: "enigmaticlegacyplus:etherium_ingot"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 6
+					id: "7BB7BF9BDF55364C"
+				}
+			]
+		}
+		{
+			id: "6FF0D1750E143D1F"
+			x: 7.28d
+			y: 1.99d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "enigmaticlegacyplus:cursed_scroll"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "1F54D5497AFC2CE8"
+				}
+			]
+		}
+		{
+			id: "5ECBAF1DFAFB0E50"
+			x: 3.1d
+			y: 3.12d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "enigmaticlegacyplus:fabulous_scroll"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "38B194C18C5DD18C"
+				}
+			]
+		}
+		{
+			id: "02E9327E37422298"
+			x: 11.32d
+			y: 6.010000000000001d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "enigmaticlegacyplus:the_infinitum"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "1F779B9FA27A289D"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:fb90e211e838cf9"
+				"q:4fb51ab868d3b222"
+			]
+		}
+		{
+			nodes: [
+				"q:4fb51ab868d3b222"
+				"q:2f8bce092af632de"
+			]
+		}
+		{
+			nodes: [
+				"q:4fb51ab868d3b222"
+				"q:2604b0edf65b4b00"
+			]
+		}
+		{
+			nodes: [
+				"q:4fb51ab868d3b222"
+				"q:3d95e70b8537f9b4"
+			]
+		}
+		{
+			nodes: [
+				"q:4fb51ab868d3b222"
+				"q:31c4cddb32437675"
+			]
+		}
+		{
+			nodes: [
+				"q:2f8bce092af632de"
+				"q:3f3795bcb0c46b"
+			]
+		}
+		{
+			nodes: [
+				"q:2f8bce092af632de"
+				"q:62dfd6aa7a3a307c"
+			]
+		}
+		{
+			nodes: [
+				"q:3f3795bcb0c46b"
+				"q:8594d6b39cc1385"
+			]
+		}
+		{
+			nodes: [
+				"q:2f8bce092af632de"
+				"q:6ff0d1750e143d1f"
+			]
+		}
+		{
+			nodes: [
+				"q:3d95e70b8537f9b4"
+				"q:5ecbaf1dfafb0e50"
+			]
+		}
+		{
+			nodes: [
+				"q:8594d6b39cc1385"
+				"q:2e9327e37422298"
+			]
+		}
+		{
+			nodes: [
+				"q:62dfd6aa7a3a307c"
+				"q:2e9327e37422298"
+			]
+		}
+	]
+	quest_links: [ ]
+}

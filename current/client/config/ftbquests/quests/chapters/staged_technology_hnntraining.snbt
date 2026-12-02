@@ -1,0 +1,91 @@
+{
+	id: "05C5131E4E1C5465"
+	filename: "staged_technology_hnntraining"
+	group: "050255AE19A93344"
+	order_index: 32
+	icon: {
+		id: "hostilenetworks:blank_data_model"
+	}
+	consume_items: false
+	default_quest_shape: "circle"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "0DA5597E5A56C217"
+			icon: "hostilenetworks:blank_data_model"
+			x: 0.0d
+			y: 0.0d
+			optional: false
+			tasks: [
+				{
+					id: "1984B92D8591C461"
+					type: "item"
+					item: "hostilenetworks:blank_data_model"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "39994C771AE2A786"
+			icon: "hostilenetworks:deep_learner"
+			x: 3.1d
+			y: 0.0d
+			optional: false
+			tasks: [
+				{
+					id: "1187E0831C18EE21"
+					type: "item"
+					item: "hostilenetworks:deep_learner"
+					count: 1
+					consume_items: false
+					only_from_crafting: false
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+		{
+			id: "332FD5434730715A"
+			icon: "hostilenetworks:data_model"
+			x: 6.2d
+			y: 0.0d
+			optional: false
+			tasks: [
+				{
+					id: "36B43D638B4703D9"
+					type: "checkmark"
+				}
+			]
+			size: 1.0d
+			shape: "circle"
+		}
+	]
+	quest_links: [
+		{
+			id: "10764758C8A61865"
+			linked_quest: "2CF576297E656B4C"
+			x: 6.2d
+			y: -1.73d
+			size: 1.0d
+			shape: "rsquare"
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:da5597e5a56c217"
+				"q:39994c771ae2a786"
+			]
+		}
+		{
+			nodes: [
+				"q:39994c771ae2a786"
+				"q:332fd5434730715a"
+			]
+		}
+	]
+}

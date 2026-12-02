@@ -1,0 +1,217 @@
+{
+	id: "321219DCA74832A1"
+	filename: "expedition_guide_start"
+	order_index: 13
+	group: "0D66080BF0685EBF"
+	icon: {
+		id: "create:andesite_alloy"
+	}
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	quests: [
+		{
+			id: "481F828E41661559"
+			x: 0.0d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "create:andesite_alloy"
+			}
+			tasks: [
+				{
+					type: "item"
+					item: "create:andesite_alloy"
+					count: 1
+					consume_items: false
+					id: "79E8CA331FCEBE3A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "6EAC1D8FB94778F1"
+				}
+			]
+		}
+		{
+			id: "64B5375A54399581"
+			x: 3.1d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "create:hand_crank"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "2B44D533F0368DB5"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "16A06772DDFFF85D"
+				}
+			]
+		}
+		{
+			id: "679016AEE93A87DE"
+			x: 6.2d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "create:depot"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "67FFC05BAAB442B6"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "4BB76490E6543018"
+				}
+			]
+		}
+		{
+			id: "1BF2ECC7A5ABF525"
+			x: 9.3d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "create:belt_connector"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "160A9CB69FBA23D3"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "0057C217D58B212B"
+				}
+			]
+		}
+		{
+			id: "38EF4E718774FAD4"
+			x: 3.1d
+			y: -1.73d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "create:fluid_pipe"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "4BCA5FB82B793ED7"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 5
+					id: "2079A5CAB5D04C8F"
+				}
+			]
+		}
+		{
+			id: "298AEC93891D87D8"
+			x: 12.4d
+			y: 0.0d
+			size: 1.08d
+			shape: "rsquare"
+			icon: {
+				id: "create:packager"
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "1B3AD9D3BBEAAE76"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 8
+					id: "50D8505FF3C55293"
+				}
+			]
+		}
+		{
+			id: "61D76E1D709DAD66"
+			x: 9.3d
+			y: 1.73d
+			size: 0.9d
+			shape: "circle"
+			icon: {
+				id: "create:mechanical_bearing"
+			}
+			optional: true
+			tasks: [
+				{
+					type: "checkmark"
+					id: "72EF3EAD1CF7AE4B"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:481f828e41661559"
+				"q:64b5375a54399581"
+			]
+		}
+		{
+			nodes: [
+				"q:64b5375a54399581"
+				"q:679016aee93a87de"
+			]
+		}
+		{
+			nodes: [
+				"q:481f828e41661559"
+				"q:679016aee93a87de"
+			]
+		}
+		{
+			nodes: [
+				"q:679016aee93a87de"
+				"q:1bf2ecc7a5abf525"
+			]
+		}
+		{
+			nodes: [
+				"q:64b5375a54399581"
+				"q:38ef4e718774fad4"
+			]
+		}
+		{
+			nodes: [
+				"q:1bf2ecc7a5abf525"
+				"q:298aec93891d87d8"
+			]
+		}
+		{
+			nodes: [
+				"q:1bf2ecc7a5abf525"
+				"q:61d76e1d709dad66"
+			]
+		}
+	]
+	quest_links: [ ]
+}
