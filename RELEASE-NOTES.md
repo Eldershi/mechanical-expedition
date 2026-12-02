@@ -1,4 +1,4 @@
-# 远征 1.21.1-test.20
+# 远征 1.21.1-test.21
 
 适用于 Minecraft 1.21.1、NeoForge 21.1.267 和 Java 21。
 
@@ -6,7 +6,8 @@
 - [The Beyond 1.0.1](https://modrinth.com/mod/the-beyond/version/aBH0IbX3) 的 Fumarole Uplands 局部出现在末地外岛。末地地形使用 Nullscape，主岛和龙战使用 YUNG’s Better End Island。
 - [Raids: Enhanced 1.0.2](https://www.curseforge.com/minecraft/mc-mods/raids-enhanced/files/7676063) 和 Illager Invasion 共同生成袭击波次。袭击之兆 II–V 分别在最后一波加入钻机、魔像、电击手、飞艇。魔像的直接破坏会跳过 FTB Chunks 已认领的方块。
 - 专用服和单人存档均会在 Chunky 初始化后启用 Distant Horizons 的 Chunky 监听。
-- 从配套的 `1.21.1-test.19` 专用服升级时先停服并备份存档，应用服务端增量包，移除旧版 `expedition-chunky-startup-guard-neoforge-1.0.0.jar`，然后运行 `python3 install-server-mods.py` 获取并校验四个上游模组。
+- 七咒之戒使持戒者对怪物造成的伤害降低 40%。能够减轻或绕过这项诅咒的遗物和武器照常生效。专用服和单人存档使用相同规则。
+- 从配套的 `1.21.1-test.20` 专用服升级时，先停服并备份存档。安装增量包后，移除旧版 `expedition-curse-rules-neoforge-1.0.0.jar`。
 
 - 主菜单两侧的安山合金按钮顶边、小蓝按钮底边对齐中间按钮。间距统一为 4 个 GUI 像素，窄窗口自动换行。四个主要按钮的黑色描边占 1 个 GUI 像素。主菜单隐藏左下版本文字，原生版权文字贴右对齐。主菜单背景音乐关闭。Realms、Mods、Quark 和机械动力设置的文字或图标对齐到各自的按钮正面。
 - 「饰品」打开统一的 Curios 样式面板。通用饰品、天境及其他饰品共用一张网格，每个槽位只显示一次。蝴蝶结在同一网格切换外观，右侧保留护甲和随身合成。配方仍可从 JEI 查看，原版配方书遵循 NERB 的现有设置。

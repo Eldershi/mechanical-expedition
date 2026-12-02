@@ -1,5 +1,5 @@
 {
-  "version": "1.21.1-test.20",
+  "version": "1.21.1-test.21",
   "minecraft": "1.21.1",
   "neoforge": "21.1.267",
   "client": {
@@ -5652,6 +5652,13 @@
         "sha256": "8dedab797da54560dec2d824d2dce1802d8038151f8905c5dc876dfddb3df3b2",
         "sha512": "b9773b6c3152babcf46735f1fc7ceeb4efd4adfc2c15df348a3da57322d317765be4c44bdccb5bbb7430665496f3af87162a1e704d4eadbf61f580091aea0f30",
         "downloadUrl": "https://cdn.modrinth.com/data/ofdM7yJE/versions/ReqQpW6c/EclipticSeasons-1.21.1-neoforge-0.15.5.1.jar"
+      },
+      {
+        "filename": "expedition-curse-rules-neoforge-1.0.1.jar",
+        "bytes": 7393,
+        "sha1": "824f9bd5c19165a24dd425659b10b94b71f54e2a",
+        "sha256": "f1ed650fa61224d1cb0eee2fd90359d7246ba3e3e8c17cba91baf29352efb9fc",
+        "sha512": "78e9fb14380cc44bb976e2663e4fa678e6c2a973611131953dad89c2cdaf1fec41dccaeaf47e951658220977f93db68ce541a9a2b52b074cd6418014d020e6f8"
       },
       {
         "filename": "expedition-l2-spawn-neoforge-1.0.0.jar",
@@ -13739,11 +13746,11 @@
         "sha512": "3aa786d7e6f07879b20072eb05710673ec1a576b86aa58f488e9f858f7d49cde5a380da7e6307606d3ff5bb790db63559089f3931d291fc7077a7ba236e03223"
       },
       {
-        "filename": "expedition-curse-rules-neoforge-1.0.0.jar",
-        "bytes": 6706,
-        "sha1": "b5ab2173134bd959554011f7085d006cfb6a93b2",
-        "sha256": "2be80c024309911b4853a18e13ad4ec75b7343ebd1e9c621bc5bac7f80579e5d",
-        "sha512": "d5d723febace61e6453f68de1a4e66881fb3ba29f15cc1ee20c4cd4175a4be030258f66940ab3d9d16ee9f597381ea8d09bf3492adc706595484af37e403e2b5"
+        "filename": "expedition-curse-rules-neoforge-1.0.1.jar",
+        "bytes": 7393,
+        "sha1": "824f9bd5c19165a24dd425659b10b94b71f54e2a",
+        "sha256": "f1ed650fa61224d1cb0eee2fd90359d7246ba3e3e8c17cba91baf29352efb9fc",
+        "sha512": "78e9fb14380cc44bb976e2663e4fa678e6c2a973611131953dad89c2cdaf1fec41dccaeaf47e951658220977f93db68ce541a9a2b52b074cd6418014d020e6f8"
       },
       {
         "filename": "expedition-engineering-adjustments-neoforge-1.0.0.jar",

@@ -24,8 +24,8 @@ MODULES = {
                       "expedition.beyondcompat.mixin", ["AuroraciteFloorMixin"]),
     "block-catalog": ("expedition_block_catalog", "1.0.0", "Expedition Migration Block Catalog", "", []),
     "create-logistics": ("expedition_create_logistics", "1.0.0", "Expedition Create Logistics", "", []),
-    "curse-rules": ("expedition_curse_rules", "1.0.0", "Expedition Server Gameplay Rules",
-                    "expedition.curserules.mixin", ["CurseRingMixin", "FlyAttachmentsMixin"]),
+    "curse-rules": ("expedition_curse_rules", "1.0.1", "Expedition Curse Rules",
+                    "expedition.curserules.mixin", ["CurseRingMixin", "FlyAttachmentsMixin", "FourthCurseMixin"]),
     "equipment": ("expedition_equipment_rules", "1.0.0", "Expedition Curios Equipment", "", []),
     "guide-tome": ("expedition_guide_tome", "1.0.0", "Expedition Guide Tome", "", []),
     "ie-machine": ("expedition_ie_machine_compat", "1.0.0", "Expedition IE Machine Compatibility",
@@ -132,7 +132,7 @@ def classpath(server):
 def build(module, java, cp, output, mods, space_proof=False):
     modid, version, title, mixins_package, mixins = MODULES[module]
     side = "SERVER" if module in {
-        "backup-retention", "block-catalog", "curse-rules", "guide-tome", "island-rail", "item-compatibility",
+        "backup-retention", "block-catalog", "guide-tome", "island-rail", "item-compatibility",
         "motion-guard", "teleport"
     } else "BOTH"
     filename = f"{modid.replace('_', '-')}-neoforge-{version}.jar"
