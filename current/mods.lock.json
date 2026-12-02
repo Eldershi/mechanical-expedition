@@ -5480,8 +5480,8 @@
       "config/ftbquests/quests/chapters/staged_technology_eiologistics.snbt": "1a6ecfa435af0fb35bd3e5cc156ea337f9ad1bf4faf810572a2d8a6ad880e233",
       "config/ftbquests/quests/chapters/expedition_guide_compute.snbt": "d947af3799ed58f67e6c4220e615d37788377e71882f10a4fda16847c8f43686",
       "config/ftbquests/quests/chapters/staged_technology_aquantumnetwork.snbt": "00d681989bb4f0a9a61fe0be6612b0afcc1bb58864803f8e226cb30cc5a63839",
-      "config/ftbquests/quests/lang/en_us.snbt": "56a484b681d32b5375fa33d5e036ede42d413322a4c6a06700c5d0943f0f0630",
-      "config/ftbquests/quests/lang/zh_cn.snbt": "56a484b681d32b5375fa33d5e036ede42d413322a4c6a06700c5d0943f0f0630",
+      "config/ftbquests/quests/lang/en_us.snbt": "387f0b998be2168b5ef6b2ae7cb145283ea328eb9dad2b014f14abf930bcc6df",
+      "config/ftbquests/quests/lang/zh_cn.snbt": "387f0b998be2168b5ef6b2ae7cb145283ea328eb9dad2b014f14abf930bcc6df",
       "kubejs/assets/expedition_research/textures/quests/59f91f35b7707cdeac611bf6.png": "59f91f35b7707cdeac611bf6f394a392f0b27f4b61a80c98fda66d66cfcb1d2c",
       "kubejs/assets/expedition_research/textures/quests/808d74e80612b0713bc29b61.png": "808d74e80612b0713bc29b619559dd4a41125383fbbcc96b118bf5a6f96afc5b",
       "kubejs/assets/expedition_research/textures/quests/a39c39b550a9956da3970803.png": "a39c39b550a9956da39708030b5b237873df1045ef444af2954f5a6f32dab8a8",
@@ -6446,7 +6446,10 @@
       "kubejs/assets/expedition_research/textures/quests/de30c9b1f0764baf480691fc.png": "de30c9b1f0764baf480691fc2c8580808e4ced04eb650d5b6226d815ac12eab0",
       "kubejs/assets/expedition_research/textures/quests/c6770174fedc932d002e51c2.png": "c6770174fedc932d002e51c2cdd93590da0cc1787e9b5e3b20bb226bdfe91b1c",
       "kubejs/assets/expedition_research/textures/quests/81ac4d625704df738a880cbb.png": "81ac4d625704df738a880cbb1690adf937ebc97e0201beff4dc3cae5b043cf4e",
-      "kubejs/assets/expedition_research/textures/quests/ba15cf51bfa33111a7d92a5d.png": "ba15cf51bfa33111a7d92a5d9a64ed502949093262fab5736be100e29f2884b4"
+      "kubejs/assets/expedition_research/textures/quests/ba15cf51bfa33111a7d92a5d.png": "ba15cf51bfa33111a7d92a5d9a64ed502949093262fab5736be100e29f2884b4",
+      "config/ftbquests/quests/chapters/expedition_boss_directory.snbt": "15457491366a33d17e6b1f4fae5322bb662242b915c78e77f296e33d9ef3faa9",
+      "config/ftbquests/quests/chapters/expedition_equipment_catalog.snbt": "b6c59ebb42dca56ff2aff6e2d8523bc2d4df92f2ccd69b746396ec5ba391444c",
+      "config/ftbquests/quests/chapters/expedition_equipment_tiers.snbt": "4b9c30ead52923e4572113c59c777ac4095d6af7c31328a69b6cb85177cf4ca3"
     },
     "mods": [
       {
@@ -10272,7 +10275,7 @@
       "config/ftbquests/quests/chapters/staged_technology_tconspace.snbt": "db7f312fefecdb0004aff91ffe653d08b77925ac5990ab736525eaa05575b3ce",
       "config/ftbquests/quests/chapters/steam_railway.snbt": "0ea7d4165a5c36fedf30529a06ff5d17726eb1e5c462e93d1c3f1c59014e2d52",
       "config/ftbquests/quests/data.snbt": "de0f4d5dedd10d3487f7ec602628a50ae0615381ffeb96974c01a8dcbeb0cbb0",
-      "config/ftbquests/quests/lang/en_us.snbt": "56a484b681d32b5375fa33d5e036ede42d413322a4c6a06700c5d0943f0f0630",
+      "config/ftbquests/quests/lang/en_us.snbt": "387f0b998be2168b5ef6b2ae7cb145283ea328eb9dad2b014f14abf930bcc6df",
       "config/ftbquests/quests/reward_tables/constructionwand_core.snbt": "5fc6edefb34fe20b8bf14fec91da9f7d2d8a1cf8f8f12c0e780558dc2983c8a3",
       "config/ftbquests/quests/reward_tables/mode.snbt": "1b396f9898227550e24209702f0bce0fa720d1313f89c58fdc42564c24480667",
       "config/ftbquests/quests-previous/chapter_groups.snbt": "7d89850087ab2fe3feb84675374ac9d8e55529c257e4f013354c1e812f964e25",
@@ -13256,7 +13259,10 @@
       "config/ftbquests/quests/chapters/expedition_guide_onboarding.snbt": "675c4c1a2386fb2d0646fd31e67e01eb954b3cb4c1312b13a91ec7574fe3af5a",
       "config/ftbquests/quests/chapters/expedition_guide_freight.snbt": "4fd461ab99f6e329114eba1584985e78a573ef9a75b258d9a2ad5f1f9d31edb1",
       "config/ftbquests/quests/chapters/expedition_guide_compute.snbt": "d947af3799ed58f67e6c4220e615d37788377e71882f10a4fda16847c8f43686",
-      "config/ftbquests/quests/lang/zh_cn.snbt": "56a484b681d32b5375fa33d5e036ede42d413322a4c6a06700c5d0943f0f0630"
+      "config/ftbquests/quests/lang/zh_cn.snbt": "387f0b998be2168b5ef6b2ae7cb145283ea328eb9dad2b014f14abf930bcc6df",
+      "config/ftbquests/quests/chapters/expedition_boss_directory.snbt": "15457491366a33d17e6b1f4fae5322bb662242b915c78e77f296e33d9ef3faa9",
+      "config/ftbquests/quests/chapters/expedition_equipment_catalog.snbt": "b6c59ebb42dca56ff2aff6e2d8523bc2d4df92f2ccd69b746396ec5ba391444c",
+      "config/ftbquests/quests/chapters/expedition_equipment_tiers.snbt": "4b9c30ead52923e4572113c59c777ac4095d6af7c31328a69b6cb85177cf4ca3"
     },
     "mods": [
       {

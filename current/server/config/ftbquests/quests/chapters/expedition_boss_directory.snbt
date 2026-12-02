@@ -1,0 +1,163 @@
+{
+	id: "0F6F1B10FA5ED435"
+	filename: "expedition_boss_directory"
+	group: "55DF93ADBFA3CE14"
+	order_index: 0
+	icon: {
+		id: "minecraft:dragon_egg"
+	}
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "202705A30F28CEC3"
+			optional: true
+			x: 0.0d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:dragon_egg"
+			}
+			tasks: [
+				{
+					id: "68E76EB0F8E2F464"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5829C7CEDB486DAD"
+			optional: true
+			x: 2.8d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "twilightforest:naga_trophy"
+			}
+			tasks: [
+				{
+					id: "7AAA0D8BD58671AF"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "1A1B807EBB845005"
+			optional: true
+			x: 5.6d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "aether:bronze_dungeon_key"
+			}
+			tasks: [
+				{
+					id: "265E5C7F7C88F29D"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3960429B1A756610"
+			optional: true
+			x: 8.399999999999999d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "eternal_starlight:orb_of_prophecy"
+			}
+			tasks: [
+				{
+					id: "6F91D0F9E57B15C4"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3C38932E1F71C1E4"
+			optional: true
+			x: 11.2d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "alexscaves:extinction_spear"
+			}
+			tasks: [
+				{
+					id: "65467DA831EA794B"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3E794605CC521275"
+			optional: true
+			x: 14.0d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "irons_spellbooks:wayward_compass"
+			}
+			tasks: [
+				{
+					id: "66BA261BCA0846F7"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "51B6987217F45CC0"
+			optional: true
+			x: 16.799999999999997d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "cataclysm:void_eye"
+			}
+			tasks: [
+				{
+					id: "1F77C9F9D7CEBCFA"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:202705a30f28cec3"
+				"q:5829c7cedb486dad"
+			]
+		}
+		{
+			nodes: [
+				"q:5829c7cedb486dad"
+				"q:1a1b807ebb845005"
+			]
+		}
+		{
+			nodes: [
+				"q:1a1b807ebb845005"
+				"q:3960429b1a756610"
+			]
+		}
+		{
+			nodes: [
+				"q:3960429b1a756610"
+				"q:3c38932e1f71c1e4"
+			]
+		}
+		{
+			nodes: [
+				"q:3c38932e1f71c1e4"
+				"q:3e794605cc521275"
+			]
+		}
+		{
+			nodes: [
+				"q:3e794605cc521275"
+				"q:51b6987217f45cc0"
+			]
+		}
+	]
+}

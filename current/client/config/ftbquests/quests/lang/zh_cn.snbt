@@ -10,15 +10,18 @@
 	chapter_group.5B22564DA513617D.title: "通用工业"
 	chapter_group.6A6C7C5BAEF247E2.title: "新手章节"
 	chapter.006C44300B143081.title: "神秘遗物｜七咒适应与按需配装"
+	chapter.029B3C30D43C350E.title: "远征配装梯度"
 	chapter.04B0275EE4161060.title: "神秘遗物"
 	chapter.05C5131E4E1C5465.title: "数据模型·收集与训练"
 	chapter.05CCF453EC0F9A00.title: "天境"
 	chapter.07AD41EA043D8CDA.title: "新生魔艺"
 	chapter.07C1A0BCC828E598.title: "工程蓝图与常规机器"
 	chapter.0803D640DA9A1663.title: "钨、卤水与跨体系材料接口"
+	chapter.098177E86BB52067.title: "武器与防具"
 	chapter.0B005002223A9203.title: "铁魔法｜从第一张卷轴到独立施法"
 	chapter.0C99F9B406A37639.title: "工业聚合物与催化化工"
 	chapter.0D59609DCE9E2790.title: "早期供电与工厂物流"
+	chapter.0F6F1B10FA5ED435.title: "首领电话本"
 	chapter.0FA7970D557F1D31.title: "更深更暗｜古城、幽冥与安全返回"
 	chapter.13131E68814559A3.title: "机素防护｜链板、插板与远征供氧"
 	chapter.13F1F75F1A5F8D58.title: "计算与高能工程总览"
@@ -72,7 +75,7 @@
 	chapter.61728A288914BE2E.title: "数据模型·模拟与再生资源"
 	chapter.62624853D847AA5E.title: "航天·火箭零件与总装"
 	chapter.64C7F239A80A6EBD.title: "末影接口·灵魂与工业物流"
-	chapter.663500023663F413.title: "首领电话本｜远征原生遭遇"
+	chapter.663500023663F413.title: "凋灵与灾变首领"
 	chapter.663B8D20DAD10933.title: "沉浸工程：炉窑与钢材"
 	chapter.677DD93464AC2B4A.title: "汽鸣铁道"
 	chapter.67C71691EE0FB154.title: "末影构件与空间网络"
@@ -1048,6 +1051,14 @@
 		"把同样检查用于装载机和精炼厂。"
 	]
 	quest.0FEFB8ADCB3D9F3C.title: "完成一条持续供电支路"
+	quest.0FF4032CC41CCF0B.quest_desc: [
+		"深一层的战利品、词缀和反制。"
+		"配装参考范围：攻击伤害 20–28，护甲值 30–36，盔甲韧性 28–40。"
+		"先看看要对付的是谁，再挑词缀、法装、枪械或模块。同档装备各有顺手的场合，配一套你真能供得起的。"
+		"{\"text\":\"高阶词缀与单词缀强化\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 2CA9B8CB15386732\"}}"
+	]
+	quest.0FF4032CC41CCF0B.quest_subtitle: "T5"
+	quest.0FF4032CC41CCF0B.title: "跨维度强化"
 	quest.0FF8EDFBF1C6AF7A.quest_desc: [
 		"将裂化汽油送入加热的馏分塔，收集苯、石脑油和轻烯烃。"
 	]
@@ -1172,6 +1183,12 @@
 		"裂变铀化合物 ×1000。"
 	]
 	quest.120E7CD244F4563C.title: "离心得裂变铀化合物"
+	quest.122C07F6DE6084D9.quest_desc: [
+		"头、胸、腿、脚各看自己的插板槽。先拿铁插板试装，再想哪一件要换。"
+		"{\"text\":\"做链板甲并确认四个身体槽\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 0F35823D3DE39E6D\"}}"
+	]
+	quest.122C07F6DE6084D9.quest_subtitle: "护甲 · 机素入门"
+	quest.122C07F6DE6084D9.title: "链板甲"
 	quest.12610CFD86470A7D.quest_desc: [
 		"把石灰石投入粉碎轮，得到石灰粉。把它和已经磨好的石英粉分别收好，提纯时两种粉末各用一份。"
 	]
@@ -1184,6 +1201,14 @@
 		"甲壳可来自古城箱或监守者，升级装备不必统一锁成击杀。"
 	]
 	quest.128CA1573D988D2A.title: "古城搜寻与静音准备"
+	quest.129E384E96CC86E5.quest_desc: [
+		"铁 / 钻石作为成熟起点。"
+		"配装参考范围：攻击伤害 5–7，护甲值 15–20，盔甲韧性 0–8。"
+		"先凑齐铁或钻石、盾和食物。遇怪时试着切一次近远程，也试一次怎么退回安全处。"
+		"{\"text\":\"安山合金、机壳与传动件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 481F828E41661559\"}}"
+	]
+	quest.129E384E96CC86E5.quest_subtitle: "T1"
+	quest.129E384E96CC86E5.title: "主世界开荒"
 	quest.12A26E684E53A7D2.quest_desc: [
 		"{image:expedition_research:textures/quests/4d2daf9e785418d56cce6595.png width:32 height:32 align:center}"
 		"瓶装恶意。"
@@ -1355,6 +1380,12 @@
 		"福鲁伊克斯水晶 ×2。"
 	]
 	quest.1484CE3E1DCDA5EA.title: "做出Fluix水晶"
+	quest.14CC5F4A8E90CA48.quest_desc: [
+		"找下界合金巨兽拿。平时能做工具，交战有范围能力，换种场地试一次就知道用在哪里顺手。"
+		"{\"text\":\"下界合金巨兽\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 7ECC9802162C94A9\"}}"
+	]
+	quest.14CC5F4A8E90CA48.quest_subtitle: "近战 · T4 候选"
+	quest.14CC5F4A8E90CA48.title: "炼狱锻锤"
 	quest.15134A8244CEED35.quest_desc: [
 		"「冰霜射线」能冻住命中的目标，给你时间拉开距离。撰写卷轴需要冰封骨头、纸和普通墨水。冰封骨头由流浪者掉落。"
 		"{image:irons_spellbooks:textures/gui/spell_icons/ray_of_frost.png width:48 height:48 align:center}"
@@ -1838,6 +1869,23 @@
 	]
 	quest.1A106BADEBD9D4F4.quest_subtitle: "是兄弟就来凿我！"
 	quest.1A106BADEBD9D4F4.title: "青铜地牢"
+	quest.1A1B807EBB845005.quest_desc: [
+		"{\"text\":\"滑行魔石　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 1A106BADEBD9D4F4\"}}"
+		"天境 · 青铜地牢"
+		"带能造成有效镐类伤害的工具进场。"
+		"青铜钥匙开启对应地牢箱。"
+		""
+		"{\"text\":\"武神女王　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 45D1FEA62422A063\"}}"
+		"天境 · 白银地牢"
+		"收集十枚胜利勋章再找女王对话。"
+		"白银钥匙与对应宝箱。"
+		""
+		"{\"text\":\"烈阳巨灵　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 235BA21708A8BF08\"}}"
+		"天境 · 黄金地牢"
+		"在对应空岛找到首领并对话。"
+		"黄金宝箱和日轮祭坛。凤凰装备为另一路战利品。"
+	]
+	quest.1A1B807EBB845005.title: "天境"
 	quest.1A280E0CF500929F.quest_desc: [
 		"{image:expedition_research:textures/quests/decbc2986b4f2503633684bf.png width:32 height:32 align:center}"
 		"{image:expedition_research:textures/quests/ef2126d8a8b4fbd19c60fee9.png width:240 height:135 align:center}"
@@ -2179,6 +2227,18 @@
 		"在机械动力搅拌盆中用压机压实纯净石英粉与晶体催生剂。"
 	]
 	quest.20269AD060F1C264.title: "生产纯净石英棱镜"
+	quest.202705A30F28CEC3.quest_desc: [
+		"{\"text\":\"末影龙　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 5B511AD583F763CA\"}}"
+		"末地 · 主岛"
+		"用末影之眼找要塞，激活末地门。重战用原生末地水晶流程。"
+		"龙息可装瓶，首龙经验与通往外岛的折跃门。"
+		""
+		"{\"text\":\"凋灵　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 3D425E0112CB77B2\"}}"
+		"自选隔离祭场"
+		"灵魂沙或灵魂土与三颗凋灵骷髅头，组成原生召唤结构。"
+		"下界之星用于信标以及明确消耗它的工艺。"
+	]
+	quest.202705A30F28CEC3.title: "主世界与三界"
 	quest.204269B6DABEC6DF.quest_desc: [
 		"在普通、动力或控制铁轨上放装配站，把待移动结构搭在装配站正上方并黏连完整。矿车进入后，给装配站红石信号以装到矿车上。"
 		"普通、动力、控制铁轨的无信号停靠行为不同，先用小结构测试装卸。激活铁轨是特殊情况，通电会触发拆解，不能套用前述装配流程。"
@@ -2357,6 +2417,12 @@
 		"空白样板 ×4。"
 	]
 	quest.21D65CD5C9A4C03E.title: "批量制造空白样板"
+	quest.22080811A4E84A3F.quest_desc: [
+		"开荒用起来顺手。盾和吃的也带上，先练一趟能打能退的近战。"
+		"{\"text\":\"安山合金、机壳与传动件\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 481F828E41661559\"}}"
+	]
+	quest.22080811A4E84A3F.quest_subtitle: "近战 · T1 建议"
+	quest.22080811A4E84A3F.title: "铁剑"
 	quest.2238FE469E266CD2.quest_desc: [
 		"把 ME 驱动器接到有电、还有空余频道的 ME 线缆上，将物品存储元件插入驱动器，就能从终端存取物品。一个驱动器有十个槽位，以后要扩充容量，可以把新的存储元件插进空槽。"
 		"{image:expedition_research:textures/quests/7d16fad4f2ac78e456438e2a.png width:32 height:32 align:center}"
@@ -2640,6 +2706,12 @@
 		"{image:expedition_research:textures/quests/0d15f2906c94d7461ca59758.png width:32 height:32 align:center}"
 	]
 	quest.268DCF23A655E358.title: "给合用装备开孔或镶入宝石"
+	quest.269E9FB09A0AAA55.quest_desc: [
+		"先接好充电条件，拿相同的场景试承伤。甲值看一眼，电够不够带出门也要看一眼。"
+		"{\"text\":\"聚变与高能应用\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 0BC3CA81390BFCE0\"}}"
+	]
+	quest.269E9FB09A0AAA55.quest_subtitle: "护甲 · 能源防护候选"
+	quest.269E9FB09A0AAA55.title: "MekaSuit"
 	quest.26A8FB41B526ED2C.quest_desc: [
 		"转速表显示这段轴转得有多快。戴上工程师护目镜查看应力表，还能看到整套动力系统的负载和容量。如果新机器一接上，整条轴就因过载停转，可以给暂时用不上的支线装个离合器。给离合器通上红石信号就能断开这条支线，让一部分机器先转起来。"
 	]
@@ -2967,6 +3039,12 @@
 		"让一块黄铜板走完一轮。如果出口处还是半成品，沿产线检查漏掉了哪道工序以及该工位的供料。"
 	]
 	quest.2B26B6E391EA85F2.title: "黄铜与首批精密构件"
+	quest.2B6F0E086EDF8ABA.quest_desc: [
+		"水下也能出远程。打算做神化灌注或加附魔，先看彼此能不能共存，再找个地方试投和收回。"
+		"{\"text\":\"用一个成品验证灌注\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 18EC5DC6CAB49C34\"}}"
+	]
+	quest.2B6F0E086EDF8ABA.quest_subtitle: "弓弩 · 按用途选择"
+	quest.2B6F0E086EDF8ABA.title: "三叉戟"
 	quest.2B95E0E6947D013C.quest_desc: [
 		"按工程师手册搭建精炼机并使用工程师锤成型。精炼机可以将轻硅醚聚合成聚硅醚。"
 	]
@@ -3118,6 +3196,14 @@
 		"高密度聚乙烯丸 ×1。"
 	]
 	quest.2D4526EE56FA009D.title: "选择一种HDPE路线"
+	quest.2D4EF836F05CEF38.quest_desc: [
+		"持续供能、供气与专精反制。"
+		"配装参考范围：攻击伤害 28–50，护甲值 40–48，盔甲韧性 48–60。"
+		"出门打得久，还得能充电、补气、撤回来修。能源甲和两条科技甲用相同的场景试一下。"
+		"{\"text\":\"太空另备呼吸装备与可补气的氧气罐\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 1C79AAEF04940A96\"}}"
+	]
+	quest.2D4EF836F05CEF38.quest_subtitle: "T6"
+	quest.2D4EF836F05CEF38.title: "终局构筑"
 	quest.2D57DAF6EEC4B9A2.quest_desc: [
 		"{image:expedition_research:textures/quests/8a747faf83ddf7e03c5f3add.png width:32 height:32 align:center}"
 		"{image:expedition_research:textures/quests/78a7357dcbc57e7c8f5ccd68.png width:240 height:108 align:center}"
@@ -3482,6 +3568,12 @@
 	]
 	quest.3120C002AD48A38C.quest_subtitle: "No Time for Caution"
 	quest.3120C002AD48A38C.title: "移动式存储接口"
+	quest.31564EB4150D02B3.quest_desc: [
+		"带紧凑进阶子弹。先练换弹匣，再看看压机补得上几轮。"
+		"{\"text\":\"防御者手枪\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 7DB71B6B3583EF30\"}}"
+	]
+	quest.31564EB4150D02B3.quest_subtitle: "枪械 · 铁制蓝图"
+	quest.31564EB4150D02B3.title: "防御者手枪"
 	quest.318A623AA4201313.quest_desc: [
 		"{image:expedition_research:textures/quests/936d810b8604cd359b2c4c51.png width:32 height:32 align:center}"
 		"{image:expedition_research:textures/quests/1088d35d56d2439962702fd6.png width:240 height:120 align:center}"
@@ -3754,6 +3846,12 @@
 		"以抽油机驴头所在端为前臂，抽油机曲柄所在端为后臂，前后臂长度分别为20/4时，抽油机效率最高(1000mb/次)"
 	]
 	quest.3640CEE4D21C8BB5.title: "抽油机"
+	quest.3652FC91D6E12051.quest_desc: [
+		"去采矿可以先试这件。挑你用得上的模块，附近挖一趟，其他部位之后慢慢换。"
+		"{\"text\":\"按岗位换部位或安装动力\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 0583365391B1B0C6\"}}"
+	]
+	quest.3652FC91D6E12051.quest_subtitle: "护甲 · 工地定向"
+	quest.3652FC91D6E12051.title: "先驱胸甲"
 	quest.36550A2B516B73BF.quest_desc: [
 		"在黄色圣所的限时挑战中穿过 100 个光环，取得光辉精华。"
 		"白天把光辉精华放入副手，穿着有磨损的护甲站到阳光下。精华激活时会修复符合条件的护甲，可以打开物品提示，比较修复前后的耐久。"
@@ -3915,6 +4013,23 @@
 		"在你拥有蜂群之护效果时，释放蜜蜂攻击那些不幸攻击你的人"
 	]
 	quest.392FFDA4BC12C648.title: "赢得青睐"
+	quest.3960429B1A756610.quest_desc: [
+		"{\"text\":\"守门人　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 56755DD31BF79655\"}}"
+		"主世界 · 星光传送门遗迹"
+		"可以挑战获胜，或已有末影龙资格时与未激活守门人交谈。"
+		"首次袋可得先知球体及漠光石板。"
+		""
+		"{\"text\":\"月藤巨物　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 015DF9A55E4F93B1\"}}"
+		"永恒星光 · 诅咒花园中央"
+		"按石板或探索线索定位花园，带可用点燃手段。"
+		"坚韧花瓣与月藤可制作花瓣战镰。"
+		""
+		"{\"text\":\"星光傀儡　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 69214FF6D37385B5\"}}"
+		"永恒星光 · 傀儡锻造厂"
+		"找烟囱或厂房，先查四个能量点位置。"
+		"氧化傀儡钢可普通烧炼，氧化合金炉另外处理。"
+	]
+	quest.3960429B1A756610.title: "永恒星光"
 	quest.3991D13B18905ECA.quest_desc: [
 		"{image:expedition_research:textures/quests/a345544a8bc206f19a9856e2.png width:32 height:32 align:center}"
 		"{image:expedition_research:textures/quests/76a4ce90ffb348639ac22117.png width:240 height:108 align:center}"
@@ -4010,6 +4125,12 @@
 	]
 	quest.3B01067EC57757FA.title: "奇迹宝珠"
 	quest.3B09C0DEB5D3ECB2.title: "蒸汽桶"
+	quest.3B268FA9955CFA5C.quest_desc: [
+		"Giselle 氧气罐用 Ad Astra 补。真空先看气够不够，去高温行星再准备防火。"
+		"{\"text\":\"太空另备呼吸装备与可补气的氧气罐\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 1C79AAEF04940A96\"}}"
+	]
+	quest.3B268FA9955CFA5C.quest_subtitle: "护甲 · 真空与热环境"
+	quest.3B268FA9955CFA5C.title: "机素太空配装"
 	quest.3B2F46F5F77D366F.title: "熔融钢桶"
 	quest.3B327E8B7CC4A27E.quest_desc: [
 		"{image:expedition_research:textures/quests/ee700be3a8e3cc4f8c812f30.png width:32 height:32 align:center}"
@@ -4048,6 +4169,12 @@
 		"{image:expedition_research:textures/quests/a345544a8bc206f19a9856e2.png width:32 height:32 align:center}"
 	]
 	quest.3BB7EA11249423FF.title: "三级、四级分次总装并接合适燃油"
+	quest.3BCDB70762F3CB6C.quest_desc: [
+		"用来施放已经学会、当前选中的法术。换新杖先找个靶子放一回。"
+		"{\"text\":\"法杖、药剂与门户\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 5C47F8D0F204004F\"}}"
+	]
+	quest.3BCDB70762F3CB6C.quest_subtitle: "法术 · 实用分支"
+	quest.3BCDB70762F3CB6C.title: "长者手杖"
 	quest.3BD13AC3FE993063.quest_desc: [
 		"{image:expedition_research:textures/quests/42e1dd560d31b309be465453.png width:32 height:32 align:center}"
 		"{image:expedition_research:textures/quests/4b70826c30878c33b684f8ae.png width:240 height:95 align:center}"
@@ -4078,6 +4205,18 @@
 	]
 	quest.3C09002D5F3F7379.quest_subtitle: "You shall not pass!"
 	quest.3C09002D5F3F7379.title: "进入高地"
+	quest.3C38932E1F71C1E4.quest_desc: [
+		"{\"text\":\"暝煌龙　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 33D843582681A5C7\"}}"
+		"Alex 的洞穴 · 原始洞穴火山"
+		"准备灾厄触媒实地唤醒。"
+		"战利品可接灭绝长矛的升级路线。"
+		""
+		"{\"text\":\"遗忆守卫　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 1771BEFC91007C61\"}}"
+		"幽邃之地 · 地下墓穴"
+		"先用深园催化石开启入口，进维度找墓穴。"
+		"遗忆粒合锭，以模板升级工具。"
+	]
+	quest.3C38932E1F71C1E4.title: "其他秘境"
 	quest.3C3AE1C138A609E0.quest_desc: [
 		"{image:expedition_research:textures/quests/ae4b68ca02f458fe873b57eb.png width:32 height:32 align:center}"
 		"{image:expedition_research:textures/quests/07dbf420fecb226e29d50fc6.png width:240 height:120 align:center}"
@@ -4224,6 +4363,12 @@
 		"在沉浸工程电弧炉中，用 HOP 石墨粉、砂砾和高岭石制成耐火砖泥，再烧成耐火窑砖。"
 	]
 	quest.3E18E454790F91B2.title: "制备耐火砖泥与耐火砖"
+	quest.3E2C20FADC4C7CA6.quest_desc: [
+		"要装能量核心。先打一轮，看看剩多少、有没有回来废核心。"
+		"{\"text\":\"高斯步枪与等离子弹\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 078F35A2FDDE5B08\"}}"
+	]
+	quest.3E2C20FADC4C7CA6.quest_subtitle: "枪械 · 进阶供弹"
+	quest.3E2C20FADC4C7CA6.title: "激光火铳"
 	quest.3E4776FF125CEB0C.quest_desc: [
 		"{image:expedition_research:textures/quests/7c309af3d9567459a2e2aa22.png width:32 height:32 align:center}"
 		"{image:expedition_research:textures/quests/c008a8eaaa547e9e62197195.png width:240 height:98 align:center}"
@@ -4248,6 +4393,18 @@
 		"按用途选择钢板或行星金属板。其他压板配方继续可用。"
 	]
 	quest.3E79213F845F70A0.title: "建立压缩工序"
+	quest.3E794605CC521275.quest_desc: [
+		"{\"text\":\"死者之王　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 2D7B3C92AF71CF78\"}}"
+		"主世界 · 铁魔法地下墓穴"
+		"制作归途指南针寻找墓穴，按内场机关找到王座。"
+		"亡灵律典或猩红神杖等装备看实际掉落。"
+		""
+		"{\"text\":\"提洛斯回响　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 6A5F98947DE775F3\"}}"
+		"下界 · 炽魂标记"
+		"在标记附近使用寻魂烬铃，生存会消耗一枚。"
+		"实际战利品按遭遇结算，详情见铁魔法教程。"
+	]
+	quest.3E794605CC521275.title: "铁魔法"
 	quest.3E7C73F56433C59E.quest_desc: [
 		"{image:expedition_research:textures/quests/a5999c98967efbfdc9705ed3.png width:32 height:32 align:center}"
 		"{image:expedition_research:textures/quests/b6278ee50cda883b3715796f.png width:240 height:120 align:center}"
@@ -4607,6 +4764,12 @@
 		"穿着 Ad Astra 航天服乘载人火箭登月。带回戴斯与月岩，准备供氧、登月后的工业和航标。"
 	]
 	quest.430D8DF8F029549A.title: "首次月面远征"
+	quest.431BD980F6CB2DB2.quest_desc: [
+		"喜欢的卷轴抄进去就能反复放。翻一眼能收的品质、耗魔和下次能放的时间。"
+		"{\"text\":\"在抄写台录入并施放一次\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 52B09B690C87415B\"}}"
+	]
+	quest.431BD980F6CB2DB2.quest_subtitle: "法术 · 入门自保"
+	quest.431BD980F6CB2DB2.title: "基础法术书"
 	quest.433A22D2DC60C1F2.quest_desc: [
 		"在车站界面切换到组装模式，轨道上会标出组装区。手持列车机壳右击组装区的轨道，就能生成一组转向架。再次点击同一处，可以切换转向架的类型。"
 		"围绕转向架搭建车体，用强力胶把这个车厢上的方块和设备连在一起。做第一辆车时，一节带驾驶台和货箱的车厢就够完成试跑。扩成多节时，每节车厢分别黏连，在车站确认组装时，游戏会按转向架的位置组成整列车。"
@@ -4927,6 +5090,12 @@
 		"先保证输入输出和电力持续，再考虑更高级电容。"
 	]
 	quest.484837AE407C28FA.title: "准备八倍电容"
+	quest.4895CB7FC535D0CE.quest_desc: [
+		"准备首龙时可以用它。先看看手里的模板和那把要升级的钻石剑齐不齐。"
+		"{\"text\":\"原版首龙与末地几种收获\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 5B511AD583F763CA\"}}"
+	]
+	quest.4895CB7FC535D0CE.quest_subtitle: "近战 · T3 建议"
+	quest.4895CB7FC535D0CE.title: "下界合金剑"
 	quest.48C1725308CD94B1.quest_desc: [
 		"{image:expedition_research:textures/quests/d1f320a5be709dda3a6a16d2.png width:32 height:32 align:center}"
 		"巫妖进度与trophies标签中任一种合格奖杯。"
@@ -5005,6 +5174,14 @@
 		"与乙醇进入搅拌制生物柴油。"
 	]
 	quest.4B531EB57A1DDA7E.title: "种子压油"
+	quest.4B5C9AEBB72C0B64.quest_desc: [
+		"钻石、烈焰棒与环境补给。"
+		"配装参考范围：攻击伤害 7–9，护甲值 20–22，盔甲韧性 8–12。"
+		"找下界材料前把火抗和回程备好。链板甲和原版护具都挑合用的。想带枪就先看包里有几轮弹。"
+		"{\"text\":\"做链板甲并确认四个身体槽\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 0F35823D3DE39E6D\"}}"
+	]
+	quest.4B5C9AEBB72C0B64.quest_subtitle: "T2"
+	quest.4B5C9AEBB72C0B64.title: "下界成长"
 	quest.4BDB5EF256E77938.quest_desc: [
 		"{image:expedition_research:textures/quests/d03a45272e99ebb1869e71f9.png width:32 height:32 align:center}"
 		"{image:expedition_research:textures/quests/4779ff7c3caaee309b8966dd.png width:240 height:108 align:center}"
@@ -5111,6 +5288,12 @@
 		"要炼钢转坩埚/电弧路线。强化高炉适合自动IO与可选鼓风加速。"
 	]
 	quest.4D2408402152A2F7.title: "高炉先查可加工项"
+	quest.4D281101A38E730C.quest_desc: [
+		"近了再打。这把吃 Grapeshot 霰弹，和燧发手枪的弹分开放。"
+		"{\"text\":\"制备火药弹丸包\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 73604EF3291ABF34\"}}"
+	]
+	quest.4D281101A38E730C.quest_subtitle: "枪械 · 古典蓝图"
+	quest.4D281101A38E730C.title: "喇叭枪"
 	quest.4D5AC5F88952F906.quest_desc: [
 		"你需要四把塔钥匙才能打开这扇门。黑暗高塔的主塔通往几座副塔，钥匙就藏在副塔的宝箱里。带着钥匙回到主塔，用一把钥匙解开一道锁，四道锁都解开后就能穿过这扇门，继续往塔顶走。"
 		"{image:expedition_research:textures/quests/494e070ba86da0096c539d10.png width:32 height:32 align:center}"
@@ -5419,6 +5602,48 @@
 		"荒野召唤：三件战利品增幅。"
 	]
 	quest.5188BEE07A3A0FC9.title: "仪式火盆：石板与增幅"
+	quest.51B6987217F45CC0.quest_desc: [
+		"{\"text\":\"末影守卫　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 4AF77DCF55F8914F\"}}"
+		"末地 · 废弃堡垒"
+		"用虚空之眼定位，沿堡垒进入原生首领区域。"
+		"守卫者护手。"
+		""
+		"{\"text\":\"下界合金巨兽　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 7ECC9802162C94A9\"}}"
+		"下界 · 灵魂锻造厂"
+		"用巨兽之眼定位，入场前留远离岩浆的路线。"
+		"炼狱锻锤、恶兽犄角，具体掉落看本服结算。"
+		""
+		"{\"text\":\"焰魔　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 4918A32540824E95\"}}"
+		"下界 · 烈焰竞技场"
+		"用烈焰之眼定位，备炽燃余烬在祭坛触发。"
+		"炽焰金锭类材料。"
+		""
+		"{\"text\":\"先驱者　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 71266477037A4216\"}}"
+		"主世界 · 远古工厂"
+		"用机械之眼找入口，按结构内的原生交互启动。"
+		"凋灵合金块。"
+		""
+		"{\"text\":\"利维坦　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 1E99FC9A84C5CC11\"}}"
+		"主世界海洋 · 沉没之城"
+		"用深渊之眼定位，备水下活动与深渊祭品。"
+		"潮汐利爪、深渊之卵等原生掉落。"
+		""
+		"{\"text\":\"远古遗魂　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 08615B15D171FC13\"}}"
+		"主世界沙漠 · 诅咒金字塔"
+		"用沙漠之眼定位，考古取得沙漠项链后激活。"
+		"古代金属、遗魂素材。"
+		""
+		"{\"text\":\"咒翼灵骸　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 57ECE09F85F6033A\"}}"
+		"主世界寒冷区域 · 苦寒监牢"
+		"用诅咒之眼定位，沿原生结构进入首领区。"
+		"诅咒锭类装备材料。"
+		""
+		"{\"text\":\"斯库拉　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 0DD60255C79D8CB1\"}}"
+		"主世界海上高空 · 卫城"
+		"用风暴之眼定位，上岛前准备防坠与撤离。"
+		"风暴精华。"
+	]
+	quest.51B6987217F45CC0.title: "灾变"
 	quest.51CD6DC2E4FDB99D.quest_desc: [
 		"手持列车时刻表右击打开编辑界面，依次添加两条「前往车站」，填入装货站和卸货站的名字。每站都要设置发车条件。试跑时，可以用「调度延迟」留出装卸时间。正式运货时，可以用「物品货物条件」，让列车装到指定数量才离开矿点，卸完才离开工厂。"
 		"打开「一直循环」，把时刻表交给驾驶台前座位上的生物，或者交给装在驾驶台前的烈焰人燃烧室。观察一次完整的往返，确认列车正常停靠，并在货物装卸到要求的数量后发车。"
@@ -5668,6 +5893,14 @@
 		"嫉妒诅咒或其对应工艺能力。"
 	]
 	quest.554A959E2A944D94.title: "嫉妒诅咒开启词条材料"
+	quest.554F17AD128DC062.quest_desc: [
+		"选一条材料与装备专精路线。"
+		"配装参考范围：攻击伤害 12–18，护甲值 24–28，盔甲韧性 16–24。"
+		"傀儡钢、灾变装备和机素插板，先选你真想用的一条。出远门前，带上它处理一次目标环境，回家看看补给要花多少。"
+		"{\"text\":\"合金插板\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 3B8273CD1CE47BD5\"}}"
+	]
+	quest.554F17AD128DC062.quest_subtitle: "T4"
+	quest.554F17AD128DC062.title: "异境探索"
 	quest.555A40537536D1FD.quest_desc: [
 		"{image:expedition_research:textures/quests/f645cf646d24d76192b54539.png width:32 height:32 align:center}"
 		"星尘：箱子或条件掉落。"
@@ -5827,6 +6060,48 @@
 		"钚电离结晶的结晶工序待接入机巧新生气密反应釜。"
 	]
 	quest.5803FBD4426BF611.title: "结晶钚电离晶体"
+	quest.5829C7CEDB486DAD.quest_desc: [
+		"{\"text\":\"娜迦　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 08999C5A8FFB02DE\"}}"
+		"娜迦庭院"
+		"从暮色门进入。魔法地图可辅助定位。"
+		"娜迦鳞片、奖杯，确认巫妖资格。"
+		""
+		"{\"text\":\"巫妖　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 46EFF7F4C38410B5\"}}"
+		"巫妖塔"
+		"沿娜迦进度进入塔；标好上下楼的退路。"
+		"权杖类战利品。沼泽、雪地与黑森林并行开放。"
+		""
+		"{\"text\":\"米诺菇　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 19EE73923172C929\"}}"
+		"暮色沼泽 · 地下迷宫二层"
+		"确认巫妖资格后下迷宫，带照明并避绊线。"
+		"牛头人沙拉酱肉推进火焰沼泽。"
+		""
+		"{\"text\":\"九头蛇　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 71788CE37DCF6727\"}}"
+		"火焰沼泽 · 九头蛇巢穴"
+		"吃下牛头人沙拉酱肉完成沼泽资格。"
+		"炽热之血可做炽铁。"
+		""
+		"{\"text\":\"雪怪首领　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 72F7960057F404F0\"}}"
+		"雪怪巢穴"
+		"巫妖之后的雪地线；入口记撤离方向。"
+		"首领毛皮与奖杯，前往冰川。"
+		""
+		"{\"text\":\"冰雪女王　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 3308991A24EA29E0\"}}"
+		"冰川 · 极光宫殿"
+		"取得雪怪首领进度后攀登宫殿。"
+		"随机弓及冰川资格。"
+		""
+		"{\"text\":\"幻影骑士　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 5B36064D6E214032\"}}"
+		"黑暗森林 · 骑士要塞"
+		"从合格奖杯中选一个放入口基座。"
+		"骑士路线装备与黑森林腹地资格。"
+		""
+		"{\"text\":\"暮初恶魂　›\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 420E277432ACDA2C\"}}"
+		"黑暗高塔顶部"
+		"幻影骑士之后，探索副塔取四把钥匙。"
+		"炽热之泪可做炽铁。三支任务向高地汇合。"
+	]
+	quest.5829C7CEDB486DAD.title: "暮色森林"
 	quest.583B0E8D2CB98086.quest_desc: [
 		"{image:expedition_research:textures/quests/271dfa9d258b004d04ddb5ad.png width:32 height:32 align:center}"
 		"{image:expedition_research:textures/quests/fab34585150820a57b7977cd.png width:240 height:120 align:center}"
@@ -6017,6 +6292,12 @@
 		"{image:expedition_research:textures/quests/554ec3583405a5d421fe4f71.png width:32 height:32 align:center}"
 	]
 	quest.5A7AB83C87F1595A.title: "超临界移相器"
+	quest.5A827A74F51FEA96.quest_desc: [
+		"序列组装做完，拿到装卸台试进对应部位。穿起来看看属性再下第二单。"
+		"{\"text\":\"合金插板\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 3B8273CD1CE47BD5\"}}"
+	]
+	quest.5A827A74F51FEA96.quest_subtitle: "护甲 · 机素强化"
+	quest.5A827A74F51FEA96.title: "合金插板"
 	quest.5ACC0C851EC69F17.quest_desc: [
 		"把混沌锭、生命精华和女巫凝露按配方组装，戴着宝珠先打一个合格的词条目标，再决定要不要继续抬难度。"
 		"混沌和奇迹各管不同的材料。打算走奇迹，去翻它单独那几页的料单。"
@@ -6499,6 +6780,12 @@
 		"{image:expedition_research:textures/quests/30e102a91c200294ae970f43.png width:32 height:32 align:center}"
 	]
 	quest.620B817C5FE829B6.title: "日轮祭坛改变天境时间"
+	quest.62A84CD3E4B6325F.quest_desc: [
+		"先带火药弹丸包，练一轮单发装填。打完记得给下一发留时间。"
+		"{\"text\":\"造一把燧发手枪\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 705A294F0DA84984\"}}"
+	]
+	quest.62A84CD3E4B6325F.quest_subtitle: "枪械 · 古典蓝图"
+	quest.62A84CD3E4B6325F.title: "燧发手枪"
 	quest.62C719E0D3A88A49.quest_desc: [
 		"以太矿石来自材料转换或拆分路线。取得矿石后，将它烧炼为以太锭，再按用途制作工具或盔甲。"
 		"{image:expedition_research:textures/quests/cac3af478a666be67bd530fe.png width:32 height:32 align:center}"
@@ -6931,6 +7218,12 @@
 		"污浊铁粉 ×1。"
 	]
 	quest.69FC19B48E45CA8B.title: "粉碎铁碎块"
+	quest.6A0BA397D30316E2.quest_desc: [
+		"也吃火药弹丸包。拿同一个靶子试距离和换弹，看看比手枪多换来了什么。"
+		"{\"text\":\"完成一次装填、命中、再装填\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 7B3A69D78F7DB311\"}}"
+	]
+	quest.6A0BA397D30316E2.quest_subtitle: "枪械 · 古典路线"
+	quest.6A0BA397D30316E2.title: "火铳"
 	quest.6A1A6D8387F20213.quest_desc: [
 		"用机械合成器制作气密锻造机，给机器供气。铁板配铁栏杆可以继续生产铁栏杆。"
 	]
@@ -7124,6 +7417,12 @@
 		"{image:expedition_research:textures/quests/190fa32ed66b878f457a8d22.png width:32 height:32 align:center}"
 	]
 	quest.6D6772639D30ED44.title: "控制难度，而后选择是否重战"
+	quest.6D6AB5C3A50390E6.quest_desc: [
+		"用等离子子弹。把备弹先算好，有能量核心的那箱另放。"
+		"{\"text\":\"高斯步枪与等离子弹\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 078F35A2FDDE5B08\"}}"
+	]
+	quest.6D6AB5C3A50390E6.quest_subtitle: "枪械 · 处理黄铜蓝图"
+	quest.6D6AB5C3A50390E6.title: "高斯步枪"
 	quest.6D6B604164AC2E62.quest_desc: [
 		"找个够你打完也够你撤的地方，用螫针矛完成凋灵击杀。还要穿着蜜蜂盔甲挑战末影龙，首龙已经打过就按原版方法重新召唤。"
 		"圣所挑战可以等装备顺手了再补，手头的普通远征照样往前走。"
@@ -7143,6 +7442,12 @@
 	]
 	quest.6DA319AA50E945F9.title: "氧化为裂变燃料"
 	quest.6DB900D5F5AF7298.title: "精炼铁方坯"
+	quest.6DC1F27A228E922F.quest_desc: [
+		"末地水晶远远打掉更从容。上路前数一下箭，顺手看看弓剩多少耐久。"
+		"{\"text\":\"原版首龙与末地几种收获\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 5B511AD583F763CA\"}}"
+	]
+	quest.6DC1F27A228E922F.quest_subtitle: "弓弩 · T1–3 建议"
+	quest.6DC1F27A228E922F.title: "原版弓"
 	quest.6DEC2956F24FF85E.quest_desc: [
 		"{image:expedition_research:textures/quests/3ff797a175f110f9b01c6394.png width:32 height:32 align:center}"
 		"{image:expedition_research:textures/quests/7cdee49f297f5dab7831119a.png width:240 height:120 align:center}"
@@ -7456,6 +7761,14 @@
 		"铁碎块 ×1。"
 	]
 	quest.745974F98E3047A3.title: "获得铁碎块"
+	quest.748395041625429A.quest_desc: [
+		"下界合金与完成首龙所需的配装。"
+		"配装参考范围：攻击伤害 8–11，护甲值 20–24，盔甲韧性 12–16。"
+		"准备首龙时，把近战、远程、附魔和补给凑齐。枪和法术各打一轮，看看什么窗口能打中、什么补给跟得上。"
+		"{\"text\":\"原版首龙与末地几种收获\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 5B511AD583F763CA\"}}"
+	]
+	quest.748395041625429A.quest_subtitle: "T3"
+	quest.748395041625429A.title: "末地准备"
 	quest.7497FE277B20FFF3.quest_desc: [
 		"{image:expedition_research:textures/quests/e722ff82adf298095b33afe3.png width:32 height:32 align:center}"
 		"{image:expedition_research:textures/quests/2124b71adb7f41f9afd0fdb1.png width:240 height:120 align:center}"
@@ -7683,6 +7996,12 @@
 		"按需求升级模型。Boss模型都是可选独立分支。"
 	]
 	quest.770C3222E2D27486.title: "完成模型到掉落物产线"
+	quest.775D8A0741EB4831.quest_desc: [
+		"月藤素材做出来的战镰。先找地方看看毒云留在哪儿，你站哪儿还能继续打。"
+		"{\"text\":\"月藤巨物\",\"color\":\"aqua\",\"underlined\":true,\"clickEvent\":{\"action\":\"run_command\",\"value\":\"/ftbquests open_book 015DF9A55E4F93B1\"}}"
+	]
+	quest.775D8A0741EB4831.quest_subtitle: "近战 · T4 候选"
+	quest.775D8A0741EB4831.title: "花瓣战镰"
 	quest.7794A4155E1928C9.quest_desc: [
 		"做铁制蓝图时，击发组件、枪械零件、枪管、握把、弹匣按配方一样样备。零件可以分别查赤焦机械压机和本包实际启用的沉浸工程压模做法。"
 		"先压一小批，成品拿走，看看模具还在不在、下批从哪儿上料。够造第一把再考虑批量。"
@@ -8280,7 +8599,9 @@
 	task.03387FBAFF689313.title: "花朵头饰"
 	task.0366F884E6598178.title: "完成操作"
 	task.03911CD5B4A05C73.title: "完成操作"
+	task.03E5CA3E722EB5A4.title: "标记为已读"
 	task.0401B1B216CBE1B4.title: "青铜锭"
+	task.0434C03DD59FDE03.title: "标记为已读"
 	task.04374CEED160A69E.title: "完成操作"
 	task.04848D8B54546F32.title: "完成操作"
 	task.04C2036C1C7AAB03.title: "完成操作"
@@ -8325,6 +8646,7 @@
 	task.0CC75C552CDBE906.title: "正确装填并命中测试目标，然后重新装填"
 	task.0D08E94DFDBF07D6.title: "完成操作"
 	task.0D3F3A605729EE33.title: "获得动力冲压机"
+	task.0D5F6F41D7301BA8.title: "标记为已读"
 	task.0D7D10DC59D1E760.title: "完成操作"
 	task.0D7F669C848DF446.title: "糖渍圆石"
 	task.0D8C5A4E33CCFCE9.title: "琥珀金"
@@ -8336,6 +8658,7 @@
 	task.0F26E3F2127453DC.title: "实做一次可用的宝石升级"
 	task.0F7A73B98DA63507.title: "记录接收端对选定负载的连续供电证据"
 	task.0F932D0C19FF0F58.title: "完成操作"
+	task.101D4B8EC5FAEC3F.title: "标记为已读"
 	task.10355AFE3E99D9E2.title: "完成操作"
 	task.10688CFFC44AA551.title: "末影接口合金炉"
 	task.10F8801B5A42F850.title: "焦炉实际得到固液两路产物并处理副产物"
@@ -8357,6 +8680,7 @@
 	task.14ECC3F2514D6F95.title: "完成操作"
 	task.153732FB30D62F2E.title: "完成操作"
 	task.15572ACB7EB19158.title: "确认第一批安山合金要用的备料和下一章入口"
+	task.158ED4008453F8B0.title: "标记为已读"
 	task.1590EC98F8AEE298.title: "锅炉已稳定带动一台加工机器"
 	task.159769BF64D334FE.title: "自动化工程师装配台"
 	task.15A547FCE6969A4C.title: "粗银"
@@ -8381,9 +8705,11 @@
 	task.191124021833D620.title: "银锭"
 	task.1A0FD2A6257A1AF1.title: "辨认一件词缀装备并确定保留或回收"
 	task.1B181E9BBB2C662F.title: "完成操作"
+	task.1B3883B575B544EC.title: "标记为已读"
 	task.1B3AD9D3BBEAAE76.title: "加工订单到站且物料没有丢失或重复"
 	task.1B425C9A31C49825.title: "馏分塔控制器"
 	task.1B7B6F2B3F2893FB.title: "完成操作"
+	task.1C3A17DDFC16C966.title: "标记为已读"
 	task.1C5ADED58164F7A9.title: "焦煤粉"
 	task.1C5DB92D23BE2036.title: "完成操作"
 	task.1C6166897A725716.title: "完成操作"
@@ -8405,6 +8731,7 @@
 	task.1EF6D43DDACF37E0.title: "完成操作"
 	task.1F54D5497AFC2CE8.title: "读懂千咒门槛，或在测试对象上验证转移"
 	task.1F779B9FA27A289D.title: "对照说明安全试用一件高阶物品"
+	task.1F77C9F9D7CEBCFA.title: "标记为已读"
 	task.1FE446FD9048E4FB.title: "选一款电子元件或线圈完整制作一件"
 	task.200494E79F9E98AC.title: "完成操作"
 	task.20151FE9E6D002FA.title: "红石粘性蜂蜜残留物"
@@ -8423,6 +8750,7 @@
 	task.21EC706448CC304F.title: "完成操作"
 	task.21EF7CD83BBB2504.title: "完成操作"
 	task.2228F447FC0D1CD2.title: "已实建并通过验收"
+	task.2234A48D73B6E6F0.title: "标记为已读"
 	task.224372C45233F307.title: "完成操作"
 	task.22C36BA1AB8BFE14.title: "完成操作"
 	task.22F3ED8D9B1F7F29.title: "硫粉"
@@ -8438,6 +8766,7 @@
 	task.2545BDECFB22A5DE.title: "已了解用途与操作"
 	task.254DE19F35385D94.title: "结晶炮"
 	task.265BC3B5A96FC5B5.title: "完成一单合成与一单处理并能查到回仓"
+	task.265E5C7F7C88F29D.title: "标记为已读"
 	task.26BA6A3561069C37.title: "实际拿到一个神能炉的有效产物"
 	task.26E8EDB21F1EDF95.title: "实际把正确燃料加进一级火箭"
 	task.270C0947A9E370F9.title: "完成操作"
@@ -8448,6 +8777,7 @@
 	task.287BEDBFF9AFA94B.title: "已了解用途与操作"
 	task.28B90C13460DB00E.title: "蒸汽飞轮引擎"
 	task.28E5FFF253B2A6F2.title: "写出「冰霜射线」卷轴并试用一次"
+	task.291792C5E734473E.title: "标记为已读"
 	task.294ADE90DEB83228.title: "石墨电极"
 	task.295A2C4DF4EA3342.title: "实际进入暮色森林并记录返程点"
 	task.2986AB9A13C0858B.title: "完成操作"
@@ -8462,6 +8792,7 @@
 	task.2B3D1C4F774F6555.title: "已了解用途与操作"
 	task.2B44D533F0368DB5.title: "在有负载时完成一次稳定旋转"
 	task.2B915C1149880156.title: "完成操作"
+	task.2C4E0BD830D0B9BD.title: "标记为已读"
 	task.2C9BBA8700112AB1.title: "完成操作"
 	task.2D4ABE6A361F33C7.title: "完成操作"
 	task.2D5C9D6AEA1CE4BB.title: "用所选方式完成一次安全召回"
@@ -8472,6 +8803,7 @@
 	task.2DF7A2D195BCD061.title: "完成操作"
 	task.2E9355E7BF3B05AB.title: "完成操作"
 	task.2EA8466B8672AE83.title: "完成操作"
+	task.2EB03282600B0115.title: "标记为已读"
 	task.2EDA7540B21DBB57.title: "已了解用途与操作"
 	task.2F19D15BFD9316C0.title: "HOP 石墨粉"
 	task.2F3B6DE27A37F591.title: "获得风车轴承"
@@ -8488,10 +8820,12 @@
 	task.31A2323304D3130A.title: "粗镍"
 	task.31BDB49CF4A1B0A9.title: "获得小齿轮"
 	task.3216690A845521F0.title: "完成操作"
+	task.328AA183C52F532A.title: "标记为已读"
 	task.330DFB8E7E22F8CD.title: "抵达花园中央，备好可用的点燃手段"
 	task.335941356B98A218.title: "已了解用途与操作"
 	task.335B63B399ADD88F.title: "从一批矿投入实际收到相应矿锭"
 	task.338264AEA32C642A.title: "一级部件完整总装，并可放到准备好的发射台"
+	task.338AD238F7ABE5BA.title: "标记为已读"
 	task.33A394DEC1FF514B.title: "获得置物台"
 	task.34B7904C49F7231D.title: "完成操作"
 	task.351EEE72D0092A4D.title: "完成操作"
@@ -8516,8 +8850,10 @@
 	task.3A218ED313A8FD50.title: "完成操作"
 	task.3A751F782AAEF699.title: "已了解用途与操作"
 	task.3B1D5348B5A8BD6B.title: "传动带"
+	task.3B8A7F7A5E09D776.title: "标记为已读"
 	task.3BD16B2DA4831DD4.title: "取出一项冷冻成品"
 	task.3CA39CDF013662C4.title: "记录一种恐龙的有效驯服步骤，或完成一次试飞"
+	task.3CB7F03863FCCA9C.title: "标记为已读"
 	task.3D164210C78CAB54.title: "完成操作"
 	task.3D52F8CD9531BC55.title: "炼出的钢锭"
 	task.3D62C61760A19B22.title: "完成操作"
@@ -8536,6 +8872,7 @@
 	task.3F78F0006499B8F1.title: "已了解用途与操作"
 	task.3FD17975926A5E3F.title: "完成加压和抽真空试验"
 	task.3FD660B699767BA7.title: "康铜锭"
+	task.3FDA542AD09DC691.title: "标记为已读"
 	task.3FF4ADB3B848C7B8.title: "石灰粉"
 	task.405FFC77BD75C01D.title: "实际试用其中一种工具"
 	task.4089E7380363D0AF.title: "完成操作"
@@ -8595,6 +8932,7 @@
 	task.4AE0A9CCFCF4C64F.title: "完成操作"
 	task.4B49612E022688AD.title: "完成操作"
 	task.4B6ED3024D9C147C.title: "完成操作"
+	task.4B87A2E72A124280.title: "标记为已读"
 	task.4BA0423EAAC95EB0.title: "完成操作"
 	task.4BCA5FB82B793ED7.title: "把一份流体从源安全转移到目标罐"
 	task.4BE96ADD16A8C4EC.title: "铝"
@@ -8660,6 +8998,7 @@
 	task.5AD0128863855339.title: "硅"
 	task.5AE1D16E05F364B1.title: "已了解用途与操作"
 	task.5AF04381F2E0B539.title: "获得流体储罐"
+	task.5B133665290F33E8.title: "标记为已读"
 	task.5B3D058C8889D7E2.title: "完成操作"
 	task.5B8044FC2D17DC42.title: "完成操作"
 	task.5B9BC314ED3ACB30.title: "读完报到说明并找到任务奖励入口"
@@ -8668,6 +9007,7 @@
 	task.5BC6308E784CB647.title: "完成操作"
 	task.5BD44601EE2E6CEE.title: "试用祭坛或完成一件已获得部件的转化"
 	task.5C4F68600DA4B99F.title: "取回一件需要的工程零件并确认一种补料方式"
+	task.5C8750CC3998F821.title: "标记为已读"
 	task.5D54EDB832829FC8.title: "从一件装备的悬浮提示找出稀有度、一个词缀和剩余槽位"
 	task.5DAA0D6BE8B56CAB.title: "完成操作"
 	task.5DDDC2A57DBA3ED7.title: "确认并完成一种高阶强化"
@@ -8706,11 +9046,13 @@
 	task.64CBA692A0501171.title: "稳定取回一小批同种合格构件"
 	task.64F12B529477C62C.title: "致密坚固板"
 	task.64FE34B55F0131F0.title: "完成操作"
+	task.65467DA831EA794B.title: "标记为已读"
 	task.65534F07EFC45AEF.title: "硅板"
 	task.655D5F55D1049F63.title: "完成操作"
 	task.65ACEB83F846BB96.title: "红石蜂蜜蜘蛛网"
 	task.668CFF4A21BE8AB8.title: "准备至少八片风帆"
 	task.66AA5B5E01D903D7.title: "石灰粉"
+	task.66BA261BCA0846F7.title: "标记为已读"
 	task.66BAED87ADAEFDF2.title: "已了解用途与操作"
 	task.66C542A8BEE69923.title: "完成操作"
 	task.671AD7E2B708F831.title: "完成操作"
@@ -8726,6 +9068,7 @@
 	task.687C54C73C9BAE56.title: "AE基础设备"
 	task.688CE8BBFA991114.title: "已了解用途与操作"
 	task.68D652E33453C33D.title: "验证一个处理器按当前工艺从输入走到成品"
+	task.68E76EB0F8E2F464.title: "标记为已读"
 	task.68EEC6574C30985C.title: "已了解用途与操作"
 	task.68F425A1BAD6DC96.title: "康铜杆"
 	task.69010CE6FADE061F.title: "已了解用途与操作"
@@ -8754,15 +9097,19 @@
 	task.6D017415C8A5223C.title: "获得动力泵"
 	task.6D13E1209F08F9B9.title: "琥珀金锭"
 	task.6D28480BAEE792D8.title: "真实登记航标，并至少形成一次发送和一次接收所需结构"
+	task.6D8ACCC0924CDC47.title: "标记为已读"
+	task.6DB6CFC919FDF40A.title: "标记为已读"
 	task.6DD49157F5A512C4.title: "已了解用途与操作"
 	task.6DF4C1C2AB4C12DD.title: "完成操作"
 	task.6E6B393F540C114F.title: "实地调查并取得当前月球地牢凭据"
+	task.6E7A9ADE01A9C9FA.title: "标记为已读"
 	task.6E8EBF2A961EB705.title: "粗银"
 	task.6EA443C28B4A450E.title: "螫针矛"
 	task.6EC83281CABE8F61.title: "获得铜机壳"
 	task.6F0ABC73BE8C8319.title: "纯净石英粉"
 	task.6F116300D33CE642.title: "可雕刻蜡"
 	task.6F6CA11E733DC968.title: "完成操作"
+	task.6F91D0F9E57B15C4.title: "标记为已读"
 	task.6F9C053C2106656D.title: "完成操作"
 	task.6FC6E90E8E123533.title: "完成操作"
 	task.70277C9EE911127D.title: "已了解用途与操作"
@@ -8770,14 +9117,17 @@
 	task.70E504EE8562A7B2.title: "实际完成一次远端连接与取货"
 	task.710E9488455BA115.title: "完成操作"
 	task.7140796F880E0412.title: "完成操作"
+	task.71940B861AA33F30.title: "标记为已读"
 	task.71E1314AEE98C16E.title: "完成一种实际需要的装备"
 	task.71E3D24E3121DC83.title: "两站可达并完成一次手动往返"
 	task.72056D02A06D2D16.title: "获得扳手"
 	task.722AC3C45E6F6DA3.title: "完成操作"
+	task.725F685D12C0D014.title: "标记为已读"
 	task.726A9C2F5B4471AD.title: "蜂蜜结晶"
 	task.72EF3EAD1CF7AE4B.title: "作物从一次实际采收到达固定仓库"
 	task.7322C4D2F93FD2E1.title: "写出「深渊庇佑」卷轴并试用一次"
 	task.73460A5ACF421A19.title: "锅炉"
+	task.7391A788AB071DFD.title: "标记为已读"
 	task.73C9AB9B4A1D4FE9.title: "完成操作"
 	task.73F24BDD213EA5D3.title: "完成操作"
 	task.7400E57408FA7356.title: "已了解用途与操作"
@@ -8803,6 +9153,7 @@
 	task.7A5EDFB0C09B56D0.title: "煤焦炭"
 	task.7A60FB94ABD1EB8F.title: "已了解用途与操作"
 	task.7A8427D655EAA13C.title: "完成一件可用的灌注成品"
+	task.7AAA0D8BD58671AF.title: "标记为已读"
 	task.7ABB97A837EF385E.title: "指定样品从现场带回到基地输入点"
 	task.7B097B3D7DC63BF6.title: "已了解用途与操作"
 	task.7B23A39ADAF28B2E.title: "完成操作"

@@ -1,0 +1,141 @@
+{
+	id: "029B3C30D43C350E"
+	filename: "expedition_equipment_tiers"
+	group: "55DF93ADBFA3CE14"
+	order_index: 1
+	icon: {
+		id: "minecraft:iron_ingot"
+	}
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "129E384E96CC86E5"
+			optional: true
+			x: 0.0d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
+			tasks: [
+				{
+					id: "3CB7F03863FCCA9C"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4B5C9AEBB72C0B64"
+			optional: true
+			x: 2.8d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:diamond"
+			}
+			tasks: [
+				{
+					id: "4B87A2E72A124280"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "748395041625429A"
+			optional: true
+			x: 5.6d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:netherite_ingot"
+			}
+			tasks: [
+				{
+					id: "2C4E0BD830D0B9BD"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "554F17AD128DC062"
+			optional: true
+			x: 8.399999999999999d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "eternal_starlight:golem_steel_ingot"
+			}
+			tasks: [
+				{
+					id: "158ED4008453F8B0"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "0FF4032CC41CCF0B"
+			optional: true
+			x: 11.2d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "cataclysm:cursium_ingot"
+			}
+			tasks: [
+				{
+					id: "6E7A9ADE01A9C9FA"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2D4EF836F05CEF38"
+			optional: true
+			x: 14.0d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "mekanism:mekasuit_bodyarmor"
+			}
+			tasks: [
+				{
+					id: "5C8750CC3998F821"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:129e384e96cc86e5"
+				"q:4b5c9aebb72c0b64"
+			]
+		}
+		{
+			nodes: [
+				"q:4b5c9aebb72c0b64"
+				"q:748395041625429a"
+			]
+		}
+		{
+			nodes: [
+				"q:748395041625429a"
+				"q:554f17ad128dc062"
+			]
+		}
+		{
+			nodes: [
+				"q:554f17ad128dc062"
+				"q:ff4032cc41ccf0b"
+			]
+		}
+		{
+			nodes: [
+				"q:ff4032cc41ccf0b"
+				"q:2d4ef836f05cef38"
+			]
+		}
+	]
+}

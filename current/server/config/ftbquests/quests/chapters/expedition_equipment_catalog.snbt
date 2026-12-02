@@ -1,0 +1,427 @@
+{
+	id: "098177E86BB52067"
+	filename: "expedition_equipment_catalog"
+	group: "55DF93ADBFA3CE14"
+	order_index: 2
+	icon: {
+		id: "minecraft:iron_sword"
+	}
+	default_quest_shape: "rsquare"
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "22080811A4E84A3F"
+			optional: true
+			x: 0.0d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			tasks: [
+				{
+					id: "2234A48D73B6E6F0"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4895CB7FC535D0CE"
+			optional: true
+			x: 2.8d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			tasks: [
+				{
+					id: "03E5CA3E722EB5A4"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6DC1F27A228E922F"
+			optional: true
+			x: 5.6d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:bow"
+			}
+			tasks: [
+				{
+					id: "338AD238F7ABE5BA"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2B6F0E086EDF8ABA"
+			optional: true
+			x: 8.399999999999999d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "minecraft:trident"
+			}
+			tasks: [
+				{
+					id: "2EB03282600B0115"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "14CC5F4A8E90CA48"
+			optional: true
+			x: 11.2d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "cataclysm:infernal_forge"
+			}
+			tasks: [
+				{
+					id: "6DB6CFC919FDF40A"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "775D8A0741EB4831"
+			optional: true
+			x: 14.0d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "eternal_starlight:petal_scythe"
+			}
+			tasks: [
+				{
+					id: "5B133665290F33E8"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "62A84CD3E4B6325F"
+			optional: true
+			x: 16.799999999999997d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "scguns:flintlock_pistol"
+			}
+			tasks: [
+				{
+					id: "101D4B8EC5FAEC3F"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6A0BA397D30316E2"
+			optional: true
+			x: 19.599999999999998d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "scguns:musket"
+			}
+			tasks: [
+				{
+					id: "725F685D12C0D014"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "4D281101A38E730C"
+			optional: true
+			x: 22.4d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "scguns:blunderbuss"
+			}
+			tasks: [
+				{
+					id: "1B3883B575B544EC"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "31564EB4150D02B3"
+			optional: true
+			x: 25.2d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "scguns:defender_pistol"
+			}
+			tasks: [
+				{
+					id: "3B8A7F7A5E09D776"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6D6AB5C3A50390E6"
+			optional: true
+			x: 28.0d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "scguns:gauss_rifle"
+			}
+			tasks: [
+				{
+					id: "3FDA542AD09DC691"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3E2C20FADC4C7CA6"
+			optional: true
+			x: 30.799999999999997d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "scguns:laser_musket"
+			}
+			tasks: [
+				{
+					id: "0D5F6F41D7301BA8"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "431BD980F6CB2DB2"
+			optional: true
+			x: 33.599999999999994d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "irons_spellbooks:copper_spell_book"
+			}
+			tasks: [
+				{
+					id: "71940B861AA33F30"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3BCDB70762F3CB6C"
+			optional: true
+			x: 36.4d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "irons_spellbooks:graybeard_staff"
+			}
+			tasks: [
+				{
+					id: "1C3A17DDFC16C966"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "122C07F6DE6084D9"
+			optional: true
+			x: 39.199999999999996d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "protection_pixel:linkplate_chestplate"
+			}
+			tasks: [
+				{
+					id: "328AA183C52F532A"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "5A827A74F51FEA96"
+			optional: true
+			x: 42.0d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "protection_pixel:alloyarmorplate"
+			}
+			tasks: [
+				{
+					id: "7391A788AB071DFD"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3652FC91D6E12051"
+			optional: true
+			x: 44.8d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "protection_pixel:pioneer_chestplate"
+			}
+			tasks: [
+				{
+					id: "291792C5E734473E"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "3B268FA9955CFA5C"
+			optional: true
+			x: 47.599999999999994d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "ad_astra_giselle_addon:oxygen_can"
+			}
+			tasks: [
+				{
+					id: "0434C03DD59FDE03"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "269E9FB09A0AAA55"
+			optional: true
+			x: 50.4d
+			y: 0.0d
+			shape: "rsquare"
+			icon: {
+				id: "mekanism:mekasuit_bodyarmor"
+			}
+			tasks: [
+				{
+					id: "6D8ACCC0924CDC47"
+					type: "checkmark"
+				}
+			]
+		}
+	]
+	quest_enhance_decorative_lines: [
+		{
+			nodes: [
+				"q:22080811a4e84a3f"
+				"q:4895cb7fc535d0ce"
+			]
+		}
+		{
+			nodes: [
+				"q:4895cb7fc535d0ce"
+				"q:6dc1f27a228e922f"
+			]
+		}
+		{
+			nodes: [
+				"q:6dc1f27a228e922f"
+				"q:2b6f0e086edf8aba"
+			]
+		}
+		{
+			nodes: [
+				"q:2b6f0e086edf8aba"
+				"q:14cc5f4a8e90ca48"
+			]
+		}
+		{
+			nodes: [
+				"q:14cc5f4a8e90ca48"
+				"q:775d8a0741eb4831"
+			]
+		}
+		{
+			nodes: [
+				"q:775d8a0741eb4831"
+				"q:62a84cd3e4b6325f"
+			]
+		}
+		{
+			nodes: [
+				"q:62a84cd3e4b6325f"
+				"q:6a0ba397d30316e2"
+			]
+		}
+		{
+			nodes: [
+				"q:6a0ba397d30316e2"
+				"q:4d281101a38e730c"
+			]
+		}
+		{
+			nodes: [
+				"q:4d281101a38e730c"
+				"q:31564eb4150d02b3"
+			]
+		}
+		{
+			nodes: [
+				"q:31564eb4150d02b3"
+				"q:6d6ab5c3a50390e6"
+			]
+		}
+		{
+			nodes: [
+				"q:6d6ab5c3a50390e6"
+				"q:3e2c20fadc4c7ca6"
+			]
+		}
+		{
+			nodes: [
+				"q:3e2c20fadc4c7ca6"
+				"q:431bd980f6cb2db2"
+			]
+		}
+		{
+			nodes: [
+				"q:431bd980f6cb2db2"
+				"q:3bcdb70762f3cb6c"
+			]
+		}
+		{
+			nodes: [
+				"q:3bcdb70762f3cb6c"
+				"q:122c07f6de6084d9"
+			]
+		}
+		{
+			nodes: [
+				"q:122c07f6de6084d9"
+				"q:5a827a74f51fea96"
+			]
+		}
+		{
+			nodes: [
+				"q:5a827a74f51fea96"
+				"q:3652fc91d6e12051"
+			]
+		}
+		{
+			nodes: [
+				"q:3652fc91d6e12051"
+				"q:3b268fa9955cfa5c"
+			]
+		}
+		{
+			nodes: [
+				"q:3b268fa9955cfa5c"
+				"q:269e9fb09a0aaa55"
+			]
+		}
+	]
+}
