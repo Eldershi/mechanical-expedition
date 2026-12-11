@@ -1,0 +1,50 @@
+[general]
+	enable_lazy_tick = true
+	enable_info_log = true
+	enable_debug_log = false
+	global_cache_record_delay = 40
+[fluids]
+	enable_lazy_fluid = false
+	Fluid_delay_max = 1
+[logistics]
+	enable_lazy_funnel = true
+	enable_funnel_overclock = false
+	funnel_delay_max = 60
+	enable_lazy_chute = true
+	chute_delay_max = 60
+	enable_lazy_belt = true
+	belt_delay_max = 60
+	enable_lazy_belt_stalled_passengers = true
+	belt_stalled_passenger_interval = 5
+[processing]
+	enable_lazy_depot = true
+	depot_delay_max = 60
+	enable_lazy_saw = true
+	saw_delay_max = 60
+	enable_cache_saw = true
+	saw_cache_max = 60
+	enable_lazy_basin = true
+	extra_basin_related_recipe_types = []
+	enable_lazy_item_drain = false
+	item_drain_delay_max = 60
+	enable_cache_deployer = true
+	enable_cache_spout = true
+	spout_cache_max = 500
+[crafter]
+	enable_cache_crafter = false
+	enable_cache_crafter_debugger = false
+	crafter_global_cache_max = 500
+	enable_lazy_crafter_redstone = true
+	crafter_redstone_delay_max = 15
+[factory-gauge]
+	enable_lazy_factory_gauge = true
+	factory_gauge_stable_delay_max = 60
+[arm]
+	enable_lazy_arm = false
+	arm_delay_max = 60
+	arm_ignore_lazytick_list = ["create:belt"]
+	arm_weak_lazytick_list = ["create:blaze_burner"]
+	arm_weak_delay_max = 10
+[lazytick-clock]
+	clock_mode_sequence = [0, 25, 50, 75, 100]
+	clock_mode_default_dynamic = true

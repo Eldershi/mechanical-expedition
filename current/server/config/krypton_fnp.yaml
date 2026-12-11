@@ -1,0 +1,18 @@
+mixin:
+  loginVT: true
+  bestVarLong: true
+  clientEncrypt: true
+  rconClient: false
+fix:
+  issues128:
+    enabled: false
+    sync: true
+compress:
+  compressionLevel: 4
+  permitOversizedPackets: false
+  blending-mode:
+    enabled: false
+    linux-fallback-min-size: 1024
+    repetitive-threshold: 0.6
+netty:
+  allocatorMaxOrder: 9

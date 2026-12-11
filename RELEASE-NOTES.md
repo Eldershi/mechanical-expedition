@@ -1,6 +1,10 @@
-# 远征 1.21.1-test.21
+# 远征 1.21.1-test.22
 
 适用于 Minecraft 1.21.1、NeoForge 21.1.267 和 Java 21。
+
+- 客户端与专用服配套使用本版。两端安装 Create LazyTick 2.7.33 与 Efficient Hashing 1.0.2。漏斗、溜槽与工厂仪表按配置对空闲检查退避，流体更新、分液池、动力臂和动力合成器配方缓存四项优化关闭。已有世界若单独设置过时钟规则，请核对世界目录下的 serverconfig/createlazytick-server.toml。
+- 专用服启用 Immersive Optimization 的实体调度，关闭方块实体和强加载区块优化。服务器使用 Structure Layout Optimizer、Fix Attack Lag 和配套的加载、缓存与网络组件。
+- 从 test.21 更新专用服时，先停服并备份存档，解压配套服务端增量包，移出旧版 modernfix-neoforge-5.27.27+mc1.21.1.jar，再运行 python3 install-server-mods.py 安装校验锁定的模组。
 
 - [The Illusioner 1.3.0](https://www.curseforge.com/minecraft/mc-mods/the-illusioner) 在新生成的原版林地府邸下提供幻术师挑战。使用模组自带的触发方式、战斗和奖励。
 - [The Beyond 1.0.1](https://modrinth.com/mod/the-beyond/version/aBH0IbX3) 的 Fumarole Uplands 局部出现在末地外岛。末地地形使用 Nullscape，主岛和龙战使用 YUNG’s Better End Island。

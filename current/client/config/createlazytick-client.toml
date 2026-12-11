@@ -1,0 +1,8 @@
+[ui-visual]
+	time_format = "TICKS"
+	mode_format = "BOTH"
+	tier_format = "BOTH"
+	show_mode_tooltip = true
+	show_tier_tooltip = true
+	show_description_tooltip = true
+	enable_depot_debug = false

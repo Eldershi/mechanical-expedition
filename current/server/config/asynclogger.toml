@@ -1,0 +1,18 @@
+enabled = true
+ringBufferSize = 0
+waitStrategy = ""
+synchronizeEnqueueWhenQueueFull = ""
+formatMsgAsync = ""
+asyncQueueFullPolicy = ""
+discardThreshold = ""
+wrapSysOutSysErr = false
+noDebugLog = false
+testPerformance = false
+[filtering]
+	enabled = false
+	global = false
+	sysout = false
+	levels = []
+	loggers = []
+	strings = []
+	regexes = []

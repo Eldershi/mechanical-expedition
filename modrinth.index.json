@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "1.21.1-test.21",
+  "versionId": "1.21.1-test.22",
   "name": "机械动力：远征 · NeoForge 测试",
   "files": [
     {
@@ -5504,6 +5504,36 @@
         "https://cdn.modrinth.com/data/Rs6c7WyL/versions/qmc1SklW/betterbiomeblend-neoforge-1.21.1-1.4.1.jar"
       ],
       "fileSize": 80512,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/CreateLazyTick-2.7.33-6.0.10-neoforge-1.21.1.jar",
+      "hashes": {
+        "sha1": "ec39746f7bf8bc8f19237c319783ff0fdca2e77e",
+        "sha512": "e4d514a8c0ad1ef5c0ccf1876067468e086205b0eff1ab9fe767630a421e7defded2116ea0ebc519e9ae3060ca9ebbbf7ebecb0ab940a1d625567f9b4b523c23"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/Z0d7hFh4/versions/CsnU8RQG/CreateLazyTick-2.7.33-6.0.10-neoforge-1.21.1.jar"
+      ],
+      "fileSize": 498553,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/efficient_hashing-neoforge-1.0.2+1.21.1.jar",
+      "hashes": {
+        "sha1": "55ef5f13f9a5ffb232497cd6ae1ef6a826540de1",
+        "sha512": "1a7eccc3a15b0930a87c622f0d2e4a62596537ef364f11af33ccb917072376bd9093f3ab6a1a1086d96e87e0f040b487c000ad40e2514e47dcd8f9a73f4921dd"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/zEcqovh2/versions/mTdcE3NX/efficient_hashing-neoforge-1.0.2%2B1.21.1.jar"
+      ],
+      "fileSize": 13600,
       "env": {
         "client": "required",
         "server": "unsupported"
