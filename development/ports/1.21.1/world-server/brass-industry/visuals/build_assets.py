@@ -538,6 +538,11 @@ def add_gui(export):
         translations = json.loads((ASSETS / NS / "lang" / f"{language}.json").read_text(encoding="utf-8"))
         translations.update({f"gui.{NS}.{key}": value for key, value in zip(TRANSLATION_KEYS, values, strict=True)})
         translations.update(VILLAGE_LANG[language])
+        groups = json.loads((ASSETS.parent / "data" / NS / "trade/categories.json").read_text(encoding="utf-8"))
+        for group in groups:
+            for sub in group["subcategories"]:
+                key = f"gui.{NS}.trade_sub_{group['id']}_{sub['id']}"
+                translations[key] = sub[language[:2]]
         translations.update({row["name"]: row[language[:2]] for row in catalog
                              if row["name"].startswith(f"gui.{NS}.trade_") and "zh" in row and "en" in row})
         export.json(NS, f"lang/{language}", translations)

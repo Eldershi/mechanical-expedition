@@ -14,6 +14,8 @@ const $TradeNavEvents = Java.loadClass('com.lowdragmc.lowdraglib2.gui.ui.event.U
 
 const tradeRows = JSON.parse(JsonIO.readString('kubejs/data/expedition_industry/trade/catalog.json'))
 const tradeGroups = JSON.parse(JsonIO.readString('kubejs/data/expedition_industry/trade/categories.json'))
+const tradeInstalled = global.expeditionPlanFiles()
+const tradeOptional = tradeRows.filter(row => row.localPlan)
 const tradeLookup = {}
 tradeRows.forEach(row => { tradeLookup[row.key] = row })
 
@@ -24,7 +26,8 @@ function tradeClass(node, name, show) {
 
 function tradeCategoryPager(ui, desk) {
   let active = '', filter = '', refresh = true, orders = '', contracts = ''
-  let rail = null
+  let rail = null, plans = null
+  let stocked = {}
   let groups = {}
   tradeGroups.forEach(group => {
     let id = group.id
@@ -55,6 +58,13 @@ function tradeCategoryPager(ui, desk) {
       let limit = Math.min(100, 1900 / rail.getSizeHeight())
       if (rail.getScrollerStyle().scrollBarSize() + 0.01 < limit) rail.setScrollBarSize(limit)
     }
+    if (plans !== state.plans) {
+      plans = state.plans || ''
+      tradeOptional.forEach((row, index) => {
+        stocked[row.key] = plans.charAt(index) === '1' && tradeInstalled[row.key] === row.localPlan
+      })
+      refresh = true
+    }
     let group = groups[id]
     if (!group) return
     let lines = JSON.stringify(state.items)
@@ -62,12 +72,17 @@ function tradeCategoryPager(ui, desk) {
     if (!refresh && lines === orders && jobs === contracts) return
     orders = lines
     contracts = jobs
-    group.children.forEach(sub => tradeClass(sub.button, 'trade-selected', sub.id === filter))
+    group.children.forEach(sub => {
+      let hasStock = group.rows.some(row => row.subcategory === sub.id && (!row.localPlan || stocked[row.key]))
+      tradeClass(sub.button, 'trade-hidden', !hasStock)
+      if (!hasStock && filter === sub.id) filter = ''
+      tradeClass(sub.button, 'trade-selected', sub.id === filter)
+    })
     let shown = 0
     group.rows.forEach(row => {
       let card = ui.getElementById('trade-product-' + row.key)
       let status = state.contracts[row.key]
-      let visible = (!filter || row.subcategory === filter) && (row.selector !== 'contract' || !!status)
+      let visible = (!row.localPlan || stocked[row.key]) && (!filter || row.subcategory === filter) && (row.selector !== 'contract' || !!status)
       tradeClass(card, 'trade-hidden', !visible)
       tradeClass(card, 'trade-picked', state.items.some(line => line.key === row.key))
       if (row.selector === 'contract') {

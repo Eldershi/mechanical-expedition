@@ -4,7 +4,7 @@
   {"id": "forge", "zh": "矿物与锻造", "en": "Ores and smithing", "subcategories": [{"id": "minerals", "zh": "矿物与宝石", "en": "Minerals and gems"}, {"id": "metals", "zh": "锻造材料", "en": "Smithing materials"}, {"id": "smithing", "zh": "锻造模板", "en": "Smithing templates"}]},
   {"id": "gear", "zh": "工具与补给", "en": "Tools and supplies", "subcategories": [{"id": "tools", "zh": "工具与装备", "en": "Tools and gear"}, {"id": "food", "zh": "食物与调料", "en": "Food and seasonings"}, {"id": "parts", "zh": "设备零件与耗材", "en": "Parts and supplies"}]},
   {"id": "loot", "zh": "生物与战利品", "en": "Mobs and loot", "subcategories": [{"id": "creatures", "zh": "生物与蛋", "en": "Creatures and eggs"}, {"id": "drops", "zh": "生物掉落", "en": "Mob drops"}, {"id": "relics", "zh": "遗迹材料", "en": "Ruin materials"}, {"id": "trophies", "zh": "首领奖杯", "en": "Boss trophies"}]},
-  {"id": "blueprints", "zh": "建筑蓝图", "en": "Building plans", "subcategories": []},
+  {"id": "blueprints", "zh": "建筑蓝图", "en": "Building plans", "subcategories": [{"id": "industry", "zh": "工业设施", "en": "Industry"}, {"id": "homes", "zh": "民居", "en": "Homes"}, {"id": "estates", "zh": "庭院与别墅", "en": "Estates"}, {"id": "farms", "zh": "农场与温室", "en": "Farms"}, {"id": "shops", "zh": "商铺与公共建筑", "en": "Shops and services"}]},
   {"id": "vehicles", "zh": "载具蓝图", "en": "Vehicle plans", "subcategories": [{"id": "land", "zh": "陆上", "en": "Land"}, {"id": "water", "zh": "水上", "en": "Water"}, {"id": "air", "zh": "空中", "en": "Air"}]},
   {"id": "exchange", "zh": "货币兑换", "en": "Currency exchange", "subcategories": []},
   {"id": "work", "zh": "回收与委托", "en": "Recycling and jobs", "subcategories": [{"id": "recycling", "zh": "金属回收", "en": "Metal recycling"}, {"id": "meals", "zh": "菜品委托", "en": "Meal requests"}]}

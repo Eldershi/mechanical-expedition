@@ -9,7 +9,7 @@ ServerEvents.recipes(event => {
   const credit = 'expedition_industry:trade_credit'
   global.expeditionTradeCatalog.forEach(row => {
     // A bare recipe cannot enforce milestones, offer limits or operator income.
-    if (row.gate || row.selector === 'contract' || row.selector === 'sell') return
+    if (row.localPlan || row.gate || row.selector === 'contract' || row.selector === 'sell') return
     const id = 'expedition_industry:trading_station/buy_' + row.key
     const recipe = event.recipes.expedition_industry.trading_station().duration(100).inputFE(2400).id(id)
     let goods = Item.of(String(row.item), Number(row.amount))

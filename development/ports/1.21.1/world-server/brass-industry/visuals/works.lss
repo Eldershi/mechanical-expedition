@@ -233,6 +233,7 @@
   pressed-background: sprite(create:textures/gui/stock_keeper_categories.png, 32, 0, 192, 16, 3, 2, 3, 2);
 }
 .trade-category.trade-current .trade-filter:host { display: flex; }
+.trade-category.trade-current .trade-filter.trade-hidden:host { display: none; }
 .trade-filter.trade-selected:host { base-background: sprite(create:textures/gui/stock_keeper_categories.png, 32, 0, 192, 16, 3, 2, 3, 2); }
 .trade-filter .__button_text__ { font-size: 7; text-color: #fff4dd; text-shadow: true; }
 .trade-empty {

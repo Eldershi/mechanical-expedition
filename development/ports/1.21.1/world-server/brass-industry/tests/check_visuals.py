@@ -2,6 +2,7 @@
 
 from copy import deepcopy
 import json
+import re
 from pathlib import Path
 import sys
 from tempfile import TemporaryDirectory
@@ -117,6 +118,14 @@ def check_trade_catalog(template):
         assert ("trade-plan" in card["classes"]) == (row["category"] in {"blueprints", "vehicles"}), key
         assert ("trade-drawing" in card["classes"]) == bool(row.get("schematic")), key
         assert (f"trade-plan-{key}" in liner["classes"]) == bool(row.get("schematic")), key
+        assert ("trade-hidden" in card["classes"]) == bool(row.get("localPlan")), key
+        if row.get("localPlan"):
+            assert re.fullmatch(r"[a-f0-9]{64}", row["localPlan"]), key
+            assert row["schematic"] == f"Expedition_CMI_{key}.nbt"
+            assert row["category"] in ("blueprints", "vehicles") and row["selector"] == "order"
+            assert row["item"] == "create:schematic" and row["amount"] == 1
+            assert len(row["bounds"]) == 3 and all(0 < n <= 512 for n in row["bounds"])
+            assert 0 < row["price"] <= 64
         assert ("trade-contract" in card["classes"]) == bool(customer) == (row["selector"] == "contract"), key
         if customer:
             assert [str(c["data"]["id"]) for c in customer[0]["children"]] == [

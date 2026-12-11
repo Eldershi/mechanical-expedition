@@ -145,6 +145,8 @@ def trade_products(category, goods):
         liner = element(css=("trade-card-liner",))
         if category in ("blueprints", "vehicles"):
             styles.append("trade-plan")
+        if row.get("localPlan"):
+            styles.append("trade-hidden")
         if row.get("schematic"):
             styles.append("trade-drawing")
             liner["data"]["classes"].append(String(f"trade-plan-{key}"))

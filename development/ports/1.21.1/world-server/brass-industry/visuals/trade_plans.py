@@ -26,13 +26,44 @@ def material(name):
     return (156, 166, 171)
 
 
-def diagram(row):
-    data = nbtlib.load(PLANS / row["schematic"])
+def plan_color(name):
+    colors = {
+        "light_gray": "a0a49b", "light_blue": "58b7dc", "gray": "595e65", "black": "373442",
+        "dark_oak": "68472d", "spruce": "97683d", "acacia": "bf6642", "oak": "c19a60",
+        "birch": "ded098", "white": "eee8db", "pink": "ed99af", "brown": "906042",
+        "purple": "9651c0", "magenta": "b054b6", "cyan": "328d9a", "red": "b34135",
+        "orange": "e68436", "yellow": "f1be37", "lime": "8db947", "green": "62743d",
+        "blue": "475697", "cherry": "dca19b", "deepslate": "555765", "blackstone": "493d4d",
+        "brick": "aa6251", "sandstone": "dac895", "quartz": "efe8df", "terracotta": "b3684b",
+        "water": "5299c9", "grass": "83a24a", "dirt": "94684d", "lantern": "ffc664",
+        "railway_casing": "5a5758", "industrial_iron": "64676d", "andesite_casing": "a89c8d",
+        "brass_casing": "c89143", "copycat": "99beb6", "stone": "959699",
+    }
+    block = name.partition(":")[2]
+    if "leaves" in block:
+        return (233, 172, 189) if "cherry" in block else (92, 141, 62)
+    if "glass" in block:
+        return (151, 204, 218)
+    for token, color in colors.items():
+        if block.startswith(token) or ("_" + token) in block:
+            return tuple(bytes.fromhex(color))
+    return material(name)
+
+
+def diagram(row, plans=PLANS):
+    data = nbtlib.load(plans / row["schematic"])
     assert list(data["size"]) == row["bounds"]
     cells = {}
     for b in data["blocks"]:
         name = str(data["palette"][int(b["state"])]["Name"])
         if name not in ("minecraft:air", "minecraft:structure_void"):
+            if row.get("localPlan") and "nbt" in b:
+                finish = b["nbt"]
+                name = str(finish.get("Material", {}).get("Name", name))
+                for part in finish.get("material_data", {}).values():
+                    if "material" in part:
+                        name = str(part["material"].get("Name", name))
+                        break
             cells[tuple(int(x) for x in b["pos"])] = name
     # Front is north. Sort by depth, then omit shared interior faces.
     def project(x, y, z):
@@ -47,10 +78,12 @@ def diagram(row):
         a,b = project(x,y,z)
         return (round(75+(a-(left+right)/2)*scale),round(39+(b-(top+bottom)/2)*scale))
 
+    tint = plan_color if row.get("localPlan") else material
+    palette = {name: tint(name) for name in set(cells.values())}
     out = Image.new("RGBA", size)
     draw = ImageDraw.Draw(out)
     for (x,y,z),name in sorted(cells.items(),key=lambda e:e[0][0]+e[0][1]-e[0][2]):
-        col = material(name)
+        col = palette[name]
         for normal,light,corners in (
             ((0,0,-1),.86,((0,0,0),(1,0,0),(1,1,0),(0,1,0))),
             ((1,0,0),.64,((1,0,0),(1,0,1),(1,1,1),(1,1,0))),
@@ -71,7 +104,8 @@ def add_plan_art(export, namespace):
         if "schematic" not in row:
             continue
         name = row["key"]
-        export.png(namespace, f"gui/works/plans/{name}", diagram(row))
+        if not row.get("localPlan"):
+            export.png(namespace, f"gui/works/plans/{name}", diagram(row))
         rules.append(f".trade-plan .trade-plan-{name} {{ background: "
                      f"sprite({namespace}:textures/gui/works/plans/{name}.png); }}")
     return "\n".join(rules) + "\n"

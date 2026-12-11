@@ -35,3 +35,18 @@ python build.py --mods /path/to/instance/mods --output expedition-create-bluepri
 工业高炉需要两座已点燃的液体烈焰人燃烧室。自动贸易终端的两个蜂港各需 3×3×4 格净空，
 物流蜂和地址在安装后通过 Create: Mobile Packages 配置。
 各端口见[工业多方块](../world-server/brass-industry/README.md#工业设施外观)。
+
+## 终端可选蓝图
+
+可选图纸采用独立安装。公开包保留目录、价格和校验值。只有取得相匹配的授权文件后才能启用。请使用已转换为 1.21.1 Create 结构格式的文件，原整合包的放置道具和物理结构存档无法直接加载。
+
+关闭实例后使用 Python 3.10 以上版本运行下列命令。客户端还需要 Pillow 和 nbtlib 2.0.4。将路径换成游戏目录和授权模板目录，先检查输出，再加上 `--apply` 执行。
+
+```sh
+python3 install_local_plans.py --profile CLIENT --source TEMPLATES
+python3 install_local_plans.py --profile SERVER --source TEMPLATES --server
+```
+
+客户端同时安装单人游戏用的服务器副本，并从模板生成等距预览。多人游戏请给每个客户端和服务端安装相同的选择。安装工具校验文件名、SHA-256 和终端目录版本。用于服务器的副本位于 `schematics/uploaded/Expedition_Trade_Office`。
+
+可重复传入 `--exclude` 和商品编号下架指定图纸。每次提供完整的排除清单。已经售出的蓝图保留施工所需的文件。重新启用时从排除清单中移除对应编号，再次安装并重启游戏。

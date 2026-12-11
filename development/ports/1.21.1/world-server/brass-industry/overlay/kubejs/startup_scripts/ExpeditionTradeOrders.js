@@ -16,6 +16,20 @@ const $TradeTransfer = Java.loadClass('com.lowdragmc.lowdraglib2.misc.ItemStackT
 const $TradeHelper = Java.loadClass('net.neoforged.neoforge.items.ItemHandlerHelper')
 
 global.expeditionTradeCatalog = JSON.parse(JsonIO.readString('kubejs/data/expedition_industry/trade/catalog.json'))
+// Optional files are installed separately. Keep the card order identical on
+// both sides, even when only one player has the local templates.
+const $TradeSchematic = Java.loadClass('com.simibubi.create.content.schematics.SchematicItem')
+global.expeditionPlanFiles = () => {
+  try {
+    return JSON.parse(JsonIO.readString('kubejs/config/expedition_trade_plans.json') || '{}') || {}
+  } catch (error) {
+    console.warn('Ignoring invalid local schematic index: ' + error)
+    return {}
+  }
+}
+const tradeFiles = global.expeditionPlanFiles()
+const tradePlanFlags = global.expeditionTradeCatalog.filter(row => row.localPlan)
+  .map(row => tradeFiles[row.key] === row.localPlan ? '1' : '0').join('')
 const tradeListingByKey = {}
 global.expeditionTradeCatalog.forEach(row => { tradeListingByKey[row.key] = row })
 const tradeContracts = global.expeditionTradeCatalog.filter(row => row.selector === 'contract')
@@ -107,6 +121,7 @@ function tradeInsert(storage, stack) {
 }
 
 function tradeAvailable(player, row) {
+  if (row.localPlan && tradeFiles[row.key] !== row.localPlan) return 'unavailable'
   if (row.gate) {
     if (!player || !tradeMilestones[row.gate]) return 'restricted'
     let milestone = player.getServer().getAdvancements().get($TradeLocation.parse(tradeMilestones[row.gate]))
@@ -170,6 +185,10 @@ function tradeCatalogPlan(items, player, automated) {
     plan.batches += entry.count
     if (plan.batches > tradeMaxBatches) return {error: 'limit'}
     let goods = tradeGoods(row)
+    if (row.localPlan) {
+      if (!plan.templates) plan.templates = []
+      plan.templates.push({stack: goods, bounds: row.bounds})
+    }
     let cost = Item.of(String(row.currency || 'expedition_industry:trade_credit'), Number(row.price))
     if (!goods || goods.isEmpty() || cost.isEmpty()) return {error: 'unavailable'}
     let sale = plan.mode === 'deliver'
@@ -266,6 +285,13 @@ function tradeSubmit(machine, plan, automatic, owner) {
   let fee = tradeEnergyPerBatch * plan.batches
   if (power.getEnergyStored() < fee) return 'no_power'
   let level = machine.getLevel()
+  // Create returns a zero-sized template when a file is missing or unreadable.
+  // Check after stock/space checks and before extracting energy or items.
+  if (plan.templates && !plan.templates.every(entry => {
+    let size = $TradeSchematic.loadSchematic(level, entry.stack).getSize()
+    let bounds = entry.bounds
+    return size.getX() === bounds[0] && size.getY() === bounds[1] && size.getZ() === bounds[2]
+  })) return 'unavailable'
   let previous = machine.getCustomData().copy()
   let pending = previous.copy()
   pending.put('tradeCargo', cargo.serializeNBT(level.registryAccess()))
@@ -498,7 +524,7 @@ NativeEvents.onEvent($TradeMachineUI, event => {
     let fault = state.error || String(data.getString('tradeFault'))
     if (state.ready && needs.some(line => line.have < line.count)) state.ready = false
     return $TradeText.literal(JSON.stringify({
-      items: state.items, needs: needs, contracts: contracts, quota: quota, open: state.open, ready: state.ready,
+      items: state.items, plans: tradePlanFlags, needs: needs, contracts: contracts, quota: quota, open: state.open, ready: state.ready,
       seq: state.seq, mode: state.mode, error: fault ? tradePrefix + fault : '',
       programmed: !!program, trigger: program ? (data.getBoolean('tradePulse') ? 'pulse' : 'supply') : '',
       waiting: data.getBoolean('tradeRequested'), busy: tradeBusy(machine),

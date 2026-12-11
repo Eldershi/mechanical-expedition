@@ -134,7 +134,7 @@ SHARED.update(INDUSTRIAL_DEFINITIONS)
 # for printing. An integrated server also needs the uploaded copy.
 TRADE_CATALOG = BRASS / "kubejs/data/expedition_industry/trade/catalog.json"
 for row in json.loads(TRADE_CATALOG.read_text(encoding="utf-8")):
-    if row["item"] != "create:schematic":
+    if row["item"] != "create:schematic" or row.get("localPlan"):
         continue
     name = row["schematic"]
     if not re.fullmatch(r"Expedition_CMI_[a-z0-9_]+\.nbt", name):
