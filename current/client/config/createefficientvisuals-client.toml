@@ -1,0 +1,7 @@
+[create]
+	factoryGauges = true
+	speedControllers = true
+[vanillaBackports]
+	beds = false
+	signs = false
+	decoratedPots = false

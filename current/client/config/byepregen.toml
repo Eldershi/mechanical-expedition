@@ -1,0 +1,27 @@
+[debug]
+    disable-worldgen-features = "Default"
+[worldgen]
+    [worldgen.placed-features]
+        enabled = "Default"
+        local-optimizations = "Default"
+        memoized-disk-plan = "Default"
+    [worldgen.arena]
+        enabled = "Default"
+        density-column-compiler = "Default"
+        server-runtime = "Default"
+        client = "Default"
+    [worldgen.surface]
+        rule-compiler = "Default"
+        biome-cache = "Default"
+    [worldgen.misc]
+        flat-cache-access = "Default"
+        palette-lock = "Default"
+[server]
+    [server.fast-chunk-ticking]
+        enabled = "Default"
+[chunk-saving]
+    gc-free-worldgen = "False"
+    retain-buffer = "False"
+[lighting]
+    [lighting.ya]
+        enabled = "Default"

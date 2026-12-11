@@ -483,7 +483,7 @@
       "config/endermanoverhaul-client.jsonc": "7fcc9808465cc6ac8f57426b568516f7ad9ba3197be8f3692ead91253f8bef7a",
       "config/endermanoverhaul.jsonc": "94d584e93f86976673fc36fd3834f407444a452199fc4bb9adff6ba320c3e881",
       "config/enigmaticlegacyplus-client.toml": "9dca1cd61abaad67d4ff451d6c568d9709c0321d923d6f6144e468f4c0d63aec",
-      "config/entityculling.json": "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe",
+      "config/entityculling.json": "29823e5ff89b9e2df48deff6bb30aff3f7a782338e382d30ddcfb56692b9e63c",
       "config/eternal_starlight.json": "a205f5a2adc2b78b3f7485e69ec9d94835ac2c880a952d01603d1177e45316db",
       "config/expedition-boss-density.json": "a39482ce8e1854dab002be351f4cec58612d8283ca065ae87bf4edd281cb0540",
       "config/expedition-map-writing.properties": "997c1c0232bd4b5c45ac214cd167238e542badc6a1374d5fa5a6cde4a7f51f76",
@@ -516,7 +516,7 @@
       "config/flerovium.json": "b9191d66e27631be50d24e6294603c98d9256d37e499465efe519a37d8c4d187",
       "config/fluidlogistics-client.toml": "96209e449d3a61c6e89554469c5aeae068a015541d8e284ce77380bd94dafeeb",
       "config/flywheel-client.toml": "a9cd30fcabe8378661dd95cbdd97d2091d76344e98a07329839337b39812faea",
-      "config/fml.toml": "ae54768733410adc27681c133e6879af43482b3e05dabd9ef25a13ed13ceb994",
+      "config/fml.toml": "0f0d47f81800860e5d66eb44cdc41c0db9950c0cfbf6c67225290f97bff0dbeb",
       "config/fps-client.toml": "5f40c977933160dfa41a02e32fb1f1f49b70817e449bcde0ef2810c7cd338603",
       "config/ftbchunks-client.snbt": "35ef88b38f6d4d1850bedeba71d2fee2273d0ad17f329b729d4dc25734ef8777",
       "config/ftbessentials.snbt": "f55ca157708b8b73fe70763ac611b9d3552ffe0eccf57ef0e754bec91ac096d6",
@@ -747,7 +747,7 @@
       "config/simulated-client.toml": "944ba0d36dfe00436e814fffd736acdd51292da18a01a060ea6ffbcf3dc7388b",
       "config/smartercontraptionstorage-common.toml": "74a7f6dc16c2a068c972940010fda14fe48e0958e01a4afd8fdeb7354de25892",
       "config/sodium-mixins.properties": "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01",
-      "config/sodium-options.json": "39d471e9618382b3552966e3f4f6d727dc050b1a468e54c07c7de591fb9f4cac",
+      "config/sodium-options.json": "93b840ed8bc119c795ed4a4c14443c1c71232fa34e11972beef672bbe01902fc",
       "config/solcarrot-client.toml": "bcf86f1ca7b5747d42e7b62fda48f558ef28a2795d6b409d5489285846ec8780",
       "config/sophisticatedbackpacks-common.toml": "ce60ba4ebdbb1ba959f3ee6be206f84f2221b8dc436140c92cda412ef33f10e6",
       "config/sophisticatedbuilding-client.toml": "9687f2bd56baf630e6103f2b86cb43977df75517a0a4dbc66e02756c00d56ef3",
@@ -6449,7 +6449,27 @@
       "kubejs/assets/expedition_research/textures/quests/ba15cf51bfa33111a7d92a5d.png": "ba15cf51bfa33111a7d92a5d9a64ed502949093262fab5736be100e29f2884b4",
       "config/ftbquests/quests/chapters/expedition_boss_directory.snbt": "15457491366a33d17e6b1f4fae5322bb662242b915c78e77f296e33d9ef3faa9",
       "config/ftbquests/quests/chapters/expedition_equipment_catalog.snbt": "b6c59ebb42dca56ff2aff6e2d8523bc2d4df92f2ccd69b746396ec5ba391444c",
-      "config/ftbquests/quests/chapters/expedition_equipment_tiers.snbt": "4b9c30ead52923e4572113c59c777ac4095d6af7c31328a69b6cb85177cf4ca3"
+      "config/ftbquests/quests/chapters/expedition_equipment_tiers.snbt": "4b9c30ead52923e4572113c59c777ac4095d6af7c31328a69b6cb85177cf4ca3",
+      "config/kerria.json": "bff9d662a85d1f13256e0a858ee744665b65311f73996452234388b9a84dd6be",
+      "config/asyncparticles/asyncparticles.json": "3bade84b041afbecc39654abeebe9050a080e8f43a346f20de655b6872e0460a",
+      "config/asyncparticles/asyncparticles-mixin.properties": "ec1da41ae7c8bbfb2dd626a8b1925d95280c110cafe37897db13efe4b936f5d7",
+      "config/asynclogger.toml": "a8c2c663484a2a9bc0fe558f7bc0626281fe29027cdcac730f4ee58259cd46b1",
+      "config/asynclogger/default.toml": "a74783fc9c2144edcb29ac65a2a37cf25aa128c8395603905010cfe08bd7972b",
+      "config/createefficientvisuals-client.toml": "ae30cd1e493fe34a79747e903ae2586bd91089ee1e4f6a2bf099d5acb98d7eb2",
+      "config/jasione.toml": "f976cd9aa6e62fef4ad23b30e6ff3e5ec543bcf67b269ba5125789b9970ae6c9",
+      "config/ldip.toml": "565f4639104f8ec23a75c5a00ed494abb528ceb46d63097181c7d6f0f08b8038",
+      "config/lightspeed-common.toml": "4610862e1c1d719a710ed88f1c01cd5cda1756c1417aa0c953f27dc2bf3bb276",
+      "config/alltheleaks.json": "f958149436b8698504ff8d6c6d59f6e06b0d685a8af1380e35f080b5851f79e9",
+      "config/lightload.properties": "ac0322c7c2cf0fa1a54659aab41c311cf9711022e3315341ab7f9a47ab2eff24",
+      "config/lightload-client.toml": "f4842d2e758233faf3b6063323120a195159bdf75ea761b749e46414996bc6aa",
+      "config/RuOK.toml": "60a35dc99064ac6e0e8a687c3aa492f825c84d234024918e10939f1925b32a61",
+      "config/krypton_fnp.yaml": "c24b604db79ce7c4cf145cbec55d712c42c24147146319ddfa2730a2c7cfcd65",
+      "config/ixeris.toml": "5fd77624fa22928409a478213ce040bc7d0b9a7407bcc942087796a835668485",
+      "config/gnetum.json": "b51887f8a6ae7767f5e4e371182febaab45c7e73a288e5def612a23b1e15280f",
+      "config/fastquit.toml": "e85f39867513fe26179ba3cf7a00d343e9642ceaa96e7ea3cde6a1c3aa69dd4e",
+      "config/byepregen.toml": "8fe2e65e027e36aaabec07555c13ef98e99e48c8e120443d91ad44e884617e11",
+      "config/bons_and_furious.properties": "c58d50857829204b78f49f3a5effab0e188e8d29018254198448ea018a7dfe6e",
+      "config/randomoptimization-common.toml": "e0f630250f98f9a5cf10c14a06d981701528e03ef5c72fe62a859c2de7a599f5"
     },
     "mods": [
       {
@@ -7928,14 +7948,6 @@
         "downloadUrl": "https://edge.forgecdn.net/files/8876/852/enigmaticlegacyplus-1.21.1-1.1.1.jar"
       },
       {
-        "filename": "entityculling-neoforge-1.12.1-mc1.21.1.jar",
-        "bytes": 1523607,
-        "sha1": "75671869d5991e7fbeed77f0549501d1368d6f44",
-        "sha256": "8867487645142a01b5a6de3f7b984af8d0c516daa9a7aa83c4f6916adccd4eca",
-        "sha512": "c1818837b0e43f67fa4cd2cfffc2d57c17e579b405b215dd627e3ea68d0c000b56a79614cd41f20451ea7a687e9e9de66afe871f0b9bcec680699445ea0d9fa3",
-        "downloadUrl": "https://cdn.modrinth.com/data/NNAgCjsB/versions/DDaDZQ47/entityculling-neoforge-1.12.1-mc1.21.1.jar"
-      },
-      {
         "filename": "eternalstarlight-0.9.1+1.21.1+neoforge.jar",
         "bytes": 59325382,
         "sha1": "5b9235c764787242085de386aaeb02372b1ab03c",
@@ -8755,14 +8767,6 @@
         "downloadUrl": "https://edge.forgecdn.net/files/5591/286/modelfix-1.21-1.10.jar"
       },
       {
-        "filename": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
-        "bytes": 614138,
-        "sha1": "52c008540c7dc2cc451f7e939a885d7462c9ae72",
-        "sha256": "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b",
-        "sha512": "af14a35e51f1c5d94139c6225ae641e8b0ded5a8c68eb4806cf28025d6c043455ac289902cd6b854a867320ab845ad619b186d02b8341822faf03f4476dec555",
-        "downloadUrl": "https://edge.forgecdn.net/files/9309/399/modernfix-neoforge-5.27.27%2bmc1.21.1.jar"
-      },
-      {
         "filename": "moonlight-1.21.1-3.8.3-neoforge.jar",
         "bytes": 2327347,
         "sha1": "046821d548a1269164c792bab46d55798085c285",
@@ -9493,6 +9497,182 @@
         "sha256": "8005f1ea798d09fc05dad07a21ed1f393a523a718197cdbd37b1ce6d9a17e4a4",
         "sha512": "02923a1a97eb81ec13d69bdc6b7e8b36dfb9e6f1a98adfcf103707ec3afde35831ccd4b210e9b3a9c7662541c38ea593a3d94c12171b4072ea7feafa75c95f96",
         "downloadUrl": "https://cdn.modrinth.com/data/2BwBOmBQ/versions/I52NZ1qK/YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar"
+      },
+      {
+        "filename": "0Pack2Reload-NeoForge-1.21.1-1.0.1.jar",
+        "bytes": 5561,
+        "sha1": "9654ef43899b5f1e18defdd1eaffc5062e48f39b",
+        "sha256": "a0c5e1558db5c5bab7547cfe68f75b84ddaad3abcbe7b6a0eb72238e61ff610d",
+        "sha512": "48f6da0b521827acab6bf6b443650de2173173fec26cb5c7d7b4cd78aa44cfc4bdef6c41f656443195f466779303ac536b45b3824feb145cc335060ee5bcf925",
+        "downloadUrl": "https://cdn.modrinth.com/data/2hl2n0xu/versions/EK7eZaba/0Pack2Reload-NeoForge-1.21.1-1.0.1.jar"
+      },
+      {
+        "filename": "Kerria-1.4.0+1.21.1-neoforge.jar",
+        "bytes": 185709,
+        "sha1": "8ce409ce2f2ad5b4bfff4e3ed4e79d6f78495065",
+        "sha256": "4da241c32733dbe4b5444beaf75ead6d30899260d95d3e61b1c12b7689c6f70f",
+        "sha512": "669ee3b80f749506cd9ccc406a5986f8c430b2a3b70c109222c7f827f331ba4d453634ba92d36d2f4c49bf8117e2f679b040e37975e520c51681d5715047eb85",
+        "downloadUrl": "https://cdn.modrinth.com/data/f0ruQTF7/versions/POBg9RhE/Kerria-1.4.0%2B1.21.1-neoforge.jar"
+      },
+      {
+        "filename": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
+        "bytes": 1524256,
+        "sha1": "c99da414f58cf75b97a9e6f0f688a12e3b6ae01b",
+        "sha256": "9b4cf7678e8d3e5ee6a2110ca56d5be247c89bce28269804723f2c16c4c2f914",
+        "sha512": "03d7a4484f4d05ac8ec6dafdadac1de1b7be79580e3ccb5fadc7d04ca3285355826e5f5f9e5635543ad65197e4914d0c5f3702d4b8bdb6e0f43a752c9a8b43fa",
+        "downloadUrl": "https://cdn.modrinth.com/data/NNAgCjsB/versions/8uamSG2K/entityculling-neoforge-1.12.2-mc1.21.1.jar"
+      },
+      {
+        "filename": "AsyncParticles-21.1.4.14+1.21.1.jar",
+        "bytes": 1335239,
+        "sha1": "6000df535465f3fbf3242c84229ab16968164d03",
+        "sha256": "f5a113296288f3e9b04726f1e4ee0bce82f6dde22db216d9a511e85f501fed56",
+        "sha512": "274ea3f28c88babba2819df99581c8980d3409f1abdbb8fa1d64c23172c54dfb8b390fe941e84d0d399ccd782aa440e0a36998eb48427cfeee2cba208187b89b",
+        "downloadUrl": "https://cdn.modrinth.com/data/c3onkd5k/versions/3Svh1w9H/AsyncParticles-21.1.4.14%2B1.21.1.jar"
+      },
+      {
+        "filename": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+        "bytes": 643128,
+        "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
+        "sha256": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a",
+        "sha512": "360e6f10ca3c88c65d3a579a17990bb9a385221376948e69b07856f71400b283815b746b7e8c844a1cb53830a2bf34fb7d4f2f060fda46a8355f45b3a2b88d90",
+        "downloadUrl": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar"
+      },
+      {
+        "filename": "asynclogger-2.2.3+1.21.1-neoforge.jar",
+        "bytes": 589640,
+        "sha1": "257bd7fc7feba6805eeda64349675942023fbe74",
+        "sha256": "66904d62fd6831a5b41e079556acfbf696346d362d8bb55da83d6d10ba85f0a2",
+        "sha512": "37d55e7088efe00662dd0d162e665feac341809aff87f8e495e04e6f6d5bfaa4bbfc39d0db518540f78cd26d8289c3e74c94c12ee14f74f483cea3a41f5287a7",
+        "downloadUrl": "https://cdn.modrinth.com/data/zvNzKfGF/versions/z6QoWGKq/asynclogger-2.2.3%2B1.21.1-neoforge.jar"
+      },
+      {
+        "filename": "createefficientvisuals-1.21.1-0.2.0.jar",
+        "bytes": 223699,
+        "sha1": "ec03b8e8ba508c56ae2f1434973fed27fb78b16f",
+        "sha256": "60c9e6fa54ccf8bbea71887f1e6a0d0a2d26fcbc81a8274a4fa8820a2c57f9b4",
+        "sha512": "120ef444c61547ec9060b4d96f2484d0798e091a578e937462de4affb9dab5b538ecb35f43028f975bedf387d0617166aee1a820f26c498a32268f484032410f",
+        "downloadUrl": "https://cdn.modrinth.com/data/iNk9ocsT/versions/7Q4JH5yN/createefficientvisuals-1.21.1-0.2.0.jar"
+      },
+      {
+        "filename": "fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar",
+        "bytes": 10414,
+        "sha1": "4dc232213f88173d360d892faae11a8d6dcda10d",
+        "sha256": "f849ddf7a3eb39b58d5ad8abc96673130685017f0990620522f4f2a07cf40c55",
+        "sha512": "aeb3a94cfd8076c9ab22e36b72178ea1baeb28aae23f820687acc8a3c341e0115b08fe51933c873d4c89894c86cdd485aa95649c4aa5f8b1fb1e26797f16eead",
+        "downloadUrl": "https://cdn.modrinth.com/data/9mtu0sUO/versions/SNWnJAqf/fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar"
+      },
+      {
+        "filename": "jasione-1.0.8+1.21.1-neoforge.jar",
+        "bytes": 747713,
+        "sha1": "17c471f208fc033ba3282d613fec886a6719031c",
+        "sha256": "5274ad6233a9ff346ec2c437b3243bde309a60822205195d87694d98433eb54f",
+        "sha512": "ec86b415b9ade03e98bee214d4dfc1fb31a24672dd978708994df11d90b3677e7d23b16a69a8f70eec7073607c94e64e9b84cfa2d19e2274b5a93043a5cc2456",
+        "downloadUrl": "https://cdn.modrinth.com/data/qlDkBPij/versions/vbe7Ency/jasione-1.0.8%2B1.21.1-neoforge.jar"
+      },
+      {
+        "filename": "ldip-1.0.jar",
+        "bytes": 3932,
+        "sha1": "8896446c3345331b8b3174ec0c4e3ea437a3255b",
+        "sha256": "d99bd94f8854c9302594be12024e2a6a903460c5e3ed19bd2bae07972ee6cc35",
+        "sha512": "ce82bad0500363ce815ccaf5fb4ea5061301c7a61bca5f77093e9ab51cda6bf2d5c9953eb46782496a75abd6a205f7d0043b513e2654649b46cb4c863030fbb8",
+        "downloadUrl": "https://cdn.modrinth.com/data/TuSTyEIp/versions/1aH5rNNt/ldip-1.0.jar"
+      },
+      {
+        "filename": "lightspeed-1.21.1-2.0.15.jar",
+        "bytes": 1108689,
+        "sha1": "b1f03754cb3cbf67f5e625e9893fbe34d6000844",
+        "sha256": "535132ddac3442be9ac25b0959478299539d7b943a15acb6ba7e71750e6ad36f",
+        "sha512": "b50a542ecba453e48706a0692275c6e7d82fb0d09386b2fac71633c16565f632ae5075127a08a8be41eae08ee189511d49e8c23c573d81f81a148b5ba0f43cc3",
+        "downloadUrl": "https://cdn.modrinth.com/data/niZHUKxZ/versions/zzcuFSZL/lightspeed-1.21.1-2.0.15.jar"
+      },
+      {
+        "filename": "gpumemleakfix-1.21-1.8.jar",
+        "bytes": 6574,
+        "sha1": "1894d2f0dd0c275aea0f1a6265ebd5715569c208",
+        "sha256": "4bd0682e26b8d4ba78442ce8d969fc7fa3cac2c21fc600de34a54b2ff7814931",
+        "sha512": "e7eff86d6daf3028828e61f76022d50c080442a879b386383afcebbc7b67bb524e8afe9eefcc4f0ebb910e7373dff3d8c37980133af2718aa4081fe9967511ba",
+        "downloadUrl": "https://mediafilez.forgecdn.net/files/5513/549/gpumemleakfix-1.21-1.8.jar"
+      },
+      {
+        "filename": "alltheleaks-1.1.16-1.21.1-neoforge.jar",
+        "bytes": 573753,
+        "sha1": "216772b6278e0d99208517a9207721318903f1e5",
+        "sha256": "05dea4e7a7ca3c6e11804adc79cee3534eb3f2ef1ea49bbf9afb839227e3bba5",
+        "sha512": "75e89a56bf0d6f2a61e83ceb31d5ebf40d3d7f7b9be342074fadf5c9b5de62d4b50c4c47801baec6598ff8384435e5eee8e72b5361eb8d6c996d5b39b086faa9",
+        "downloadUrl": "https://mediafilez.forgecdn.net/files/9498/307/alltheleaks-1.1.16-1.21.1-neoforge.jar"
+      },
+      {
+        "filename": "lightload-neo-1.0.2.jar",
+        "bytes": 590439,
+        "sha1": "48cabd6a4a0ca78302147dff403383157dd45f3d",
+        "sha256": "eeb053637c553a9d35b38d60af56857d44e2a79f1fd409d2ec248f5798a80329",
+        "sha512": "acd355721430fc50459a6c1183855e2490e79989410dd535f4a59f74b4b9b28014de47e5197224fee25ead48f3790bba630a77a479f191cbf444895b1eee2f61",
+        "downloadUrl": "https://mediafilez.forgecdn.net/files/9118/701/lightload-neo-1.0.2.jar"
+      },
+      {
+        "filename": "ruok-neoforge_1.21.1_Pre-Release_5-1.7.4.jar",
+        "bytes": 444850,
+        "sha1": "39cc42ccf160c15555e6081493e8cca4985112bc",
+        "sha256": "bed7f62a66ac8ffcddb6605f1e1e9fdca23ea49d58eb33d24b28be9abf0b085d",
+        "sha512": "303d212150f67fa66ae116a75b55a60be6db2de064989146ca228d590834ba708d19714c50a2c5c89b101bb3f73dd9baa857db72885eb0d1513b11d0d86ac766",
+        "downloadUrl": "https://mediafilez.forgecdn.net/files/7621/820/ruok-neoforge_1.21.1_Pre-Release_5-1.7.4.jar"
+      },
+      {
+        "filename": "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
+        "bytes": 1015871,
+        "sha1": "3b9253fcfaa11586ce528fbc0a26175991c9408f",
+        "sha256": "05ebe849611daafe533fc57ed9b5156edfa9157ced04d38a7860b1e2075984b9",
+        "sha512": "72892ac3bee596d30ee5e5d64d78c3da237c3e30c913c58cfadc3fad555c0140e4d04db5ce537805d991e111deeb03c23eea0d10e385ad1b7502b674102cac74",
+        "downloadUrl": "https://cdn.modrinth.com/data/JkxWVYwU/versions/SUeOFygw/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar"
+      },
+      {
+        "filename": "Ixeris-4.6.11+1.21.1-neoforge.jar",
+        "bytes": 698847,
+        "sha1": "65310db04906c2a2c83bd9d0a1965fd3f5cbdb23",
+        "sha256": "145c11cb7b0801a8111aea6eb645b8c1b36b1a44ca1d6f6df2bf1db37d082aa9",
+        "sha512": "53f1d5f88996637f221e7921dba1083feb4153849fc0b44d09cc88ebd6d4eb8a5929b5a42454dc8e7d7567ca1c2ca467a180b5cd155070f86a042f9199f83089",
+        "downloadUrl": "https://cdn.modrinth.com/data/p8RJPJIC/versions/SMNtHcH8/Ixeris-4.6.11%2B1.21.1-neoforge.jar"
+      },
+      {
+        "filename": "Fastquit-3.0.2+1.21neoforge.jar",
+        "bytes": 152255,
+        "sha1": "2d037da214d075ba0f78380f5b1714d99a37a844",
+        "sha256": "85975caf49bc4e7f7f721311a0b0055c7089a9ed47d70b7e6ecb8e57d78f141a",
+        "sha512": "4fea756cc1c1ba0d15a1883fd944ae836f66ca80dcca22966daeb6d135cc7a938984bdb7cd44dc9503bcef78a62394064d617bbabec8aa13faa117e99e6e6f14",
+        "downloadUrl": "https://mediafilez.forgecdn.net/files/8795/159/Fastquit-3.0.2%2B1.21neoforge.jar"
+      },
+      {
+        "filename": "byepregen-1.21.1-1.2.0.0.jar",
+        "bytes": 917152,
+        "sha1": "9fe9d4c7ef14b70a3bd17bf3ae1c1081c448cee9",
+        "sha256": "a0494ae8f5865def4a1c44c44544f0c6c5fa1d2e4a95c60bc617e9a01b91fe17",
+        "sha512": "c323124fcd95216e0f99d4585db54f7551c7a23b517f798276f9380683e8f30c36a60ec70d9a456428e1c46c6986d304947c5c10e1bc2607439338ab13f6d4c8",
+        "downloadUrl": "https://mediafilez.forgecdn.net/files/9476/609/byepregen-1.21.1-1.2.0.0.jar"
+      },
+      {
+        "filename": "bons_and_furious-neoforge-1.1.0+mc1.21.1.jar",
+        "bytes": 3838344,
+        "sha1": "cd4882758d73676fabd01b964cf77e089fd5e7b9",
+        "sha256": "91c242fafd0877ccb8091671853a8711b109f3911945e43c734ad843e4042f35",
+        "sha512": "81ced9c36dcdbe79306e335b0acfc4204a8482fbb76445779f9a30b206cd354c8ad97b1a91f4e63a71db1ac08b76fe948ac79e39c4e243b95badeb3e53adafa7",
+        "downloadUrl": "https://cdn.modrinth.com/data/C0dP2Zqn/versions/TcIRSfd2/bons_and_furious-neoforge-1.1.0%2Bmc1.21.1.jar"
+      },
+      {
+        "filename": "randomoptimization-1.8.0-all-1.21.1.jar",
+        "bytes": 156171,
+        "sha1": "62edf228a5bb04457f25f4d67386297c6577c919",
+        "sha256": "eef1853c3194fc7724a4b734d85f334b65a47d77448e8bedff5867f2377c0901",
+        "sha512": "fb25454d44bec8c880d11736568a57f1d250a0fca70b895c06196b3377ec20d7720381dc881b287a236b1b2a4abb55a23ea5e9870640147bcc1f281df96e619b",
+        "downloadUrl": "https://cdn.modrinth.com/data/Mjoo9rPv/versions/aRPtsQMt/randomoptimization-1.8.0-all-1.21.1.jar"
+      },
+      {
+        "filename": "betterbiomeblend-neoforge-1.21.1-1.4.1.jar",
+        "bytes": 80512,
+        "sha1": "8b182828d9014a85aef975ccd2f3929d029f5585",
+        "sha256": "700a7045279e5704f50fb451f7d9c455e37a20101639d533af77303b69fd4a9a",
+        "sha512": "54e3a0d71fcc7daab447bec67726808694e08e8800efe7cd191cf1560dbcdcff06afff7aabf504dd14aa001d6c8f7aebc59313bd4ccdcd2c0276d6b64e009d98",
+        "downloadUrl": "https://cdn.modrinth.com/data/Rs6c7WyL/versions/qmc1SklW/betterbiomeblend-neoforge-1.21.1-1.4.1.jar"
       }
     ]
   },

@@ -1,0 +1,5 @@
+predictable_item_drops = true
+structure_locate_speedup = true
+optimize_pack_lookup = true
+fix_boat_fall_damage = true
+lazy_dfu = true

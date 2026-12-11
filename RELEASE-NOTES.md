@@ -22,6 +22,9 @@
 
 - 客户端包含 Mielon’s The Sift 2.0.6、远征 Sift 兼容模组和 Lightman’s Currency 2.3.0.6。多人游戏请在启动器中导入本版 MRPACK。
 
+- 客户端使用 AsyncParticles 调度粒子、LDIP 限制伤害粒子，Create Efficient Visuals 负责工厂仪表及转速控制器。RuOK 保持快速物品渲染关闭。Gnetum 分三次绘制 HUD，HUD 与界面更新上限均为 20 FPS，关闭界面降采样。
+- Lightload、Lightspeed 和 0Pack2Reload 用于启动与资源重载。客户端网络使用 Krypton FNP，异步日志保留诊断输出。
+- EntityCulling 启用安全模式，沿用现有的剔除豁免。FastQuit、ByePregen 与 Bons and Furious 使用兼容设置。Better Biome Blend 处理生物群系颜色过渡。
 - 客户端默认近景和模拟距离均为 8 区块，粒子设为「较少」，Distant Horizons 远景半径为 64 区块。Sodium、Gnetum 和叶片剔除使用快速树叶和天气渲染。默认关闭光影、云和实体阴影。
 - 客户端加入 [Wakes Reforged 1.4.1](https://modrinth.com/mod/wakes-reforged/version/Z3Ic8n5N)。玩家和掉落物入水会产生波纹，游泳和划船会留下尾迹。
 - 客户端按区块缓存盔甲架、装甲装载平台和折叠蒸汽外骨骼，区块的展示发生变化时更新缓存。Xaero 世界地图默认在后台持续更新。

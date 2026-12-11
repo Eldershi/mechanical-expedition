@@ -1,0 +1,4 @@
+["Limited Damage Indicator Particle"]
+	MaximumNumberOfDamageIndicatorParticle = 0.01
+	DamageIndicatorParticleMultiplier = 0.01
+	DisplayDamageParticlesEvenWhenDamageIsLow = false

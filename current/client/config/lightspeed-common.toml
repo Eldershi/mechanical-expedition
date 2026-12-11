@@ -1,0 +1,11 @@
+[startup]
+	parallelResourceLookup = true
+	cacheResourceExistence = true
+	dedicatedResourceReloadExecutor = true
+	showStartupTime = true
+	installBootstrapAgent = false
+	suppressStartupRecommendations = true
+	verifyJarHash = false
+[compatibility]
+	isolateModdedResourceReloadFailures = true
+	isolatedResourceReloadListenerPatterns = []

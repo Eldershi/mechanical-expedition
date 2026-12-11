@@ -1,0 +1,40 @@
+[general]
+	enabled = true
+	profiling = true
+	showLoadingTime = true
+	aggressiveStartup = true
+	optimizationProfile = "AUTO"
+[resources]
+	memoryCache = true
+	persistentCache = true
+	cacheResourceRoutes = false
+	cacheResourceExistence = true
+	maxExistenceCacheMiB = 256
+	cacheResourceContent = false
+	maxContentCacheMiB = 256
+	maxCachedResourceKiB = 1024
+	parallelResourceLookup = true
+	parallelLookupMinPacks = 16
+	dedicatedReloadExecutor = true
+	reloadThreads = 0
+	isolateModdedResourceReloadFailures = true
+	isolatedResourceReloadListenerPatterns = "*"
+[startup]
+	lazyDataFixer = true
+	progressiveModelWarmup = true
+	fastTextureStitching = true
+	lazyBlockStateCache = true
+	deferRemoteConfigDownloads = true
+	deferYaclImagePreload = true
+	forgeRegistryLookupCache = true
+	mixinTargetIndex = true
+	voxelShapeCache = true
+[compatibility]
+	connectorCompatibilityMode = true
+	lightspeedModernFixInterop = true
+	oculusPathValidationPatch = true
+[agent]
+	earlyAgent = true
+	parallelJarJarMetadata = false
+	jarJarThreads = 4
+	runtimeTransformerPatches = true
