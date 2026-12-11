@@ -17,7 +17,7 @@ from hydropress import pattern as hydropress
 from worksites import pattern as worksites
 sys.path.insert(0, str(HERE.parent))
 from recipe_ui import recipe_ui
-from visuals.configure import MACHINES as STYLED_MACHINES, configure_visuals, jei_ui
+from visuals.configure import MACHINES as STYLED_MACHINES, TRADE_SLOT_COUNT, configure_visuals, jei_ui
 
 NAMESPACE = "expedition_industry"
 FLUID_INPUT = {"alloy_furnace", "electro_hydro_resonant_tower", "electrolytic_cell",
@@ -43,7 +43,8 @@ def configure(machine_name, definition):
     settings["consumeInputsAfterWorking"] = Byte(1)
     machine = definition["machineSettings"]
     originals = {str(t["name"]): t for t in machine["traitDefinitions"]}
-    rows = [("item_input", 4), ("item_output", 4)]
+    item_count = TRADE_SLOT_COUNT if machine_name == "trading_station" else 4
+    rows = [("item_input", item_count), ("item_output", item_count)]
     for name, count in rows:
         originals[name]["slotSize"] = Int(count)
         originals[name]["slotLimit"] = Int(64)

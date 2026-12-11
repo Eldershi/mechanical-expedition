@@ -152,11 +152,4 @@ ServerEvents.recipes(event => {
     .inputItems('8x ' + prefix + 'data_kib').outputItems('2x ' + prefix + 'data_mib')
   add('large_difference_engine', 'write_disk', 120, 4800)
     .inputItems('4x ' + prefix + 'data_mib', 'create:brass_sheet', 'create:cogwheel').outputItems(space + 'brass_hard_disk')
-
-  const trade = (name) => add('trading_station', name, 100, 2400)
-  trade('sell_copper').inputItems('minecraft:copper_block').outputItems('2x ' + prefix + 'trade_credit')
-  trade('sell_brass').inputItems('create:brass_block').outputItems('4x ' + prefix + 'trade_credit')
-  trade('buy_tin').inputItems('3x ' + prefix + 'trade_credit', 'minecraft:paper').outputItems('4x alltheores:tin_ingot')
-  trade('buy_coolant').inputItems('3x ' + prefix + 'trade_credit', 'minecraft:glass_bottle')
-    .outputItems('2x ' + prefix + 'coolant')
 })

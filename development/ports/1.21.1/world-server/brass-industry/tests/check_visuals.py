@@ -1,6 +1,7 @@
 """Verify that the installed art definitions preserve assembly and machine behavior."""
 
 from copy import deepcopy
+import json
 from pathlib import Path
 import sys
 from tempfile import TemporaryDirectory
@@ -24,6 +25,115 @@ def widgets(data):
 def slot_ids(template):
     return {str(widget["data"]["id"]) for widget in widgets(template)
             if widget["type"] in {"item-slot", "fluid-slot"}}
+
+
+def check_trade_catalog(template):
+    folder = HERE / "overlay/kubejs/data/expedition_industry/trade"
+    catalog = json.loads((folder / "catalog.json").read_text())
+    groups = json.loads((folder / "categories.json").read_text())
+
+    def branches(data):
+        yield data
+        for child in data.get("children", ()):
+            yield from branches(child["data"])
+        for internal in data.get("internal", ()):
+            yield from branches(internal)
+
+    nodes = list(branches(template))
+    ids = {str(node["id"]): node for node in nodes if "id" in node}
+    trade_ids = [str(node["id"]) for node in nodes if str(node.get("id", "")).startswith(("trade-", "village-"))]
+    assert len(trade_ids) == len(set(trade_ids)), "The terminal and its menu entries need distinct IDs"
+
+    def child_ids(key):
+        return [str(child["data"]["id"]) for child in ids[key]["children"]]
+
+    def icon_stack(node):
+        background = node["inline"]["background"]
+        assert str(background["type"]) == "item_stack_texture"
+        stack, = background["data"]["items"]
+        return stack
+
+    for side in ("input", "output"):
+        drawer = ids[f"trade-drawer-{side}"]
+        chest = ids[f"trade-chest-{side}"]
+        chest_nodes = list(branches(chest))
+        lid, = [node for node in chest_nodes if "trade-chest-lid" in node.get("classes", ())]
+        assert [str(child["data"]["classes"][0]) for child in lid["children"]] == [
+            "trade-lid-return-left", "trade-lid-return-right", "trade-lid-face",
+        ]
+        assert [str(child["data"]["classes"][0]) for child in chest["children"]] == [
+            "trade-chest-lid", "trade-drawer-middle", "trade-chest-sill", "trade-chest-foot",
+        ]
+        assert f"trade-row-{side}" in {str(node.get("id")) for node in branches(ids[f"trade-page-{side}"])}
+        rows = [node for node in branches(drawer) if "trade-slot-row" in node.get("classes", ())]
+        assert [str(row["id"]) for row in rows] == [f"trade-{side}-row-{i}" for i in range(5)]
+        expected = [[f"ui:item_{side}_{4 * row + col}" for col in range(4)] for row in range(5)]
+        assert [[str(c["data"]["id"]) for c in row["children"]] for row in rows] == expected
+    assert child_ids("trade-flight") == ["trade-eta", "ui:progress_bar"]
+    assert child_ids("trade-counter-frame") == [
+        "trade-drawer-input", "trade-flight", "trade-drawer-output",
+    ]
+    assert child_ids("trade-counter") == ["trade-counter-frame", "trade-energy"]
+    assert child_ids("trade-energy") == ["ui:forge_energy_storage"]
+    assert child_ids("trade-footer") == ["trade-summary", "trade-primary", "trade-state"]
+    assert child_ids("trade-review") == ["trade-sheet"]
+    assert child_ids("trade-sheet") == ["trade-back", "trade-actions"]
+    assert child_ids("trade-actions") == ["trade-clear", "trade-program", "trade-prev", "trade-next"]
+    assert {"village-bind", "village-unbind", "village-refresh", "village-status", "village-portraits",
+            "village-page", "village-previous", "village-next"} <= ids.keys()
+    for i in range(8):
+        prefix = f"village-{i}-"
+        offer = ids[prefix + "offer"]
+        assert slot_ids(offer) == {prefix + suffix for suffix in ("first", "second", "result")}
+        assert child_ids(prefix + "face") == [prefix + "hat", prefix + "nose"]
+
+    assert [key.removeprefix("trade-category-") for key in ids if key.startswith("trade-category-")] == [
+        *[group["id"] for group in groups], "village"
+    ]
+    assert {row["category"] for row in catalog} == {group["id"] for group in groups}
+    for group in groups:
+        page = group["id"]
+        filters = [sub["id"] for sub in group["subcategories"]]
+        if filters:
+            assert child_ids(f"trade-category-{page}") == [f"trade-filter-{page}-{slug}" for slug in filters]
+        goods = [row for row in catalog if row["category"] == page]
+        assert all(row.get("subcategory") in (filters or [None]) for row in goods), page
+        assert [str(node["id"]) for node in branches(ids[f"trade-products-{page}"])
+                if str(node.get("id", "")).startswith("trade-product-")] == [
+            "trade-product-" + row["key"] for row in goods
+        ], page
+    keys = {row["key"] for row in catalog}
+    assert len(keys) == len(catalog)
+    assert {key.removeprefix("trade-product-") for key in ids if key.startswith("trade-product-")} == keys
+    for row in catalog:
+        key = row["key"]
+        card = ids[f"trade-product-{key}"]
+        name, item_row, price = [child["data"] for child in card["children"]]
+        assert "trade-card-item-row" in item_row["classes"], key
+        liner, figure, *customer = [child["data"] for child in item_row["children"]]
+        assert "trade-card-liner" in liner["classes"], key
+        translation = "gui.expedition_industry.trade_submarine" if key == "alexscaves_submarine" else row["name"]
+        assert "trade-card-name" in name["classes"] and str(name["text"]["translate"]) == translation, key
+        assert ("trade-plan" in card["classes"]) == (row["category"] in {"blueprints", "vehicles"}), key
+        assert ("trade-drawing" in card["classes"]) == bool(row.get("schematic")), key
+        assert (f"trade-plan-{key}" in liner["classes"]) == bool(row.get("schematic")), key
+        assert ("trade-contract" in card["classes"]) == bool(customer) == (row["selector"] == "contract"), key
+        if customer:
+            assert [str(c["data"]["id"]) for c in customer[0]["children"]] == [
+                f"trade-face-{key}", f"trade-client-{key}",
+            ], key
+            assert child_ids(f"trade-face-{key}") == [f"trade-hat-{key}", f"trade-nose-{key}"], key
+        assert str(figure["id"]) == f"trade-icon-{key}", key
+        quantity, = [child["data"] for child in figure["children"]]
+        assert "trade-card-quantity" in quantity["classes"], key
+        assert int(str(quantity["text"]["with"][0]["text"])) == row["amount"], key
+        assert "trade-card-price" in price["classes"], key
+        assert str(icon_stack(figure)["id"]) == row["item"], key
+        currency, credits = [child["data"] for child in price["children"]]
+        assert str(icon_stack(currency)["id"]) == row.get("currency", "expedition_industry:trade_credit"), key
+        assert int(str(credits["text"]["with"][0]["text"])) == row["price"], key
+        assert row["price"] > 0 and row["amount"] > 0, key
+    print(f"Verified {len(keys)} catalog cards, {len(groups)} categories, village offers and both 4x5 drawers.")
 
 
 def check_visual_snapshots():
@@ -67,6 +177,11 @@ def check_visual_snapshots():
                 assert slot_ids(current["machineSettings"]["uiTemplate"]["template"]) == slot_ids(
                     original["machineSettings"]["uiTemplate"]["template"]
                 ), name
+                if name == "trading_station":
+                    traits = {str(t["name"]): t for t in current["machineSettings"]["traitDefinitions"]}
+                    for side in ("input", "output"):
+                        assert int(traits[f"item_{side}"]["slotSize"]) == 20, side
+                    check_trade_catalog(current["machineSettings"]["uiTemplate"]["template"])
                 root["children"].clear()
                 current["machineSettings"]["uiTemplate"] = original["machineSettings"]["uiTemplate"]
                 assert data == base, name

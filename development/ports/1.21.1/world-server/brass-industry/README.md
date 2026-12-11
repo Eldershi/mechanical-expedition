@@ -15,11 +15,13 @@
 | 电流体谐振塔 | 11 × 26 × 11 | 月球以氢、氧和电极制电流体。用电流体做电容或石墨烯。 |
 | 电子管计算机 | 6 × 6 × 4 | 耗电产出 KiB 数据，用它制作锡硬盘。 |
 | 大型差分机 | 5 × 8 × 11 | 耗电产出 MiB 数据，也可压缩 KiB 数据及制作黄铜硬盘。 |
-| 自动贸易终端 | 9 × 9 × 7 | 出售铜块或黄铜块取得贸易代币，再向机器投入代币和指定凭据购买锡或冷凝剂。 |
+| 自动贸易终端 | 9 × 9 × 7 | 采购商品与蓝图，回收金属，接菜品委托，远程向商人交易。支持到料运行和红石脉冲。 |
 
 成形后连接 FE。合金炉、液压机、工业高炉、大型电解池与贸易终端使用独立端口。其余设备经控制器输入和输出。界面显示对应的槽位和储量。合金炉与工业高炉的结构检查包括指定热态的液体燃烧室。当前测试版使用配置好的远征工序和耗电量。原包的实体爆破、动能联锁、原币制与完整工序表属于后续适配。
 
-自动贸易终端成形后，从北面打开收购、采购、委托和交付页。收购和采购显示每批报价，下方槽位按现有配方投入货品或代币并取出结算品。委托显示可领取状态，交付指引连接东侧蜂港。贸易终端使用贸易代币结算。独立安装的 Lightman’s Currency 关闭了铸币、村民或猪灵换币、掉落、节庆赠币和正利息。
+[自动贸易终端操作指南](自动贸易终端.md)介绍采购、回收、菜品委托、村钟绑定、蓝图施工和 Create 物流接线。服务端以[终端目录](overlay/kubejs/data/expedition_industry/trade/catalog.json)确定每批数量、付款物品、解锁条件和委托轮次。[分类表](overlay/kubejs/data/expedition_industry/trade/categories.json)定义九类固定商品与子分类。「村庄贸易」另从已加载的商人实体读取实时报价与库存。
+
+终端右侧设两只 4 列 × 5 行的木箱。付款箱在上，取货箱在下，窗口高度不足时可分别翻页。两箱之间的路线图显示订单配送进度，底部独立显示 FE 储量。站标取材于 [Dynmap 的房屋和提篮图案](https://github.com/webbukkit/dynmap/tree/93b454efb8802dc7406d6873434f2aeec5c636f4/DynmapCore/src/main/resources/markers)，宽屏为 18×18，小窗口为 11×11。玩家物品栏采用 Create 底板，在目录下方独立居中。打开终端时隐藏游戏快捷栏，关闭后恢复。
 
 差速器走 Create 序列组装。黄铜板经机械手先后装入两个大齿轮和一个精密构件，一轮产出两个差速器。工业高炉和大型差分机控制器分别使用两个。
 
@@ -49,7 +51,7 @@
 
 成形后，控制器以绿灯待机、动态检视窗显示工作、琥珀灯显示等待。液压机显示压头行程或铸锭换位，熔炉从排气端排烟，电解池在电极处显示电弧。界面以冷色标记输入、金色标记输出，机器面板与 JEI 配方页使用同一套物品和流体槽样式。
 
-装配件与机壳以 Create 及 Create Deco 的游戏资源路径为材质引用。控制器、检视窗、接口标记、原始像素图、界面及运动件的构建源位于 `visuals/`。用带 Pillow 的 Python 运行 `visuals/build_assets.py` 可重建资源，用 `--check --donor <Create JAR> --donor <Create Deco JAR> --donor <Create Crafted Beginning JAR>` 核对产物和纹理引用。带 nbtlib 的 `build.py` 生成 Multiblocked2 定义。随正式覆盖层交付的五份机器定义位于 `visuals/multiblock/`，五台设备的专用判定条件位于 `visuals/predicates/`，配方类型位于 `recipe-types/`。
+装配件与机壳以 Create 及 Create Deco 的游戏资源路径为材质引用。控制器、检视窗、接口标记、原始像素图、界面及运动件的构建源位于 `visuals/`。用带 Pillow 和 nbtlib 的 Python 运行 `visuals/build_assets.py` 可重建资源，用 `--check --donor <Create JAR> --donor <Create Deco JAR> --donor <Create Crafted Beginning JAR>` 核对产物和纹理引用。带 nbtlib 的 `build.py` 生成 Multiblocked2 定义。随正式覆盖层交付的五份机器定义位于 `visuals/multiblock/`，五台设备的专用判定条件位于 `visuals/predicates/`，配方类型位于 `recipe-types/`。
 
 合金炉的静态外壳和烈焰人动画组件位于资源目录的 `models/block/alloy_assembly`。外壳由各摆放格的部件碰撞承接，自动化接口只在对应成形部件暴露。共用的界面与未成形控制器由 `visuals/build_assets.py` 构建。
 

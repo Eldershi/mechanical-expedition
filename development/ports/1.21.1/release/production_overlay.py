@@ -53,6 +53,14 @@ for name in ("CmiDeposits.js", "CmiIndustrialMaterials.js", "CmiMechanisms.js", 
 for script in ("ExpeditionBrassIndustryRecipes.js", "ExpeditionAlloyFurnaceHeat.js"):
     relative = Path("kubejs/server_scripts") / script
     SHARED[relative] = BRASS / relative
+for name in ("kubejs/startup_scripts/ExpeditionBrassIndustryItems.js",
+             "kubejs/startup_scripts/ExpeditionTradeOrders.js",
+             "kubejs/startup_scripts/ExpeditionTradeExtras.js",
+             "kubejs/startup_scripts/ExpeditionVillageTrade.js",
+             "kubejs/data/expedition_industry/trade/categories.json",
+             "kubejs/server_scripts/ExpeditionTradeRecipes.js",
+             "kubejs/data/expedition_industry/trade/catalog.json"):
+    SHARED[Path(name)] = BRASS / name
 TRADE_CONTROLLER = Path("kubejs/data/expedition_industry/recipe/controller/trading_station_early.json")
 SHARED[TRADE_CONTROLLER] = BRASS / TRADE_CONTROLLER
 for name in ("lightmanscurrency-common.txt", "lightmanscurrency-server.txt"):
@@ -121,12 +129,21 @@ INDUSTRIAL_DEFINITIONS.update({
     for source in sorted((BRASS.parent / "visuals/predicates").glob("*.predicate.nbt"))
 })
 SHARED.update(INDUSTRIAL_DEFINITIONS)
-CLIENT.update({
-    Path("schematics") / source.name: source
-    for name in ("Expedition_CMI_alloy_furnace_andesite", "Expedition_CMI_alloy_furnace_brass", "Expedition_CMI_hydropress",
-                 "Expedition_CMI_shaft_furnace", "Expedition_CMI_electrolytic_cell", "Expedition_CMI_trading_station")
-    for source in (PORT / "create-blueprints/schematics" / f"{name}.nbt",)
-})
+
+# Create reads the local copy for rendering and the owner's uploaded copy
+# for printing. An integrated server also needs the uploaded copy.
+TRADE_CATALOG = BRASS / "kubejs/data/expedition_industry/trade/catalog.json"
+for row in json.loads(TRADE_CATALOG.read_text(encoding="utf-8")):
+    if row["item"] != "create:schematic":
+        continue
+    name = row["schematic"]
+    if not re.fullmatch(r"Expedition_CMI_[a-z0-9_]+\.nbt", name):
+        raise ValueError(f"Invalid trade schematic filename: {name}")
+    source = PORT / "create-blueprints/schematics" / name
+    if not source.is_file() or source.is_symlink():
+        raise ValueError(f"Missing trade schematic: {name}")
+    CLIENT[Path("schematics") / name] = source
+    SHARED[Path("schematics/uploaded/Expedition_Trade_Office") / name] = source
 CLIENT.update(INDUSTRIAL_VISUALS)
 SHARED.update({
     path: source for path, source in INDUSTRIAL_VISUALS.items()

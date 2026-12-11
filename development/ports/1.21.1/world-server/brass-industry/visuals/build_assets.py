@@ -10,6 +10,9 @@ from zipfile import ZipFile
 
 from PIL import Image, ImageDraw
 
+from trade_flight import add_flight_art
+from trade_plans import add_plan_art
+from village_panel import VILLAGE_LANG
 from alloy_furnace import add_console_art, console_model, console_screen
 
 HERE = Path(__file__).resolve().parent
@@ -60,9 +63,9 @@ class Export:
     def json(self, namespace, path, value):
         self.files[f"{namespace}/{path}.json"] = encoded_json(value)
 
-    def png(self, namespace, path, image):
+    def png(self, namespace, path, image, *, pnginfo=None):
         content = BytesIO()
-        image.save(content, "PNG")
+        image.save(content, "PNG", pnginfo=pnginfo)
         self.files[f"{namespace}/textures/{path}.png"] = content.getvalue()
 
     def animated(self, path, frames, timing):
@@ -443,7 +446,20 @@ def add_items(export):
     d.line((5, 10, 10, 9, 13, 7), fill="#78898a")
     d.point((7, 8), "#775d46")
     d.point((9, 6), "#8e7963")
-    for name, icon in (("trade_credit", credit), ("semi_finished_steel", steel)):
+    coolant = Image.new("RGBA", (16, 16))
+    d = ImageDraw.Draw(coolant)
+    d.polygon([(5, 1), (10, 1), (10, 5), (13, 8), (13, 13), (11, 15),
+               (4, 15), (2, 13), (2, 8), (5, 5)], fill="#a0c8ca", outline="#2c444c")
+    d.rectangle((5, 1, 10, 3), fill="#58656a", outline="#334248")
+    d.line((6, 1, 9, 1), fill="#c0c9be")
+    d.polygon([(3, 9), (6, 8), (9, 9), (12, 8), (12, 12), (10, 14),
+               (5, 14), (3, 12)], fill="#33869a")
+    d.line((4, 9, 6, 8, 9, 9, 11, 8), fill="#83e1df")
+    d.line((5, 6, 4, 7, 4, 8), fill="#e4f1e8")
+    d.line((4, 10, 4, 12), fill="#8ddad8")
+    d.line((7, 11, 10, 11), fill="#eee4c4")
+    d.line((7, 12, 10, 12), fill="#b7c5b6")
+    for name, icon in (("trade_credit", credit), ("semi_finished_steel", steel), ("coolant", coolant)):
         export.png(NS, f"item/works/{name}", icon)
         export.json(NS, f"models/item/{name}", {
             "parent": "minecraft:item/generated",
@@ -452,6 +468,8 @@ def add_items(export):
 
 
 def add_gui(export):
+    add_flight_art(export, NS)
+
     def png(path, size, paint):
         img = Image.new("RGBA", size)
         paint(ImageDraw.Draw(img))
@@ -511,11 +529,17 @@ def add_gui(export):
                 for x in range(5, 136, 7):
                     draw.line((x, 4, x, 8), fill="#ba8548")
         png(f"power_{state}", (139, 13), energy)
-    export.files[f"{NS}/lss/works.lss"] = (HERE / "works.lss").read_bytes()
+    styles = (HERE / "works.lss").read_text() + (HERE / "village.lss").read_text()
+    styles += add_plan_art(export, NS)
+    export.files[f"{NS}/lss/works.lss"] = styles.encode()
 
+    catalog = json.loads((ASSETS.parent / "data" / NS / "trade/catalog.json").read_text(encoding="utf-8"))
     for language, values in TRANSLATIONS.items():
         translations = json.loads((ASSETS / NS / "lang" / f"{language}.json").read_text(encoding="utf-8"))
         translations.update({f"gui.{NS}.{key}": value for key, value in zip(TRANSLATION_KEYS, values, strict=True)})
+        translations.update(VILLAGE_LANG[language])
+        translations.update({row["name"]: row[language[:2]] for row in catalog
+                             if row["name"].startswith(f"gui.{NS}.trade_") and "zh" in row and "en" in row})
         export.json(NS, f"lang/{language}", translations)
 
 
@@ -559,6 +583,13 @@ def apply(files, target, check):
         output = target / path
         if output.is_file() and output.read_bytes() == content:
             continue
+        # PNG compression varies with Pillow and zlib. Require identical pixel
+        # data, dimensions and metadata even when the deflate stream differs.
+        if output.is_file() and output.suffix == ".png":
+            with Image.open(output) as old, Image.open(BytesIO(content)) as new:
+                if (old.size == new.size and old.mode == new.mode and old.info == new.info
+                        and old.convert("RGBA").tobytes() == new.convert("RGBA").tobytes()):
+                    continue
         if check:
             failures.append(path)
         else:

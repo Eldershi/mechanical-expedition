@@ -130,24 +130,428 @@
   background: sprite(expedition_industry:textures/gui/works/press_header.png);
 }
 
-.trade-panel .works-caption { adaptive-width: true; }
-.trade-panel .works-process label { font-size: 8; }
-.trade-desk:host { flex-direction: column-reverse; }
-.trade-desk .__tab-view_tab_scroller__ { margin-bottom: 0; }
-.trade-desk .__tab-view_tab_content_container__ {
-  padding-all: 4;
-  background: built-in(ui-mc:RECT_THIN) color(#d1c4ad);
+// Create atlas slices preserve the original panel edges and slot spacing.
+.trade-panel {
+  width: 96%;
+  height: 96%;
+  padding-all: 0;
+  gap-all: 0;
+  background: none;
 }
-.trade-tab:host { padding-horizontal: 6; }
-.trade-page { height: 29; gap-all: 2; }
-.trade-offer {
-  height: 13;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  padding-horizontal: 4;
-  background: built-in(ui-mc:RECT_THIN) color(#e0d5bd);
+.trade-market {
+  flex-grow: 1;
+  flex-basis: 0;
+  min-height: 0;
 }
-.trade-name, .trade-rate, .trade-note { adaptive-width: true; text-shadow: false; }
-.trade-name, .trade-note { text-color: #35291f; }
-.trade-rate { text-color: #673c13; flex-shrink: 0; }
+.trade-heading {
+  position: absolute; top: 0; left: 88; right: 0;
+  height: 15;
+  background: sprite(create:textures/gui/stock_keeper.png, 16, 0, 224, 15, 12, 2, 12, 3);
+}
+// Stock Keeper rows 15–16 shade the supporting surface. Use the metal tone over the metal desk.
+.trade-heading-shadow {
+  position: absolute; top: 15; left: 9; right: 9; height: 2;
+  background: sprite(create:textures/gui/stock_keeper.png, 26, 16, 1, 1);
+}
+.trade-heading-contact {
+  width: 100%; height: 1;
+  background: sprite(create:textures/gui/stock_keeper.png, 25, 15, 206, 1, 7, 0, 7, 0);
+}
+.trade-heading-tail-left, .trade-heading-tail-right { position: absolute; top: 15; width: 9; height: 5; }
+.trade-heading-tail-left { left: 0; background: sprite(create:textures/gui/stock_keeper.png, 16, 15, 9, 5); }
+.trade-heading-tail-right { right: 0; background: sprite(create:textures/gui/stock_keeper.png, 231, 15, 9, 5); }
+.trade-heading .works-title {
+  position: absolute; left: 15; top: 2;
+  font-size: 11; adaptive-width: true; text-color: #4a3423; text-shadow: false;
+}
+.trade-market-case {
+  position: absolute; left: 96; right: 8; top: 13; bottom: 0;
+  background: sprite(create:textures/gui/stock_keeper.png, 24, 145, 208, 15, 8, 4, 8, 4);
+}
+.trade-market-body {
+  margin-top: 13; margin-left: 2; margin-right: 8;
+  padding-all: 4; padding-left: 0; padding-top: 7; padding-bottom: 6;
+  flex-direction: row; flex-grow: 1; flex-basis: 0; min-height: 0; gap-all: 4;
+}
+.trade-desk:host { flex-direction: row-reverse; flex-grow: 1; flex-basis: 0; min-width: 0; min-height: 0; gap-all: 12; }
+.trade-desk-header {
+  width: 86;
+  flex-shrink: 0;
+  flex-direction: column-reverse; align-items: stretch;
+  padding-vertical: 3; padding-horizontal: 3;
+  background: sprite(create:textures/gui/stock_keeper.png, 24, 145, 208, 15, 8, 4, 8, 4);
+}
+.trade-desk-scroller, .trade-products-scroller {
+  flex-grow: 1;
+  flex-basis: 0;
+  min-height: 0;
+  adaptive-height: false;
+  scroller-view-mode: vertical;
+  scroller-vertical-display: auto;
+  margin-bottom: 0;
+}
+.trade-desk-scroller { scroller-vertical-display: auto; }
+.trade-desk-scroller .__scroller_view_view-port__,
+.trade-products-scroller .__scroller_view_view-port__ { padding-all: 0; background: none; }
+.trade-desk-buttons { width: 100%; flex-shrink: 0; align-items: center; gap-all: 1; }
+.trade-desk-content {
+  flex-grow: 1;
+  flex-basis: 0;
+  min-width: 0;
+  min-height: 0;
+  padding-all: 3; padding-bottom: 26;
+  background: sprite(create:textures/gui/schedule.png, 13, 0, 226, 15, 3, 3, 3, 3);
+}
+.trade-nav-button:host {
+  width: 16; height: 15; padding-all: 0; align-items: center; justify-content: center;
+  base-background: sprite(create:textures/gui/widgets.png, 0, 0, 18, 18, 3, 3, 3, 3);
+  hover-background: sprite(create:textures/gui/widgets.png, 18, 0, 18, 18, 3, 3, 3, 3);
+  pressed-background: sprite(create:textures/gui/widgets.png, 36, 0, 18, 18, 3, 3, 3, 3);
+}
+.trade-nav-button .__button_text__ { display: none; }
+.trade-nav-previous-arrow, .trade-nav-next-arrow { width: 7; height: 12; }
+.trade-nav-previous-arrow { background: sprite(create:textures/gui/icons.png, 4, 146, 7, 12); }
+.trade-nav-next-arrow { background: sprite(create:textures/gui/icons.png, 37, 146, 7, 12); }
+.trade-nav-page { font-size: 8; adaptive-width: true; text-color: #33291f; text-shadow: false; }
+.trade-category:host {
+  width: 100%; height: auto; min-height: 15; flex-shrink: 0;
+  flex-direction: column; padding-all: 0; padding-top: 15; gap-all: 1; align-items: flex-end;
+  base-background: none; hover-background: none; pressed-background: none;
+}
+.trade-category .__tab_text__ {
+  position: absolute; top: 0; left: 0; width: 100%; height: 15; flex-shrink: 0; adaptive-width: false; adaptive-height: false;
+  horizontal-align: center; vertical-align: center; font-size: 8; text-color: #fff4dd; text-shadow: true;
+  background: sprite(create:textures/gui/filters.png, 0, 0, 206, 15, 3, 2, 3, 2) color(#ffa685);
+}
+.trade-category.trade-current .__tab_text__, .trade-category:hovered .__tab_text__ {
+  background: sprite(create:textures/gui/stock_keeper_categories.png, 32, 0, 192, 16, 3, 2, 3, 2);
+}
+.trade-filter:host {
+  display: none; width: 90%; height: 13; padding-all: 0; flex-shrink: 0;
+  base-background: sprite(create:textures/gui/filters.png, 0, 0, 206, 15, 3, 2, 3, 2) color(#df947b);
+  hover-background: sprite(create:textures/gui/stock_keeper_categories.png, 32, 0, 192, 16, 3, 2, 3, 2);
+  pressed-background: sprite(create:textures/gui/stock_keeper_categories.png, 32, 0, 192, 16, 3, 2, 3, 2);
+}
+.trade-category.trade-current .trade-filter:host { display: flex; }
+.trade-filter.trade-selected:host { base-background: sprite(create:textures/gui/stock_keeper_categories.png, 32, 0, 192, 16, 3, 2, 3, 2); }
+.trade-filter .__button_text__ { font-size: 7; text-color: #fff4dd; text-shadow: true; }
+.trade-empty {
+  position: absolute; top: 43%; width: 100%; font-size: 8; horizontal-align: center;
+  adaptive-width: false; text-color: #ede0ca;
+}
+.trade-page {
+  flex-grow: 1; flex-basis: 0; min-height: 0; gap-all: 4; padding-all: 1;
+  background: sprite(create:textures/gui/stock_keeper.png, 45, 124, 100, 9);
+}
+.trade-products:host { flex-direction: column-reverse; flex-grow: 1; flex-basis: 0; min-height: 0; gap-all: 4; }
+.trade-products-header {
+  flex-direction: column; flex-grow: 1; flex-basis: 0; min-height: 0;
+  padding-horizontal: 2; padding-vertical: 2;
+  // The slot's shadow and lower lip stay outside the scroller's clipping rectangle.
+  background: sprite(create:textures/gui/widgets.png, 3, 100, 19, 19, 2, 2, 2, 2);
+}
+.trade-products-scroller, .trade-products-grid-frame { width: 100%; }
+.trade-products-header .trade-products-scroller {
+  margin-bottom: 0;
+  background: sprite(create:textures/block/flap_display_front.png, 0, 0, 16, 16) wrap(repeat);
+}
+// Overlay the narrow Stock Keeper rail in the right gutter. Both gutters stay equal.
+.trade-products-scroller .__scroller_view_vertical-scroller__ {
+  position: absolute; right: 0; top: 0; bottom: 0; width: 7; margin-all: 0; padding-horizontal: 1;
+}
+.trade-products-scroller .__scroller_scroll_container__ {
+  padding-all: 0; background: sprite(create:textures/gui/stock_keeper.png, 219, 50, 5, 1);
+}
+.trade-products-scroller .trade-scroll-thumb {
+  min-height: 19; padding-all: 0; align-items: center; justify-content: center;
+  base-background: sprite(create:textures/gui/stock_keeper.png, 219, 196, 5, 1);
+  hover-background: sprite(create:textures/gui/stock_keeper.png, 219, 196, 5, 1) color(#fff1d7);
+  pressed-background: sprite(create:textures/gui/stock_keeper.png, 219, 196, 5, 1) color(#e3c492);
+}
+.trade-products-scroller .__scroller_scroll_bar__ .__button_text__ { display: none; }
+.trade-scroll-top, .trade-scroll-bottom { position: absolute; width: 5; }
+.trade-scroll-top { top: 0; height: 4; background: sprite(create:textures/gui/stock_keeper.png, 219, 192, 5, 4); }
+.trade-scroll-grip { width: 5; height: 9; flex-shrink: 0; background: sprite(create:textures/gui/stock_keeper.png, 219, 197, 5, 9); }
+.trade-scroll-bottom { bottom: 0; height: 5; background: sprite(create:textures/gui/stock_keeper.png, 219, 207, 5, 5); }
+.trade-products-buttons { width: 100%; padding-horizontal: 8; padding-vertical: 3; gap-all: 4; align-content: flex-start; justify-content: center; }
+.trade-products-content { display: none; }
+.trade-card:host {
+  width: 48%;
+  max-width: 84;
+  height: auto; min-height: 68;
+  flex-shrink: 0;
+  flex-direction: column;
+  justify-content: flex-start; align-items: stretch;
+  padding-horizontal: 2; padding-vertical: 2; gap-all: 1;
+  base-background: sprite(create:textures/gui/schedule.png, 13, 0, 226, 15, 3, 3, 3, 3);
+  hover-background: sprite(create:textures/gui/schedule.png, 13, 0, 226, 15, 3, 3, 3, 3) color(#fff3d7);
+  pressed-background: sprite(create:textures/gui/schedule.png, 13, 0, 226, 15, 3, 3, 3, 3) color(#ffe3b3);
+}
+.trade-card .__tab_text__ { display: none; }
+.trade-short-desk .trade-page { padding-vertical: 0; }
+.trade-short-desk .trade-products:host { gap-all: 0; }
+.trade-short-desk .trade-products-buttons { padding-horizontal: 7; padding-vertical: 1; gap-all: 3; }
+.trade-short-desk .trade-card:host { min-height: 55; gap-all: 0; }
+.trade-short-desk .trade-icon { width: 24; height: 24; }
+.trade-short-desk .trade-card-price { height: 14; }
+.trade-icon { width: 32; height: 32; flex-shrink: 0; }
+.trade-card-name {
+  width: 100%; min-height: 12; flex-shrink: 0; padding-horizontal: 3;
+  // Center visible glyphs between the top glint and the bottom lip.
+  padding-top: 2.25; padding-bottom: 1.5;
+  font-size: 8; adaptive-width: false; text-wrap: wrap; adaptive-height: true; horizontal-align: left; vertical-align: center;
+  text-color: #fff4dd; text-shadow: true;
+  // Continue a clean column of the same wood grain across the shelf's center hardware.
+  background: group(sprite(create:textures/gui/stock_keeper.png, 35, 107, 186, 9, 4, 2, 4, 2), sprite(create:textures/gui/stock_keeper.png, 48, 107, 1, 9, 0, 2, 0, 2) scale(0.25, 1));
+}
+.trade-card-item-row {
+  width: 100%; flex-grow: 1; flex-shrink: 0; align-items: center; justify-content: center;
+  padding-all: 2;
+  background: sprite(create:textures/gui/stock_keeper.png, 38, 88, 20, 19, 2, 2, 2, 2);
+}
+.trade-card-liner {
+  position: absolute; left: 2; right: 2; top: 2; bottom: 2;
+  background: sprite(create:textures/block/cardboard_block_side.png, 3, 4, 8, 8) wrap(repeat);
+}
+.trade-card-quantity {
+  position: absolute; right: 0; bottom: 0; font-size: 8; adaptive-width: true;
+  text-color: #fff8e3; text-shadow: true;
+}
+.trade-card-price {
+  width: 100%; height: 15; flex-shrink: 0; padding-horizontal: 2;
+  flex-direction: row; justify-content: flex-end; align-items: center; gap-all: 2;
+  background: group(sprite(create:textures/gui/stock_keeper.png, 73, 228, 1, 16, 0, 3, 0, 4), border(-1, #98795e));
+}
+.trade-credit-icon { width: 16; height: 16; flex-shrink: 0; }
+// Center the numeral ink within the coin face, accounting for the font's baseline.
+.trade-card-credits { adaptive-width: true; position: relative; top: 0.5; }
+.trade-card-credits { text-color: #35271c; text-shadow: false; }
+.trade-card.trade-picked:host { base-background: sprite(create:textures/gui/schedule.png, 13, 0, 226, 15, 3, 3, 3, 3) color(#b2dbe9); }
+.trade-card.trade-plan:host { width: 100%; max-width: 163; min-height: 117; }
+.trade-plan .trade-card-item-row { height: 85; background: sprite(create:textures/entity/blueprint_large.png, 0, 0, 48, 48, 3, 3, 3, 3); }
+.trade-plan .trade-card-liner { background: sprite(create:textures/entity/blueprint_large.png, 6, 6, 12, 12) wrap(repeat); }
+.trade-plan .trade-icon { width: 64; height: 64; }
+.trade-drawing .trade-icon { position: absolute; bottom: 3; right: 4; width: 16; height: 16; }
+.trade-drawing .trade-card-quantity { display: none; }
+.trade-contract:host { width: 100%; max-width: 122; }
+.trade-contract .trade-card-liner { background: sprite(create:textures/gui/clipboard.png, 46, 57, 153, 143); }
+.trade-customer { position: absolute; left: 5; bottom: 2; align-items: center; }
+.trade-customer-name { font-size: 7; text-color: #503622; text-shadow: false; adaptive-width: true; }
+.trade-contract.trade-claimed .trade-card-name { text-color: #abc3a2; }
+.village-offer.trade-hidden:host, .trade-card.trade-hidden:host { display: none; }
+.trade-footer {
+  position: absolute; left: 103; right: 98; bottom: 11; height: 18;
+  flex-direction: row; align-items: center; gap-all: 5;
+}
+.trade-footer .__button_text__, .trade-review .__button_text__ { display: none; }
+.trade-summary:host, .trade-primary:host, .trade-back:host, .trade-action:host {
+  padding-all: 0; base-background: none; hover-background: none; pressed-background: none;
+}
+.trade-summary:host { flex-grow: 1; flex-basis: 0; min-width: 0; height: 18; }
+.trade-primary:host { width: 80; max-width: 48%; height: 18; flex-shrink: 0; }
+.trade-review {
+  position: absolute; left: 102; right: 97; top: 10; bottom: 32;
+  align-items: center; justify-content: center; background: color(#471c1813);
+}
+.trade-review.trade-closed { display: none; }
+.trade-sheet {
+  width: 100%; height: 100%; max-width: 206; max-height: 253;
+  background: sprite(create:textures/gui/clipboard.png, 24, 2, 206, 253, 13, 34, 13, 14);
+}
+.trade-back:host { position: absolute; right: 9; top: 13; width: 24; height: 14; }
+.trade-actions {
+  position: absolute; bottom: 9; left: 9; right: 9; height: 14;
+  flex-direction: row; gap-all: 2; align-items: center;
+}
+.trade-action:host {
+  height: 14; flex-grow: 1; flex-basis: 0; min-width: 0;
+  base-background: sprite(create:textures/gui/widgets.png, 0, 0, 18, 18, 3, 3, 3, 3);
+  hover-background: sprite(create:textures/gui/widgets.png, 18, 0, 18, 18, 3, 3, 3, 3);
+}
+.trade-action.trade-inapplicable:host { display: none; }
+.trade-prev:host, .trade-next:host { max-width: 16; }
+.trade-program:host { flex-grow: 2; }
+.trade-note { font-size: 8; text-wrap: wrap; adaptive-height: true; text-color: #493321; }
+.trade-counter {
+  width: 85; flex-shrink: 0; align-items: center; gap-all: 1;
+}
+.trade-counter-stack {
+  width: 100%; flex-grow: 1; flex-basis: 0; min-height: 0;
+  align-items: center; justify-content: flex-start; padding-vertical: 3; gap-all: 2;
+  background: sprite(create:textures/gui/stock_keeper.png, 24, 145, 208, 15, 5, 3, 5, 3);
+}
+.trade-panel .works-caption { adaptive-width: true; text-color: #404040; text-shadow: false; }
+.trade-drawer { width: 89; height: 112; flex-shrink: 0; align-items: center; }
+.trade-drawer .works-caption {
+  width: 100%; height: 11; adaptive-width: false; adaptive-height: false;
+  horizontal-align: center; vertical-align: center; font-size: 8;
+}
+// A cheek laps each outer rail by two pixels. Only the two wooden returns
+// project above the lid beam; the intervening pixels in the donor are the upper bin.
+.trade-chest { width: 89; flex-shrink: 0; align-items: center; }
+.trade-chest-lid { width: 100%; height: 4; flex-shrink: 0; }
+.trade-lid-return-left, .trade-lid-return-right { position: absolute; top: 0; width: 4; height: 1; }
+.trade-lid-return-left { left: 0; background: sprite(create:textures/gui/player_inventory.png, 2, 71, 4, 1); }
+.trade-lid-return-right { right: 0; background: sprite(create:textures/gui/player_inventory.png, 170, 71, 4, 1); }
+.trade-lid-face {
+  position: absolute; left: 0; right: 0; top: 1; height: 3;
+  background: sprite(create:textures/gui/player_inventory.png, 2, 72, 172, 3, 5, 0, 5, 0);
+}
+.trade-drawer-middle {
+  width: 100%; height: 90; flex-shrink: 0; align-items: center;
+  background: sprite(create:textures/gui/player_inventory.png, 7, 75, 1, 18, 0, 6, 0, 1);
+}
+.trade-drawer-side-left, .trade-drawer-side-right { position: absolute; top: 0; width: 5; height: 100%; }
+.trade-drawer-side-left { left: 0; background: sprite(create:textures/gui/player_inventory.png, 2, 75, 5, 18, 0, 6, 0, 2); }
+.trade-drawer-side-right { right: 0; background: sprite(create:textures/gui/player_inventory.png, 169, 75, 5, 18, 0, 6, 0, 2); }
+.trade-chest-sill {
+  width: 100%; height: 1; flex-shrink: 0;
+  background: sprite(create:textures/gui/player_inventory.png, 2, 93, 172, 1, 5, 0, 5, 0);
+}
+.trade-chest-foot {
+  width: 85; height: 6; flex-shrink: 0; align-items: center;
+  background: sprite(create:textures/gui/player_inventory.png, 4, 94, 168, 6, 3, 0, 3, 1);
+}
+.trade-chest-latch { width: 12; height: 100%; background: sprite(create:textures/gui/player_inventory.png, 82, 94, 12, 6); }
+.trade-slot-grid { width: 72; height: 90; flex-shrink: 0; }
+.trade-slot-row { flex-direction: row; height: 18; flex-shrink: 0; }
+.trade-counter .works-item-input, .trade-counter .works-item-output {
+  flex-shrink: 0; background: sprite(create:textures/gui/player_inventory.png, 7, 81, 18, 12, 0, 1, 0, 2);
+}
+.trade-counter .trade-slot-top .works-item-input, .trade-counter .trade-slot-top .works-item-output {
+  background: sprite(create:textures/gui/player_inventory.png, 7, 75, 18, 18);
+}
+.trade-counter .trade-folded-row { display: none; }
+.trade-flight {
+  width: 78; min-height: 0; flex-basis: 0; flex-grow: 1; flex-shrink: 0;
+  background: sprite(create:textures/gui/schedule.png, 32, 40, 8, 8) wrap(repeat);
+}
+.trade-eta, .trade-flight .works-process:host { display: none; }
+.trade-energy {
+  width: 85; height: 14; flex-shrink: 0; align-items: center; justify-content: center;
+  background: sprite(create:textures/gui/value_settings.png, 0, 8, 64, 16, 4, 3, 4, 3);
+}
+.trade-counter .works-power:host { width: 79; height: 8; flex-shrink: 0; }
+.trade-counter .works-power label { font-size: 7; }
+.trade-chest-page:host { display: none; }
+.trade-compact .trade-chest-page:host {
+  display: flex; position: absolute; left: 5; top: -15; width: 79; height: 11; padding-all: 0;
+  base-background: none; hover-background: none; pressed-background: none;
+}
+.trade-chest-page .__button_text__ { display: none; }
+.trade-chest-side-label, .trade-chest-page-number {
+  position: absolute; left: 0; top: 1; width: 60%; height: 9; adaptive-width: false; adaptive-height: false;
+  font-size: 7; horizontal-align: center; vertical-align: center; text-color: #2e211b; text-shadow: false;
+}
+.trade-chest-page-number { left: 60%; width: 40%; }
+.trade-compact .trade-drawer .works-caption { display: none; }
+.trade-compact .trade-drawer .trade-chest { margin-top: 11; }
+.trade-tight .trade-drawer .trade-chest { margin-top: 8; }
+.trade-inventory-dock.trade-slim { height: 103; }
+.trade-review.trade-small { left: 0; top: 8; bottom: 31; }
+.trade-small .trade-sheet {
+  background: sprite(create:textures/gui/clipboard.png, 24, 48, 206, 207, 13, 3, 13, 13);
+}
+.trade-small .trade-back:host { top: 1; right: 8; }
+.trade-small .trade-actions { bottom: 6; }
+.trade-short-desk .trade-contract:host { width: 100%; }
+.trade-short-desk .trade-card.trade-plan:host { min-height: 87; }
+.trade-short-desk .trade-plan .trade-card-item-row { height: 57; }
+.trade-short-desk .trade-plan .trade-icon { width: 42; height: 42; }
+.trade-short-desk .trade-drawing .trade-icon { width: 12; height: 12; }
+.trade-short-desk .trade-card-name { font-size: 7; }
+.trade-rows-4 .trade-drawer { height: 94; }
+.trade-rows-3 .trade-drawer { height: 76; }
+.trade-rows-2 .trade-drawer { height: 58; }
+.trade-rows-1 .trade-drawer { height: 40; }
+.trade-rows-4 .trade-drawer-middle, .trade-rows-4 .trade-slot-grid { height: 72; }
+.trade-rows-3 .trade-drawer-middle, .trade-rows-3 .trade-slot-grid { height: 54; }
+.trade-rows-2 .trade-drawer-middle, .trade-rows-2 .trade-slot-grid { height: 36; }
+.trade-rows-1 .trade-drawer-middle, .trade-rows-1 .trade-slot-grid { height: 18; }
+.trade-tight .trade-counter-stack { padding-vertical: 1; gap-all: 1; }
+.trade-tight .trade-drawer { height: 32; }
+.trade-tight .trade-drawer .works-caption { height: 8; }
+.trade-tight .trade-chest-foot { height: 1; }
+.trade-tight .trade-chest-page:host { top: -13; height: 9; }
+.trade-inventory-dock {
+  width: 100%; height: 115;
+  // The market face ends three pixels above its bottom edge.
+  padding-bottom: 3;
+  flex-shrink: 0;
+  align-items: center; justify-content: center;
+}
+// Both native skins place the last slot at y=75..92. The apron and pointer project below the grid.
+.trade-inventory-tray { width: 176; height: 93; flex-shrink: 0; }
+.trade-inventory-art {
+  position: absolute; top: 0; left: 0; width: 176; height: 108;
+  background: sprite(create:textures/gui/player_inventory.png, 0, 0, 176, 108);
+}
+.trade-inventory-tray .works-caption { position: absolute; left: 8; top: 4; }
+.trade-inventory-tray .works-inventory { position: absolute; left: 7; top: 17; width: 162; }
+.trade-inventory-tray .__inventory_hotbar__ { margin-top: 4; }
+.trade-inventory-tray item-slot { background: none; }
+.village-panel {
+  flex-grow: 1; flex-basis: 0; min-height: 0; min-width: 0; gap-all: 2;
+}
+.village-controls, .village-pager {
+  flex-direction: row; justify-content: center; align-items: center; flex-shrink: 0; gap-all: 2;
+}
+.village-control:host {
+  min-width: 0; flex-basis: 0; flex-grow: 1; max-width: 60; height: 15;
+  padding-all: 0; align-items: center; justify-content: center;
+  base-background: sprite(create:textures/gui/filters.png, 0, 0, 206, 15, 3, 2, 3, 2) color(#ffa685);
+  hover-background: sprite(create:textures/gui/stock_keeper_categories.png, 32, 0, 192, 16, 3, 2, 3, 2);
+  pressed-background: sprite(create:textures/gui/stock_keeper_categories.png, 32, 0, 192, 16, 3, 2, 3, 2) color(#b2c4d4);
+}
+.village-control .__button_text__, .village-offer .__button_text__, .village-data { display: none; }
+.village-ink, .village-stock {
+  text-color: #fff4dd; text-shadow: true; font-size: 7; adaptive-width: true;
+}
+.village-status {
+  text-color: #493321; text-shadow: false; font-size: 7; adaptive-height: true;
+  text-wrap: wrap; horizontal-align: center; width: 100%; flex-shrink: 0;
+}
+.village-pager { gap-all: 6; }
+.village-grid {
+  flex-direction: row; flex-wrap: wrap; width: 100%; padding-all: 3; padding-right: 8;
+  gap-all: 3; align-content: flex-start; justify-content: center;
+}
+.village-offer:host {
+  width: 100%; max-width: 124; flex-shrink: 0; padding-all: 2; gap-all: 1; height: 50;
+  flex-direction: column; align-items: stretch; justify-content: center;
+  base-background: sprite(create:textures/gui/schedule.png, 13, 0, 226, 15, 3, 3, 3, 3);
+  hover-background: sprite(create:textures/gui/schedule.png, 13, 0, 226, 15, 3, 3, 3, 3) color(#fff3d7);
+  pressed-background: sprite(create:textures/gui/schedule.png, 13, 0, 226, 15, 3, 3, 3, 3) color(#ffe3b3);
+}
+.village-merchant {
+  width: 100%; height: 23; flex-direction: row; gap-all: 3; align-items: center; padding-horizontal: 3;
+  background: sprite(create:textures/gui/filters.png, 0, 0, 206, 15, 3, 2, 3, 2) color(#ffa685);
+}
+.village-face { width: 16; height: 20; flex-shrink: 0; }
+.village-hat { position: absolute; left: 0; top: 0; width: 16; height: 20; }
+.village-nose { position: absolute; left: 6; top: 12; width: 4; height: 8; }
+.village-name {
+  min-width: 0; flex-grow: 1; flex-basis: 0; vertical-align: center;
+  text-color: #fff4dd; text-shadow: true; font-size: 8; text-wrap: wrap; adaptive-height: true;
+}
+.village-quote {
+  width: 100%; height: 22; flex-direction: row; justify-content: center; align-items: center; gap-all: 3;
+  background: sprite(create:textures/gui/stock_keeper.png, 38, 88, 20, 19, 2, 2, 2, 2);
+}
+.village-ghost:host { width: 18; height: 18; flex-shrink: 0; background: none; }
+.trade-short-desk .village-panel { gap-all: 0; }
+.trade-short-desk .village-status { font-size: 6; }
+.trade-plan .trade-plan-plan_alloy_furnace_andesite { background: sprite(expedition_industry:textures/gui/works/plans/plan_alloy_furnace_andesite.png); }
+.trade-plan .trade-plan-plan_alloy_furnace_brass { background: sprite(expedition_industry:textures/gui/works/plans/plan_alloy_furnace_brass.png); }
+.trade-plan .trade-plan-plan_trading_station { background: sprite(expedition_industry:textures/gui/works/plans/plan_trading_station.png); }
+.trade-plan .trade-plan-plan_infinity_fetching_pool { background: sprite(expedition_industry:textures/gui/works/plans/plan_infinity_fetching_pool.png); }
+.trade-plan .trade-plan-plan_hydropress { background: sprite(expedition_industry:textures/gui/works/plans/plan_hydropress.png); }
+.trade-plan .trade-plan-plan_blasting_compressor { background: sprite(expedition_industry:textures/gui/works/plans/plan_blasting_compressor.png); }
+.trade-plan .trade-plan-plan_condenser { background: sprite(expedition_industry:textures/gui/works/plans/plan_condenser.png); }
+.trade-plan .trade-plan-plan_electrolytic_cell { background: sprite(expedition_industry:textures/gui/works/plans/plan_electrolytic_cell.png); }
+.trade-plan .trade-plan-plan_electron_tube_computer { background: sprite(expedition_industry:textures/gui/works/plans/plan_electron_tube_computer.png); }
+.trade-plan .trade-plan-plan_shaft_furnace { background: sprite(expedition_industry:textures/gui/works/plans/plan_shaft_furnace.png); }
+.trade-plan .trade-plan-plan_huge_crusher { background: sprite(expedition_industry:textures/gui/works/plans/plan_huge_crusher.png); }
+.trade-plan .trade-plan-plan_large_difference_engine { background: sprite(expedition_industry:textures/gui/works/plans/plan_large_difference_engine.png); }
+.trade-plan .trade-plan-plan_electro_hydro_resonant_tower { background: sprite(expedition_industry:textures/gui/works/plans/plan_electro_hydro_resonant_tower.png); }
+.trade-plan .trade-plan-plan_survey_balloon { background: sprite(expedition_industry:textures/gui/works/plans/plan_survey_balloon.png); }

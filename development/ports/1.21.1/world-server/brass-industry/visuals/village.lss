@@ -1,0 +1,51 @@
+.village-panel {
+  flex-grow: 1; flex-basis: 0; min-height: 0; min-width: 0; gap-all: 2;
+}
+.village-controls, .village-pager {
+  flex-direction: row; justify-content: center; align-items: center; flex-shrink: 0; gap-all: 2;
+}
+.village-control:host {
+  min-width: 0; flex-basis: 0; flex-grow: 1; max-width: 60; height: 15;
+  padding-all: 0; align-items: center; justify-content: center;
+  base-background: sprite(create:textures/gui/filters.png, 0, 0, 206, 15, 3, 2, 3, 2) color(#ffa685);
+  hover-background: sprite(create:textures/gui/stock_keeper_categories.png, 32, 0, 192, 16, 3, 2, 3, 2);
+  pressed-background: sprite(create:textures/gui/stock_keeper_categories.png, 32, 0, 192, 16, 3, 2, 3, 2) color(#b2c4d4);
+}
+.village-control .__button_text__, .village-offer .__button_text__, .village-data { display: none; }
+.village-ink, .village-stock {
+  text-color: #fff4dd; text-shadow: true; font-size: 7; adaptive-width: true;
+}
+.village-status {
+  text-color: #493321; text-shadow: false; font-size: 7; adaptive-height: true;
+  text-wrap: wrap; horizontal-align: center; width: 100%; flex-shrink: 0;
+}
+.village-pager { gap-all: 6; }
+.village-grid {
+  flex-direction: row; flex-wrap: wrap; width: 100%; padding-all: 3; padding-right: 8;
+  gap-all: 3; align-content: flex-start; justify-content: center;
+}
+.village-offer:host {
+  width: 100%; max-width: 124; flex-shrink: 0; padding-all: 2; gap-all: 1; height: 50;
+  flex-direction: column; align-items: stretch; justify-content: center;
+  base-background: sprite(create:textures/gui/schedule.png, 13, 0, 226, 15, 3, 3, 3, 3);
+  hover-background: sprite(create:textures/gui/schedule.png, 13, 0, 226, 15, 3, 3, 3, 3) color(#fff3d7);
+  pressed-background: sprite(create:textures/gui/schedule.png, 13, 0, 226, 15, 3, 3, 3, 3) color(#ffe3b3);
+}
+.village-merchant {
+  width: 100%; height: 23; flex-direction: row; gap-all: 3; align-items: center; padding-horizontal: 3;
+  background: sprite(create:textures/gui/filters.png, 0, 0, 206, 15, 3, 2, 3, 2) color(#ffa685);
+}
+.village-face { width: 16; height: 20; flex-shrink: 0; }
+.village-hat { position: absolute; left: 0; top: 0; width: 16; height: 20; }
+.village-nose { position: absolute; left: 6; top: 12; width: 4; height: 8; }
+.village-name {
+  min-width: 0; flex-grow: 1; flex-basis: 0; vertical-align: center;
+  text-color: #fff4dd; text-shadow: true; font-size: 8; text-wrap: wrap; adaptive-height: true;
+}
+.village-quote {
+  width: 100%; height: 22; flex-direction: row; justify-content: center; align-items: center; gap-all: 3;
+  background: sprite(create:textures/gui/stock_keeper.png, 38, 88, 20, 19, 2, 2, 2, 2);
+}
+.village-ghost:host { width: 18; height: 18; flex-shrink: 0; background: none; }
+.trade-short-desk .village-panel { gap-all: 0; }
+.trade-short-desk .village-status { font-size: 6; }
