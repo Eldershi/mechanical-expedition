@@ -1,5 +1,6 @@
-"""Install selected, independently supplied Create plans on a stopped client or server."""
+"""Install selected Create plans and sealed vehicle archives on a stopped client or server."""
 import argparse
+import base64
 import hashlib
 import json
 from pathlib import Path
@@ -9,6 +10,7 @@ from tempfile import NamedTemporaryFile
 
 PORT = Path(__file__).resolve().parents[1]
 TRADE = PORT / "world-server/brass-industry"
+VEHICLES = Path("kubejs/config/expedition_trade_vehicles.json")
 INDEX = Path("kubejs/config/expedition_trade_plans.json")
 CATALOG = Path("kubejs/data/expedition_industry/trade/catalog.json")
 UPLOAD = Path("schematics/uploaded/Expedition_Trade_Office")
@@ -39,9 +41,12 @@ def write(path, data):
         raise OSError(f"Verification failed: {path}")
 
 
-def install(profile, source, server=False, exclude=(), apply=False):
+def install(profile, source, server=False, exclude=(), apply=False, vehicles=None):
     profile = profile.resolve(strict=True)
     source = source.resolve(strict=True)
+    vehicles = vehicles.resolve(strict=True) if vehicles else source
+    vehicle_path = checked(profile, VEHICLES)
+    payloads = {}
     content = checked(profile, CATALOG).read_bytes()
     if content != (TRADE / "overlay" / CATALOG).read_bytes():
         raise ValueError("Install the matching version of the terminal before adding plans")
@@ -70,6 +75,15 @@ def install(profile, source, server=False, exclude=(), apply=False):
         data = original.read_bytes()
         if digest(data) != row["localPlan"]:
             raise ValueError(f"Unexpected template contents: {name}")
+        if row.get("vehicle"):
+            file = checked(vehicles, f"{key}.excraft")
+            if not file.exists():
+                continue
+            archive = file.read_bytes()
+            if (not 0 < len(archive) <= 196608 or not archive.startswith(b"\x1f\x8b")
+                    or digest(archive) != row["vehicle"]):
+                raise ValueError(f"Invalid vehicle archive: {key}")
+            payloads[key] = base64.b64encode(archive).decode("ascii")
         selected[key] = row["localPlan"]
         paths = [UPLOAD / name]
         if not server:
@@ -77,7 +91,13 @@ def install(profile, source, server=False, exclude=(), apply=False):
             image = checked(profile, ART / f"{key}.png")
             if image.exists() and key not in owned:
                 raise ValueError(f"Unmanaged preview: {image}")
-            renders.append((row, image))
+            render_source = source
+            if row.get("vehiclePreview"):
+                render_source = vehicles
+                preview = checked(vehicles, name)
+                if digest(preview.read_bytes()) != row["vehiclePreview"]:
+                    raise ValueError(f"Unexpected preview template: {name}")
+            renders.append((row, render_source, image))
         for rel in paths:
             dest = checked(profile, rel)
             if dest.exists() and digest(dest.read_bytes()) not in (row["localPlan"], owned.get(key)):
@@ -88,16 +108,16 @@ def install(profile, source, server=False, exclude=(), apply=False):
     missing = (set(previous) & known) - set(exclude) - set(selected)
     if missing:
         raise ValueError(f"Previously installed templates missing from source: {sorted(missing)}")
-    print(f"{len(selected)} enabled, {len(rows)-len(selected)} hidden, {len(copies)} templates, {len(renders)} previews")
+    print(f"{len(selected)} enabled, {len(rows)-len(selected)} hidden, {len(payloads)} vehicles, {len(copies)} templates, {len(renders)} previews")
     if not apply:
         return
     if renders:
         from io import BytesIO
         sys.path.insert(0, str(TRADE / "visuals"))
         from trade_plans import diagram
-        for row, path in renders:
+        for row, render_source, path in renders:
             stream = BytesIO()
-            diagram(row, source).save(stream, format="PNG")
+            diagram(row, render_source).save(stream, format="PNG")
             copies[path] = stream.getvalue()
     for path, data in copies.items():
         write(path, data)
@@ -105,6 +125,7 @@ def install(profile, source, server=False, exclude=(), apply=False):
     disabled = {key: value for key, value in owned.items() if key not in selected}
     if disabled:
         selected["_disabled"] = disabled
+    write(vehicle_path, (json.dumps(payloads, sort_keys=True, indent=2) + "\n").encode())
     write(index, (json.dumps(selected, sort_keys=True, indent=2) + "\n").encode())
     print("Verified installed files and enabled the local selection.")
 
@@ -113,6 +134,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--profile", type=Path, required=True)
     parser.add_argument("--source", type=Path, required=True)
+    parser.add_argument("--vehicles", type=Path, help="Directory containing KEY.excraft files (default: source)")
     parser.add_argument("--exclude", action="append", default=[], metavar="KEY")
     parser.add_argument("--server", action="store_true")
     parser.add_argument("--apply", action="store_true")

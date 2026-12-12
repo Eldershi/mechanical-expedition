@@ -28,8 +28,13 @@ global.expeditionPlanFiles = () => {
   }
 }
 const tradeFiles = global.expeditionPlanFiles()
+const tradeVehicles = global.expeditionVehicleFiles()
+function tradeStocked(row) {
+  return (!row.localPlan || tradeFiles[row.key] === row.localPlan) &&
+    (!row.vehicle || typeof tradeVehicles[row.key] === 'string')
+}
 const tradePlanFlags = global.expeditionTradeCatalog.filter(row => row.localPlan)
-  .map(row => tradeFiles[row.key] === row.localPlan ? '1' : '0').join('')
+  .map(row => tradeStocked(row) ? '1' : '0').join('')
 const tradeListingByKey = {}
 global.expeditionTradeCatalog.forEach(row => { tradeListingByKey[row.key] = row })
 const tradeContracts = global.expeditionTradeCatalog.filter(row => row.selector === 'contract')
@@ -121,7 +126,7 @@ function tradeInsert(storage, stack) {
 }
 
 function tradeAvailable(player, row) {
-  if (row.localPlan && tradeFiles[row.key] !== row.localPlan) return 'unavailable'
+  if (!tradeStocked(row)) return 'unavailable'
   if (row.gate) {
     if (!player || !tradeMilestones[row.gate]) return 'restricted'
     let milestone = player.getServer().getAdvancements().get($TradeLocation.parse(tradeMilestones[row.gate]))
@@ -152,6 +157,7 @@ function tradeMetalAccount(server, owner) {
 }
 
 function tradeGoods(row) {
+  if (row.vehicle) return global.expeditionVehicleGoods(row, tradeVehicles[row.key])
   if (row.schematic) return global.expeditionSchematicGoods(row)
   if (row.contents) return Item.of(String(row.item), 1, {'minecraft:container': row.contents})
   return Item.of(String(row.item), Number(row.amount))
@@ -184,8 +190,14 @@ function tradeCatalogPlan(items, player, automated) {
     plan.mode = tradeMode(row)
     plan.batches += entry.count
     if (plan.batches > tradeMaxBatches) return {error: 'limit'}
+    if (row.vehicle) {
+      plan.archiveSize = (plan.archiveSize || 0) + tradeVehicles[row.key].length * entry.count
+      if (plan.archiveSize > 1048576) return {error: 'limit'}
+    }
+    // Build one sealed container per purchase, even for identical vehicles.
+    // Only the server's catalog and verified archive can supply the payload.
     let goods = tradeGoods(row)
-    if (row.localPlan) {
+    if (row.localPlan && !row.vehicle) {
       if (!plan.templates) plan.templates = []
       plan.templates.push({stack: goods, bounds: row.bounds})
     }
@@ -199,7 +211,13 @@ function tradeCatalogPlan(items, player, automated) {
       let selector = row.selector === 'order' ? 'minecraft:paper' : row.selector
       tradeNeed(plan, Item.of(String(selector)), entry.count)
     }
-    for (let n = 0; n < entry.count; n++) plan.goods.push(sale ? cost : goods)
+    for (let n = 0; n < entry.count; n++) {
+      if (n && row.vehicle) {
+        goods = tradeGoods(row)
+        if (!goods || goods.isEmpty()) return {error: 'unavailable'}
+      }
+      plan.goods.push(sale ? cost : goods)
+    }
   }
   return plan
 }

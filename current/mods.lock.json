@@ -2467,8 +2467,8 @@
       "kubejs/assets/expedition/tinkering/materials/legacy_soul_infused.json": "093935144fff8ccd4de5e522ebf3250f4c4ae1c834fa9728bd21f1a8704a03ac",
       "kubejs/assets/expedition_foundry/lang/en_us.json": "867059e5799bde37fc0e54738d5de651b5c5ee6d8c22f23eaef7cfd70ed94322",
       "kubejs/assets/expedition_foundry/lang/zh_cn.json": "55e94220aaf712cc376bca3c85314abaf8fa4c42428f819951213c094e3f41b1",
-      "kubejs/assets/expedition_industry/lang/en_us.json": "bd3aa9aca478defb27f0c882c76480c4d24abbcffad423cc02cd0842960e03d1",
-      "kubejs/assets/expedition_industry/lang/zh_cn.json": "7d85581249d3f6230f839d3c769e26a9ded69ebc0acaa12ded2739b76cbc417c",
+      "kubejs/assets/expedition_industry/lang/en_us.json": "691d8cac7b5746fbad9a684207c8984c3e002c6afd56924203e6aa20d4fed8a4",
+      "kubejs/assets/expedition_industry/lang/zh_cn.json": "f89537bdec39b6fd9f1b5e6d0a36947b153cd7f0ea8b87868b79bb37c37a1521",
       "kubejs/assets/expedition_industry/models/block/alloy_furnace.json": "0bdf6b3003b510ec5261f03fdf76af1a1a891e4992ce5e1719553c3d228f9963",
       "kubejs/assets/expedition_industry/models/block/blasting_compressor.json": "4703a51c7607588bec7c04512de0a96b2d210d147fb92537239819c3c9b5a82d",
       "kubejs/assets/expedition_industry/models/block/condenser.json": "a69126f8710a01e4cec9727455d8f0ed32450a9c5396f32c978463e7979ba538",
@@ -3054,7 +3054,7 @@
       "ldlib2/assets/mbd2/multiblock/satellite_relay.mb": "d15b1d31058f14028682ec826e18ba6bb77a98d4660bb2332f935fabee002184",
       "ldlib2/assets/mbd2/multiblock/shaft_furnace.mb": "de3aca98056b701068b1352203434a11fa5bd617973e02f93478180abcb85530",
       "ldlib2/assets/mbd2/multiblock/space_elevator.mb": "ec993fae4868a36e09e974451da181b8d669e47ac3c3e18b4e7f3933ada8eb82",
-      "ldlib2/assets/mbd2/multiblock/trading_station.mb": "fbe5138c58007c69afd8dc555471c5fb7a72265df2e74e011a5c340310622d52",
+      "ldlib2/assets/mbd2/multiblock/trading_station.mb": "1901d882876e01d4db730570b757b955ac3947a2c63ce04153b0e675ff2e8b2c",
       "ldlib2/assets/mbd2/recipe_type/expedition_alloy_furnace.rt": "4c589c65bee166822f699ab19099c37f251f6f39dc047b05974ed110ab85bcd2",
       "ldlib2/assets/mbd2/recipe_type/expedition_blasting_compressor.rt": "f10b5b2976b8e3f528a2ac45d7a17f8a521034fb49fc5498870fdfc7fbc9fbce",
       "ldlib2/assets/mbd2/recipe_type/expedition_condenser.rt": "cd929a9c716ee5d6a54548dae40c154858e4617e4115256d606b9807305cf7ef",
@@ -6474,11 +6474,11 @@
       "defaultconfigs/createlazytick-server.toml": "a515eec47662978b56706f34a4840968342f8e2a64048b6d7bd26f06a00127bc",
       "config/createlazytick-client.toml": "1adf49badf259596f24118089340445e41f692b05b8f0bdf4181ca07a771a240",
       "kubejs/client_scripts/ExpeditionTradeScreen.js": "22ce0bf461dc3a7e6f014e74f86c6d9ce5f0f1bf3438c4521c7d4f1d179481a0",
-      "kubejs/server_scripts/ExpeditionTradeRecipes.js": "7313ddb68d9a7068ccb0831f8ceec9edd4ff799f19140065b53a78376c9b9e4c",
-      "kubejs/startup_scripts/ExpeditionTradeOrders.js": "a4c80f8d182bb25f28199b323c8ce64059254e6334551ac38c3bc736fe7c4e07",
+      "kubejs/server_scripts/ExpeditionTradeRecipes.js": "2ea4be822f419376ad34c4c8e1f265b80b75235ca6ce72daf0557e0307b51ccf",
+      "kubejs/startup_scripts/ExpeditionTradeOrders.js": "f9fc8963a9b7d6a380eb7d53889fc7ad76a2a2f65612a646b47bc322ce5604a8",
       "kubejs/assets/expedition_industry/models/item/coolant.json": "9d0ff92c58b86f63cbd876391b12b8ccdb909f6a949f24169ede1511f7f7e77d",
       "kubejs/assets/expedition_industry/textures/item/works/coolant.png": "6af5c333d0c232982d979ca3afdb1c6a49b3cf713e1c78446ccaafb481162368",
-      "kubejs/data/expedition_industry/trade/catalog.json": "6d2f488bb7a69b562a068ebf53e0c052230bd81ef4ec5a45c464852c25b8e87e",
+      "kubejs/data/expedition_industry/trade/catalog.json": "e20c6b761fda00ad23f46766799fbb5b742ab5a5cde843ab0c4716d6f7790824",
       "kubejs/assets/expedition_industry/textures/gui/works/dispatch_board.png": "d5204828978d64c7e643d5f344b9c33fb251c122c669c15075d634060b9ef6b2",
       "kubejs/assets/expedition_industry/textures/gui/works/plans/plan_alloy_furnace_andesite.png": "74250562890e30679d14b46a709ed1ee9bfb9f0a3a6b18616e149bcf8501d2fa",
       "kubejs/assets/expedition_industry/textures/gui/works/plans/plan_alloy_furnace_brass.png": "bbd6091d7e9a86d40b4c6aa73d4c2bceb028ed89fe245b3e4d23ec89b26ef2d2",
@@ -6495,8 +6495,8 @@
       "kubejs/assets/expedition_industry/textures/gui/works/plans/plan_survey_balloon.png": "c7189b982d2a2b221f50e0c46c7aa8d9dd8ee9617ad91176baea4c998f1c62a3",
       "kubejs/assets/expedition_industry/textures/gui/works/plans/plan_trading_station.png": "140ecb75aa13c834a695919854f9b01a9aec0597b8b360c695f9e2f5d26e4c36",
       "kubejs/client_scripts/ExpeditionVillagePortraits.js": "4d8c28200279960191d3cd0aca83edba34fb49fdc2064d1412fc8affcc94108b",
-      "kubejs/data/expedition_industry/trade/categories.json": "1785878fc570436873c7636e0ba550662a3cc64f668a4b361db37d1630bd17c9",
-      "kubejs/startup_scripts/ExpeditionTradeExtras.js": "085db5c5a299ca16419f363dc9ffed336efcd21243ae779bbd9b9c082c364a0e",
+      "kubejs/data/expedition_industry/trade/categories.json": "73816480bab4a82302bba125f1a478be62b12cc71d1033e973ffbd511fce922d",
+      "kubejs/startup_scripts/ExpeditionTradeExtras.js": "09340f05dac250a1d216ebc7071b140f99e9f62a7d9b5dfb658d1025e444f390",
       "kubejs/startup_scripts/ExpeditionVillageTrade.js": "a1ecb3b437fd975a0f9bf117a8cbc794eb3668cc886d647866702a5a065b927a",
       "schematics/Expedition_CMI_blasting_compressor.nbt": "0158f8af46571c5e199ccf8f0d0ee3fe7dcca0df10c0979fe025aceaebde836a",
       "schematics/Expedition_CMI_condenser.nbt": "cdeccc4f5c11b05481e0897136167deefb53578bf2e706caf350aa1a87db8d4e",
@@ -6519,7 +6519,12 @@
       "schematics/uploaded/Expedition_Trade_Office/Expedition_CMI_large_difference_engine.nbt": "3519cb16f47c188e5c753e16718e2161ae2c6d22a4c0762042adeed139a05343",
       "schematics/uploaded/Expedition_Trade_Office/Expedition_CMI_shaft_furnace.nbt": "2ca9c3b3a9fb1b4f238b71c5d980d66dd9acd9f0934a38eba565456f15e6c8b9",
       "schematics/uploaded/Expedition_Trade_Office/Expedition_CMI_survey_balloon.nbt": "68b3185edb4e32c32c4d084fc2cca2e57a6ec67f952de20109e20adc80df8cda",
-      "schematics/uploaded/Expedition_Trade_Office/Expedition_CMI_trading_station.nbt": "8392b34707d849369bd2bfa407a232596ec048f099fa2d8be63a1535540689be"
+      "schematics/uploaded/Expedition_Trade_Office/Expedition_CMI_trading_station.nbt": "8392b34707d849369bd2bfa407a232596ec048f099fa2d8be63a1535540689be",
+      "kubejs/data/createpropulsion/neoforge/biome_modifier/add_ore_platinum.json": "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d",
+      "kubejs/data/createpropulsion/neoforge/biome_modifier/add_ore_platinum_buried.json": "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d",
+      "kubejs/data/createpropulsion/neoforge/biome_modifier/add_ore_platinum_large.json": "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d",
+      "kubejs/data/createpropulsion/neoforge/biome_modifier/add_ore_platinum_medium.json": "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d",
+      "kubejs/data/expedition_industry/trade/vehicles.json": "c3baea1fa4b4bfc3020413e15a43cfff4b8e21029c384976fc3036f98443fd23"
     },
     "mods": [
       {
@@ -6705,6 +6710,46 @@
         "sha256": "8dedab797da54560dec2d824d2dce1802d8038151f8905c5dc876dfddb3df3b2",
         "sha512": "b9773b6c3152babcf46735f1fc7ceeb4efd4adfc2c15df348a3da57322d317765be4c44bdccb5bbb7430665496f3af87162a1e704d4eadbf61f580091aea0f30",
         "downloadUrl": "https://cdn.modrinth.com/data/ofdM7yJE/versions/ReqQpW6c/EclipticSeasons-1.21.1-neoforge-0.15.5.1.jar"
+      },
+      {
+        "filename": "create_aeronautics_toolgun-0.3.5.jar",
+        "bytes": 1325372,
+        "sha1": "2753a5248d81ee67efe24815c029d529f7210a67",
+        "sha256": "809983a151b25ac638b813a1ee104fae7966ec1393d6386b6b45f5429207f668",
+        "sha512": "7c0f8c237aa7ddd4829ab5de6c043e714ea699d942812d9bd378e935f4d2deb35a7c2c7d09da4e809548b144977fa92b88b0a275ac05b38f2ed34cc586f32f0d",
+        "downloadUrl": "https://cdn.modrinth.com/data/5fUBLqeW/versions/f2YAbYME/create_aeronautics_toolgun-0.3.5.jar"
+      },
+      {
+        "filename": "create_tweaked_controllers-1.21.1-1.2.7.jar",
+        "bytes": 303343,
+        "sha1": "6358da213d0eff982c3431a8d004a3e912f7957a",
+        "sha256": "eda56263fabfcf4064dbaa8950a7f469775d4457dc807ee84ba29169690fda34",
+        "sha512": "9b2aa5fcf70afd97e2473bb3cd230119d95aeb4f7e7318cb44fd8959add97d0f22cbe660c6d43c9bdb25825b68f9a7a2c11e9c24d55a706bded72bc011ede270",
+        "downloadUrl": "https://cdn.modrinth.com/data/H6bJ8Ju4/versions/csCe2v7f/create_tweaked_controllers-1.21.1-1.2.7.jar"
+      },
+      {
+        "filename": "createpropulsion-1.1.5.jar",
+        "bytes": 1707765,
+        "sha1": "928e9428ee92d07426c296b04a7fffb1e737e290",
+        "sha256": "5525a3a0c8b1c476cbc467d021e9d1492b58c78de31ed269eb04f169d42db0a1",
+        "sha512": "6096c9c5cb220219a0b58b56f9fefd63f8b79a0967d326727b4206d62df1813da73956aeae2fa5b839160a1bb5af8e099726d12d2d93f10e5f157beb85bb9c52",
+        "downloadUrl": "https://cdn.modrinth.com/data/ApkoHNO9/versions/H13U56dc/createpropulsion-1.1.5.jar"
+      },
+      {
+        "filename": "drivebywire-0.3.0.jar",
+        "bytes": 273170,
+        "sha1": "b8b01f1e2d6fad22c3fa5f4a566262edbb9fda16",
+        "sha256": "39a3dfd7b3b26dedb347ac51356a3e3819fd05dfcdd2a7f2c1f18c09a5298ef6",
+        "sha512": "09e5cac69600e20e56a9bb66d2c1fd60ff36906f47b86bc1dc27efb1624c671f61bca3c774e08d2c28b59839a914ac067f4d97b304a5ac543a7c016756a46952",
+        "downloadUrl": "https://cdn.modrinth.com/data/KsqvI0hD/versions/zdSwg9kS/drivebywire-0.3.0.jar"
+      },
+      {
+        "filename": "drivebywire-typewriter-1.0.2.jar",
+        "bytes": 159929,
+        "sha1": "a976ccc9386e91822034efb67b6c081b71e55983",
+        "sha256": "9d861c20e5f8b291067c2755c2a619259489c0606114639baa08ad743007456b",
+        "sha512": "b5f0fd8a8bf7b02a71a21543665349fb0534bc0ed4810ebc3cc70e592e8db939f8a4681cce4fcd9b6d024c5e5269463ae0ed1c20fbe88ba1ade24a6da6072477",
+        "downloadUrl": "https://cdn.modrinth.com/data/lDYpnxit/versions/px0T1v29/drivebywire-typewriter-1.0.2.jar"
       },
       {
         "filename": "expedition-curse-rules-neoforge-1.0.1.jar",
@@ -6940,6 +6985,14 @@
         "sha256": "43fed9b419621c6fd3fe734d13facaf337a05f0936cc144fdd84c13bd1b15105",
         "sha512": "2cab84be4ecd4693410680808d3169fd5b277502677e3b0cd6d770e57cca4d4afe1e6a305687d0c32866cb271b0e8926025cb8ace716ad594b93b3e529dd55f8",
         "downloadUrl": "https://edge.forgecdn.net/files/8706/808/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar"
+      },
+      {
+        "filename": "let_it_walk-0.1.5.jar",
+        "bytes": 730661,
+        "sha1": "2c780a37abc3252e7f03440244aad0ddb3ac90f2",
+        "sha256": "0abb45d5c2d30660dc10b3625d68d5245e03dbb1dece97b39c09d393b994d7fd",
+        "sha512": "96c762ec2128c2dd090aa6df9fc970d008178dbd103324543a0c377e2f9808593395ebbfb83114ea702bbfac53202cea3a5f061fe040db1ed3fbef183a1d6d4f",
+        "downloadUrl": "https://edge.forgecdn.net/files/9540/966/let_it_walk-0.1.5.jar"
       },
       {
         "filename": "lightmanscurrency-1.21-2.3.0.6.jar",
@@ -10745,8 +10798,8 @@
       "kubejs/assets/expedition/tinkering/materials/legacy_soul_infused.json": "093935144fff8ccd4de5e522ebf3250f4c4ae1c834fa9728bd21f1a8704a03ac",
       "kubejs/assets/expedition_foundry/lang/en_us.json": "867059e5799bde37fc0e54738d5de651b5c5ee6d8c22f23eaef7cfd70ed94322",
       "kubejs/assets/expedition_foundry/lang/zh_cn.json": "55e94220aaf712cc376bca3c85314abaf8fa4c42428f819951213c094e3f41b1",
-      "kubejs/assets/expedition_industry/lang/en_us.json": "bd3aa9aca478defb27f0c882c76480c4d24abbcffad423cc02cd0842960e03d1",
-      "kubejs/assets/expedition_industry/lang/zh_cn.json": "7d85581249d3f6230f839d3c769e26a9ded69ebc0acaa12ded2739b76cbc417c",
+      "kubejs/assets/expedition_industry/lang/en_us.json": "691d8cac7b5746fbad9a684207c8984c3e002c6afd56924203e6aa20d4fed8a4",
+      "kubejs/assets/expedition_industry/lang/zh_cn.json": "f89537bdec39b6fd9f1b5e6d0a36947b153cd7f0ea8b87868b79bb37c37a1521",
       "kubejs/assets/expedition_industry/models/block/alloy_furnace.json": "4703a51c7607588bec7c04512de0a96b2d210d147fb92537239819c3c9b5a82d",
       "kubejs/assets/expedition_industry/models/block/blasting_compressor.json": "4703a51c7607588bec7c04512de0a96b2d210d147fb92537239819c3c9b5a82d",
       "kubejs/assets/expedition_industry/models/block/condenser.json": "a69126f8710a01e4cec9727455d8f0ed32450a9c5396f32c978463e7979ba538",
@@ -11321,7 +11374,7 @@
       "ldlib2/assets/mbd2/multiblock/satellite_relay.mb": "d15b1d31058f14028682ec826e18ba6bb77a98d4660bb2332f935fabee002184",
       "ldlib2/assets/mbd2/multiblock/shaft_furnace.mb": "de3aca98056b701068b1352203434a11fa5bd617973e02f93478180abcb85530",
       "ldlib2/assets/mbd2/multiblock/space_elevator.mb": "ec993fae4868a36e09e974451da181b8d669e47ac3c3e18b4e7f3933ada8eb82",
-      "ldlib2/assets/mbd2/multiblock/trading_station.mb": "fbe5138c58007c69afd8dc555471c5fb7a72265df2e74e011a5c340310622d52",
+      "ldlib2/assets/mbd2/multiblock/trading_station.mb": "1901d882876e01d4db730570b757b955ac3947a2c63ce04153b0e675ff2e8b2c",
       "ldlib2/assets/mbd2/recipe_type/expedition_alloy_furnace.rt": "4c589c65bee166822f699ab19099c37f251f6f39dc047b05974ed110ab85bcd2",
       "ldlib2/assets/mbd2/recipe_type/expedition_blasting_compressor.rt": "f10b5b2976b8e3f528a2ac45d7a17f8a521034fb49fc5498870fdfc7fbc9fbce",
       "ldlib2/assets/mbd2/recipe_type/expedition_condenser.rt": "cd929a9c716ee5d6a54548dae40c154858e4617e4115256d606b9807305cf7ef",
@@ -13522,11 +13575,11 @@
       "config/byepregen.toml": "8fe2e65e027e36aaabec07555c13ef98e99e48c8e120443d91ad44e884617e11",
       "config/bons_and_furious.properties": "c58d50857829204b78f49f3a5effab0e188e8d29018254198448ea018a7dfe6e",
       "config/randomoptimization-common.toml": "e0f630250f98f9a5cf10c14a06d981701528e03ef5c72fe62a859c2de7a599f5",
-      "kubejs/server_scripts/ExpeditionTradeRecipes.js": "7313ddb68d9a7068ccb0831f8ceec9edd4ff799f19140065b53a78376c9b9e4c",
-      "kubejs/startup_scripts/ExpeditionTradeOrders.js": "a4c80f8d182bb25f28199b323c8ce64059254e6334551ac38c3bc736fe7c4e07",
-      "kubejs/data/expedition_industry/trade/catalog.json": "6d2f488bb7a69b562a068ebf53e0c052230bd81ef4ec5a45c464852c25b8e87e",
-      "kubejs/data/expedition_industry/trade/categories.json": "1785878fc570436873c7636e0ba550662a3cc64f668a4b361db37d1630bd17c9",
-      "kubejs/startup_scripts/ExpeditionTradeExtras.js": "085db5c5a299ca16419f363dc9ffed336efcd21243ae779bbd9b9c082c364a0e",
+      "kubejs/server_scripts/ExpeditionTradeRecipes.js": "2ea4be822f419376ad34c4c8e1f265b80b75235ca6ce72daf0557e0307b51ccf",
+      "kubejs/startup_scripts/ExpeditionTradeOrders.js": "f9fc8963a9b7d6a380eb7d53889fc7ad76a2a2f65612a646b47bc322ce5604a8",
+      "kubejs/data/expedition_industry/trade/catalog.json": "e20c6b761fda00ad23f46766799fbb5b742ab5a5cde843ab0c4716d6f7790824",
+      "kubejs/data/expedition_industry/trade/categories.json": "73816480bab4a82302bba125f1a478be62b12cc71d1033e973ffbd511fce922d",
+      "kubejs/startup_scripts/ExpeditionTradeExtras.js": "09340f05dac250a1d216ebc7071b140f99e9f62a7d9b5dfb658d1025e444f390",
       "kubejs/startup_scripts/ExpeditionVillageTrade.js": "a1ecb3b437fd975a0f9bf117a8cbc794eb3668cc886d647866702a5a065b927a",
       "schematics/uploaded/Expedition_Trade_Office/Expedition_CMI_alloy_furnace_andesite.nbt": "70ada77bc36f1c0a6a5556c237cbce7d4259a1a485ae69c0bc8a790b7875dc2a",
       "schematics/uploaded/Expedition_Trade_Office/Expedition_CMI_alloy_furnace_brass.nbt": "7356e55c246fa38a1a5c6eb7a17bb5e6033fb8263a709a4143cb6805abf3132c",
@@ -13541,7 +13594,12 @@
       "schematics/uploaded/Expedition_Trade_Office/Expedition_CMI_large_difference_engine.nbt": "3519cb16f47c188e5c753e16718e2161ae2c6d22a4c0762042adeed139a05343",
       "schematics/uploaded/Expedition_Trade_Office/Expedition_CMI_shaft_furnace.nbt": "2ca9c3b3a9fb1b4f238b71c5d980d66dd9acd9f0934a38eba565456f15e6c8b9",
       "schematics/uploaded/Expedition_Trade_Office/Expedition_CMI_survey_balloon.nbt": "68b3185edb4e32c32c4d084fc2cca2e57a6ec67f952de20109e20adc80df8cda",
-      "schematics/uploaded/Expedition_Trade_Office/Expedition_CMI_trading_station.nbt": "8392b34707d849369bd2bfa407a232596ec048f099fa2d8be63a1535540689be"
+      "schematics/uploaded/Expedition_Trade_Office/Expedition_CMI_trading_station.nbt": "8392b34707d849369bd2bfa407a232596ec048f099fa2d8be63a1535540689be",
+      "kubejs/data/createpropulsion/neoforge/biome_modifier/add_ore_platinum.json": "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d",
+      "kubejs/data/createpropulsion/neoforge/biome_modifier/add_ore_platinum_buried.json": "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d",
+      "kubejs/data/createpropulsion/neoforge/biome_modifier/add_ore_platinum_large.json": "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d",
+      "kubejs/data/createpropulsion/neoforge/biome_modifier/add_ore_platinum_medium.json": "2b925da45ae9ccc37f6f5ae1fd1f62fb64d9155a6df14a5d44e9d3ab6538cf9d",
+      "kubejs/data/expedition_industry/trade/vehicles.json": "c3baea1fa4b4bfc3020413e15a43cfff4b8e21029c384976fc3036f98443fd23"
     },
     "mods": [
       {
@@ -13703,6 +13761,51 @@
         "sha256": "8dedab797da54560dec2d824d2dce1802d8038151f8905c5dc876dfddb3df3b2",
         "sha512": "b9773b6c3152babcf46735f1fc7ceeb4efd4adfc2c15df348a3da57322d317765be4c44bdccb5bbb7430665496f3af87162a1e704d4eadbf61f580091aea0f30",
         "downloadUrl": "https://cdn.modrinth.com/data/ofdM7yJE/versions/ReqQpW6c/EclipticSeasons-1.21.1-neoforge-0.15.5.1.jar"
+      },
+      {
+        "filename": "create_aeronautics_toolgun-0.3.5.jar",
+        "bytes": 1325372,
+        "sha1": "2753a5248d81ee67efe24815c029d529f7210a67",
+        "sha256": "809983a151b25ac638b813a1ee104fae7966ec1393d6386b6b45f5429207f668",
+        "sha512": "7c0f8c237aa7ddd4829ab5de6c043e714ea699d942812d9bd378e935f4d2deb35a7c2c7d09da4e809548b144977fa92b88b0a275ac05b38f2ed34cc586f32f0d",
+        "downloadUrl": "https://cdn.modrinth.com/data/5fUBLqeW/versions/f2YAbYME/create_aeronautics_toolgun-0.3.5.jar",
+        "serverDownload": true
+      },
+      {
+        "filename": "create_tweaked_controllers-1.21.1-1.2.7.jar",
+        "bytes": 303343,
+        "sha1": "6358da213d0eff982c3431a8d004a3e912f7957a",
+        "sha256": "eda56263fabfcf4064dbaa8950a7f469775d4457dc807ee84ba29169690fda34",
+        "sha512": "9b2aa5fcf70afd97e2473bb3cd230119d95aeb4f7e7318cb44fd8959add97d0f22cbe660c6d43c9bdb25825b68f9a7a2c11e9c24d55a706bded72bc011ede270",
+        "downloadUrl": "https://cdn.modrinth.com/data/H6bJ8Ju4/versions/csCe2v7f/create_tweaked_controllers-1.21.1-1.2.7.jar",
+        "serverDownload": true
+      },
+      {
+        "filename": "createpropulsion-1.1.5.jar",
+        "bytes": 1707765,
+        "sha1": "928e9428ee92d07426c296b04a7fffb1e737e290",
+        "sha256": "5525a3a0c8b1c476cbc467d021e9d1492b58c78de31ed269eb04f169d42db0a1",
+        "sha512": "6096c9c5cb220219a0b58b56f9fefd63f8b79a0967d326727b4206d62df1813da73956aeae2fa5b839160a1bb5af8e099726d12d2d93f10e5f157beb85bb9c52",
+        "downloadUrl": "https://cdn.modrinth.com/data/ApkoHNO9/versions/H13U56dc/createpropulsion-1.1.5.jar",
+        "serverDownload": true
+      },
+      {
+        "filename": "drivebywire-0.3.0.jar",
+        "bytes": 273170,
+        "sha1": "b8b01f1e2d6fad22c3fa5f4a566262edbb9fda16",
+        "sha256": "39a3dfd7b3b26dedb347ac51356a3e3819fd05dfcdd2a7f2c1f18c09a5298ef6",
+        "sha512": "09e5cac69600e20e56a9bb66d2c1fd60ff36906f47b86bc1dc27efb1624c671f61bca3c774e08d2c28b59839a914ac067f4d97b304a5ac543a7c016756a46952",
+        "downloadUrl": "https://cdn.modrinth.com/data/KsqvI0hD/versions/zdSwg9kS/drivebywire-0.3.0.jar",
+        "serverDownload": true
+      },
+      {
+        "filename": "drivebywire-typewriter-1.0.2.jar",
+        "bytes": 159929,
+        "sha1": "a976ccc9386e91822034efb67b6c081b71e55983",
+        "sha256": "9d861c20e5f8b291067c2755c2a619259489c0606114639baa08ad743007456b",
+        "sha512": "b5f0fd8a8bf7b02a71a21543665349fb0534bc0ed4810ebc3cc70e592e8db939f8a4681cce4fcd9b6d024c5e5269463ae0ed1c20fbe88ba1ade24a6da6072477",
+        "downloadUrl": "https://cdn.modrinth.com/data/lDYpnxit/versions/px0T1v29/drivebywire-typewriter-1.0.2.jar",
+        "serverDownload": true
       },
       {
         "filename": "expedition-l2-spawn-neoforge-1.0.0.jar",
@@ -13923,6 +14026,15 @@
         "sha256": "43fed9b419621c6fd3fe734d13facaf337a05f0936cc144fdd84c13bd1b15105",
         "sha512": "2cab84be4ecd4693410680808d3169fd5b277502677e3b0cd6d770e57cca4d4afe1e6a305687d0c32866cb271b0e8926025cb8ace716ad594b93b3e529dd55f8",
         "downloadUrl": "https://edge.forgecdn.net/files/8706/808/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar"
+      },
+      {
+        "filename": "let_it_walk-0.1.5.jar",
+        "bytes": 730661,
+        "sha1": "2c780a37abc3252e7f03440244aad0ddb3ac90f2",
+        "sha256": "0abb45d5c2d30660dc10b3625d68d5245e03dbb1dece97b39c09d393b994d7fd",
+        "sha512": "96c762ec2128c2dd090aa6df9fc970d008178dbd103324543a0c377e2f9808593395ebbfb83114ea702bbfac53202cea3a5f061fe040db1ed3fbef183a1d6d4f",
+        "downloadUrl": "https://edge.forgecdn.net/files/9540/966/let_it_walk-0.1.5.jar",
+        "serverDownload": true
       },
       {
         "filename": "lightmanscurrency-1.21-2.3.0.6.jar",

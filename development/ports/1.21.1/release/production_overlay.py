@@ -59,8 +59,12 @@ for name in ("kubejs/startup_scripts/ExpeditionBrassIndustryItems.js",
              "kubejs/startup_scripts/ExpeditionVillageTrade.js",
              "kubejs/data/expedition_industry/trade/categories.json",
              "kubejs/server_scripts/ExpeditionTradeRecipes.js",
+             "kubejs/data/expedition_industry/trade/vehicles.json",
              "kubejs/data/expedition_industry/trade/catalog.json"):
     SHARED[Path(name)] = BRASS / name
+for suffix in ("", "_buried", "_large", "_medium"):
+    modifier = Path(f"kubejs/data/createpropulsion/neoforge/biome_modifier/add_ore_platinum{suffix}.json")
+    SHARED[modifier] = BRASS / modifier
 TRADE_CONTROLLER = Path("kubejs/data/expedition_industry/recipe/controller/trading_station_early.json")
 SHARED[TRADE_CONTROLLER] = BRASS / TRADE_CONTROLLER
 for name in ("lightmanscurrency-common.txt", "lightmanscurrency-server.txt"):
@@ -134,7 +138,7 @@ SHARED.update(INDUSTRIAL_DEFINITIONS)
 # for printing. An integrated server also needs the uploaded copy.
 TRADE_CATALOG = BRASS / "kubejs/data/expedition_industry/trade/catalog.json"
 for row in json.loads(TRADE_CATALOG.read_text(encoding="utf-8")):
-    if row["item"] != "create:schematic" or row.get("localPlan"):
+    if not row.get("schematic") or row.get("localPlan"):
         continue
     name = row["schematic"]
     if not re.fullmatch(r"Expedition_CMI_[a-z0-9_]+\.nbt", name):

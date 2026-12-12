@@ -1,6 +1,9 @@
 """Verify that the installed art definitions preserve assembly and machine behavior."""
 
+import base64
 from copy import deepcopy
+import gzip
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -105,6 +108,16 @@ def check_trade_catalog(template):
         ], page
     keys = {row["key"] for row in catalog}
     assert len(keys) == len(catalog)
+    standard = json.loads((folder / "vehicles.json").read_text())
+    assert set(standard) == {row["key"] for row in catalog if row.get("vehicle") and not row.get("localPlan")}
+    for row in catalog:
+        if row.get("vehiclePreview"):
+            assert row.get("vehicle") and row.get("localPlan")
+            assert re.fullmatch(r"[a-f0-9]{64}", row["vehiclePreview"])
+        if row["key"] in standard:
+            archive = base64.b64decode(standard[row["key"]], validate=True)
+            assert len(archive) <= 196608 and gzip.decompress(archive)
+            assert hashlib.sha256(archive).hexdigest() == row["vehicle"]
     assert {key.removeprefix("trade-product-") for key in ids if key.startswith("trade-product-")} == keys
     for row in catalog:
         key = row["key"]
@@ -119,11 +132,17 @@ def check_trade_catalog(template):
         assert ("trade-drawing" in card["classes"]) == bool(row.get("schematic")), key
         assert (f"trade-plan-{key}" in liner["classes"]) == bool(row.get("schematic")), key
         assert ("trade-hidden" in card["classes"]) == bool(row.get("localPlan")), key
+        if row.get("vehicle"):
+            assert row["category"] == "vehicles" and row["item"] == "create_aeronautics_toolgun:disposable_vehicle_container"
+            assert re.fullmatch(r"[a-f0-9]{64}", row["vehicle"]), key
+            assert row["amount"] == 1 and 0 < row["price"] <= 64
+        elif row.get("schematic"):
+            assert row["category"] == "blueprints" and row["item"] == "create:schematic"
         if row.get("localPlan"):
             assert re.fullmatch(r"[a-f0-9]{64}", row["localPlan"]), key
             assert row["schematic"] == f"Expedition_CMI_{key}.nbt"
             assert row["category"] in ("blueprints", "vehicles") and row["selector"] == "order"
-            assert row["item"] == "create:schematic" and row["amount"] == 1
+            assert row["amount"] == 1
             assert len(row["bounds"]) == 3 and all(0 < n <= 512 for n in row["bounds"])
             assert 0 < row["price"] <= 64
         assert ("trade-contract" in card["classes"]) == bool(customer) == (row["selector"] == "contract"), key

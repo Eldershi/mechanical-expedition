@@ -350,6 +350,81 @@
       }
     },
     {
+      "path": "mods/create_aeronautics_toolgun-0.3.5.jar",
+      "hashes": {
+        "sha1": "2753a5248d81ee67efe24815c029d529f7210a67",
+        "sha512": "7c0f8c237aa7ddd4829ab5de6c043e714ea699d942812d9bd378e935f4d2deb35a7c2c7d09da4e809548b144977fa92b88b0a275ac05b38f2ed34cc586f32f0d"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/5fUBLqeW/versions/f2YAbYME/create_aeronautics_toolgun-0.3.5.jar"
+      ],
+      "fileSize": 1325372,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/create_tweaked_controllers-1.21.1-1.2.7.jar",
+      "hashes": {
+        "sha1": "6358da213d0eff982c3431a8d004a3e912f7957a",
+        "sha512": "9b2aa5fcf70afd97e2473bb3cd230119d95aeb4f7e7318cb44fd8959add97d0f22cbe660c6d43c9bdb25825b68f9a7a2c11e9c24d55a706bded72bc011ede270"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/H6bJ8Ju4/versions/csCe2v7f/create_tweaked_controllers-1.21.1-1.2.7.jar"
+      ],
+      "fileSize": 303343,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/createpropulsion-1.1.5.jar",
+      "hashes": {
+        "sha1": "928e9428ee92d07426c296b04a7fffb1e737e290",
+        "sha512": "6096c9c5cb220219a0b58b56f9fefd63f8b79a0967d326727b4206d62df1813da73956aeae2fa5b839160a1bb5af8e099726d12d2d93f10e5f157beb85bb9c52"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ApkoHNO9/versions/H13U56dc/createpropulsion-1.1.5.jar"
+      ],
+      "fileSize": 1707765,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/drivebywire-0.3.0.jar",
+      "hashes": {
+        "sha1": "b8b01f1e2d6fad22c3fa5f4a566262edbb9fda16",
+        "sha512": "09e5cac69600e20e56a9bb66d2c1fd60ff36906f47b86bc1dc27efb1624c671f61bca3c774e08d2c28b59839a914ac067f4d97b304a5ac543a7c016756a46952"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/KsqvI0hD/versions/zdSwg9kS/drivebywire-0.3.0.jar"
+      ],
+      "fileSize": 273170,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/drivebywire-typewriter-1.0.2.jar",
+      "hashes": {
+        "sha1": "a976ccc9386e91822034efb67b6c081b71e55983",
+        "sha512": "b5f0fd8a8bf7b02a71a21543665349fb0534bc0ed4810ebc3cc70e592e8db939f8a4681cce4fcd9b6d024c5e5269463ae0ed1c20fbe88ba1ade24a6da6072477"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/lDYpnxit/versions/px0T1v29/drivebywire-typewriter-1.0.2.jar"
+      ],
+      "fileSize": 159929,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
       "path": "mods/ExplorersCompass-1.21.1-3.4.0-neoforge.jar",
       "hashes": {
         "sha1": "9f62af344988a6e2d855b113e61cf0e1611c7e0f",
@@ -719,6 +794,21 @@
         "https://edge.forgecdn.net/files/8706/808/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar"
       ],
       "fileSize": 73371084,
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      }
+    },
+    {
+      "path": "mods/let_it_walk-0.1.5.jar",
+      "hashes": {
+        "sha1": "2c780a37abc3252e7f03440244aad0ddb3ac90f2",
+        "sha512": "96c762ec2128c2dd090aa6df9fc970d008178dbd103324543a0c377e2f9808593395ebbfb83114ea702bbfac53202cea3a5f061fe040db1ed3fbef183a1d6d4f"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/9540/966/let_it_walk-0.1.5.jar"
+      ],
+      "fileSize": 730661,
       "env": {
         "client": "required",
         "server": "unsupported"
