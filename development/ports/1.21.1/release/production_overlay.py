@@ -14,6 +14,7 @@ INDUSTRY = PORT / "industry"
 MATERIALS = PORT / "cmi-materials"
 BRASS = PORT / "world-server/brass-industry/overlay"
 DEPOSITS = PORT / "world-server/deposits/overlay"
+ALEX_CAVES = PORT / "world-server/alex-caves/overlay"
 ITEM_COMPATIBILITY = PORT / "world-server/item-compatibility/overlay"
 RADAR = PORT / "radar-mbd2"
 RECIPE_TYPES = PORT / "world-server/brass-industry/recipe-types"
@@ -75,6 +76,11 @@ SHARED[RADAR_RECIPES] = RADAR / RADAR_RECIPES
 SHARED.update({
     source.relative_to(DEPOSITS): source
     for source in sorted((DEPOSITS / "kubejs").rglob("*"))
+    if source.is_file()
+})
+SHARED.update({
+    source.relative_to(ALEX_CAVES): source
+    for source in sorted((ALEX_CAVES / "kubejs").rglob("*"))
     if source.is_file()
 })
 SHARED.update({

@@ -20,6 +20,8 @@ python3 build.py --java /path/to/java --server /path/to/server \
 - `village-tree-lookup` uses the current generation region for Villages & Pillages' witch village tree checks. Install it alongside `structure-lookup` on the dedicated server and on the client for local worlds.
 - `alpine` applies the Expedition mountain temperature and surface rules. Its placement modifier can enforce the treeline on selected tree features.
 
+The shared KubeJS data overlay registers six cave dimensions under `expedition_caves`. The dimension types and noise settings use data from [Dimensions of Alex's Caves 1.0.0 for NeoForge](https://modrinth.com/mod/dimensions-of-alexs-caves-unofficial-port/version/rhCvAg77) and retain the [upstream MIT notice](alex-caves/overlay/kubejs/data/expedition_caves/license.txt). Biomes and their spawn tables resolve from the installed Alex's Caves mod. For example, `/execute in expedition_caves:magnetic_caves run locate biome alexscaves:magnetic_caves` checks the magnetic cave dimension.
+
 Compile `twilight/tests/TwilightIntegrationProbe.java` as test-only mod `expedition_twilight_integration_probe` against the target loader, Twilight Forest, and the Twilight adapter. In a disposable copy, run `expeditionspecialboss generate`, then save and stop. Set the Naga courtyard frequency to `1e-12` in that copy's config and restart. Run `expeditionspecialboss reopen` to check that the saved courtyard still resolves through native structure search from an unloaded chunk. Each command reports `EXPEDITION_SPECIAL_BOSS_PASS` on success.
 
 Build the Alpine tree placement overlay from the candidate's installed mod JARs and the installed Minecraft server's `server-*-extra.jar` under `libraries/net/minecraft/server`.
