@@ -1,5 +1,7 @@
 # Client adapters for NeoForge 1.21.1
 
+The optional `metal-depth` adapter targets Metal Upscaler 0.5.0 on macOS. When the world and output buffers differ in size, it calls the mod's depth shader with Minecraft 1.21.1's conventional depth direction. It preserves texture and scissor state and leaves the mod's normal path available if the shader fails. Build it explicitly for the [Apple Silicon client profiles](../release/README.md#客户端渲染选装包) with the original Metal Upscaler JAR in the compilation classpath. The default adapter build excludes this optional dependency.
+
 Build the spell Ponder adapter with `build.py --adapter spells` and install the resulting JAR on the client. Both the client and dedicated server need Iron's Spells 'n Spellbooks and Iron's Spells 'n Spellbooks Ponder. The client adapter uses the Ponder API provided by the spell preview mod.
 
 The native Ponder index shows enabled spell schools as school-specific scrolls. Each school opens a paginated grid with spell icons. In the preview, the bottom-left spell icon opens the school index, the projection fills the scene area, and the right-hand panel shows casting parameters.

@@ -1,0 +1,34 @@
+{
+  "ggtu": {
+    "path": "mods/NeoForgeGGTU-1.2.4+mc1.21.1.jar",
+    "downloadUrl": "https://cdn.modrinth.com/data/yUGpMO4t/versions/uDBJlPvC/NeoForgeGGTU-1.2.4%2Bmc1.21.1.jar",
+    "bytes": 3023444,
+    "sha1": "c7f04207659ab1a313df7a4204b9e1555eb1c85b",
+    "sha256": "852d086cd8d16233d3b9d1e6ac3254dfd377f0777fce1932d9525c21756b225a",
+    "sha512": "1644c649574117f64ad2e4a5209351b0e5025c2dc8a060e45e96cea0460688152f30da44226c27c0e40da4d63452007c25446d32f35403645e28ff2ac1d218b6"
+  },
+  "sr": {
+    "path": "mods/super_resolution-neoforge-1.21..1.21.1-0.9.2-alpha.2+opengl.jar",
+    "downloadUrl": "https://edge.forgecdn.net/files/9043/248/super_resolution-neoforge-1.21..1.21.1-0.9.2-alpha.2%2Bopengl.jar",
+    "bytes": 33461153,
+    "sha1": "6813ed793821a7cde86cb61f6f34bc158426e3c9",
+    "sha256": "a5b93280a8ce0ad1e5d51937a42f56fe9396a761912cb2eb80056c725118aeae",
+    "sha512": "006af00f35fa7ea2c4fb04228569f5b7190924ab0fba4c26366ddc50d276273c1481ef5df4696524c77ed89840b1edf6ef3685a67f4f5060935c50dfdd8e5615"
+  },
+  "dlss": {
+    "path": "config/super_resolution/libraries/nvngx_dlss.dll",
+    "downloadUrl": "https://raw.githubusercontent.com/NVIDIA/DLSS/v310.9.16/lib/Windows_x86_64/rel/nvngx_dlss.dll",
+    "bytes": 58956912,
+    "sha1": "bb1583a55f8d769fe882de69ed60c3b3ab3c5680",
+    "sha256": "d00b5b0ab29c3ca101b70c3a5ecb3a01b7ef33766a3383a28a18623083e6123e",
+    "sha512": "0e1fbd01ef2374f68e6ff8728f8b394279e58670c02d1f2aadbc8927db97476eb7bc8dca2a3dfd17d13789e6b5ef101850dec836a7fda3e67d379d4a34dfae7d"
+  },
+  "metal": {
+    "path": "mods/MetalUpscaler-neoforge-0.5.0+mc1.21.1.jar",
+    "downloadUrl": "https://edge.forgecdn.net/files/9049/617/MetalUpscaler-neoforge-0.5.0%2Bmc1.21.1.jar",
+    "bytes": 35218210,
+    "sha1": "4e1b5843b41cc902dae01268e321d4cb42a08a4b",
+    "sha256": "30168fb9ca7b303504c1b61fbf84a16648cfed6896f76144c46e46ad0bf0564e",
+    "sha512": "09bf000391da4054a4806451736814eac94bbb757572affbf6878b28b4a8da2fad168c85bf5ee67931da3ea84ab12001a05b4232d712dc70d9bed5e317d01325"
+  }
+}

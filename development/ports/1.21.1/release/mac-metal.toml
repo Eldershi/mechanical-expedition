@@ -1,0 +1,10 @@
+[render_scale]
+preset = "QUALITY"
+filter = "METALFX"
+dynamic = false
+
+[macos]
+disable_with_shaders_and_distant_horizons = true
+
+[macos.experimental]
+frame_generation = false

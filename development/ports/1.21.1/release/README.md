@@ -10,6 +10,33 @@ Minecraft 1.21.1、NeoForge 21.1.267、Java 21。构建进入 `migration/1.21.1-
 
 服务端覆盖层含 `server-mod-downloads.json` 时，解包后在服务端目录运行 `python3 install-server-mods.py`。脚本从锁定的官方来源获取模组，验证文件大小和 SHA-256，同时验证已存在的同名文件。
 
+### 客户端渲染选装包
+
+标准包沿用原生分辨率。选装包使用同版服务器，单独导入新实例。需要回退时切回标准实例。根据硬件手动选择一个配置，避免把两套帧生成模组装进同一客户端。
+
+| 构建名 | 适用设备 | 世界画面 | 帧生成 |
+| --- | --- | --- | --- |
+| `mac-metal` | Apple Silicon | MetalFX 空间超分，单轴约 67% | 关闭 |
+| `mac-metal-fg` | 支持 MetalFX 帧插值的 Apple Silicon | MetalFX 时间超分，单轴约 67% | MetalFX 2× |
+| `windows-rtx` | Windows x64、NVIDIA RTX | DLSS 1.40×，预设 K | GGTU 2× 画质 |
+| `windows-fsr2` | 其他兼容的 Windows x64 显卡 | FSR 2 1.40× | GGTU 2× 画质 |
+
+Mac 版使用 [Metal Upscaler 0.5.0](https://www.curseforge.com/minecraft/mc-mods/metal-upscaler/files/9049617)，界面按屏幕分辨率绘制。默认关闭光影，开启光影后的远景合成效果待验证。调整渲染比例后重启客户端。插帧属于实验选项，开启时关闭 Gnetum 界面缓存。原生帧率已接近刷新率时，建议使用标准包。
+
+Windows 版采用天空开拓者 0.2.4 优化助手 2.2 的画质档，启用 Photon SR、[Super Resolution OpenGL](https://www.curseforge.com/minecraft/mc-mods/super-resolution/files/9043248) 和 [GGTU 1.2.4](https://modrinth.com/mod/ggtu/version/uDBJlPvC)。SR 负责超分，OpenGL 呈现，SR 内置帧生成关闭。GGTU 负责异步插帧，默认按 Shift+G 切换。光影增加负载，插帧无法提高游戏逻辑速度。Windows 运行效果待实机验证。
+
+从同一检出的标准 MRPACK 构建。Mac 适配器编译时，模组目录需要包含原版 Metal Upscaler，库目录需要包含 Minecraft、NeoForge、Mixin、SLF4J 和 LWJGL，可重复传入 `--libraries`。Windows 构建需要作者的原始优化助手 ZIP。工具只读取并校验其中的 Photon SR、预设和 lesiry 的两个 MIT 兼容模组。启动器下载其余模组和 RTX 所需的 NVIDIA 运行库。
+
+```sh
+cd development/ports/1.21.1
+python3 client/build.py --adapter metal-depth --java-home <jdk21> --mods <mods> --libraries <libraries> --output <build>
+python3 release/render_profiles.py <base.mrpack> mac-metal --adapter <build>/expedition-metal-depth-neoforge-1.0.0.jar --output <output>
+python3 release/render_profiles.py <base.mrpack> windows-rtx --helper <helper-2.2-x64.zip> --output <output>
+python3 release/test_render_profiles.py
+```
+
+同平台的另一档使用表中对应的构建名。构建工具检查标准包文件清单和哈希，保留服务端配套版本，选装标记写入客户端的 Modrinth 索引。
+
 ### 同步本地客户端
 
 每次更新开发分支后，在本地发布工作树执行 `git pull --ff-only`，核对 `HEAD` 与远端跟踪提交一致。提交包含游戏内容时，关闭本机测试客户端并运行同一检出中的更新工具。

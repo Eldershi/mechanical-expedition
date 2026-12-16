@@ -13,6 +13,15 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 ROOT = Path(__file__).resolve().parent
 VERSION = "1.0.0"
 ADAPTERS = {
+    "metal-depth": {
+        "id": "expedition_metal_depth",
+        "filename": "expedition-metal-depth",
+        "name": "Expedition Metal Depth",
+        "package": "expedition.metal",
+        "mixins": ["MetalDepthMixin"],
+        "deps": {"metalupscaler": "0.5.0"},
+        "optional": True,
+    },
     "stock": {
         "id": "expedition_stock_keeper_tooltip_fix",
         "filename": "expedition-stock-keeper-tooltip-fix",
@@ -231,7 +240,7 @@ def main():
     args.output.mkdir(parents=True, exist_ok=True)
     libraries = [jar for root in args.libraries for jar in sorted(root.rglob("*.jar"))]
     classpath = sorted(args.mods.glob("*.jar")) + libraries
-    for name in args.adapter or ADAPTERS:
+    for name in args.adapter or [key for key, spec in ADAPTERS.items() if not spec.get("optional")]:
         adapter = ADAPTERS[name]
         with TemporaryDirectory() as temp:
             work = Path(temp)
