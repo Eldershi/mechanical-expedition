@@ -52,6 +52,8 @@ MODULES = {
     "structure-lookup": ("expedition_structure_lookup", "1.0.0", "Expedition Worldgen Structure Lookup",
                          "expedition.structurelookup.mixin", ["FeatureDependenciesMixin",
                                                                "WorldGenRegionAccess", "InStructurePredicateMixin"]),
+    "tick-stalls": ("expedition_tick_stalls", "1.0.0", "Expedition Tick Stall Fixes",
+                    "expedition.tickstalls.mixin", ["IdlePhysicsMixin", "VariantSyncMixin"]),
     "twilight": ("expedition_worldgen_compat", "1.1.1", "Expedition Twilight Landmarks",
                  "expedition.twilight.mixin", ["MagicMapMixin", "LocateMixin"]),
     "village-tree-lookup": ("expedition_village_tree_lookup", "1.0.0", "Expedition Village Tree Lookup",
@@ -113,6 +115,10 @@ ITEM_COMPATIBILITY_DEPENDENCIES = (
     ("create_dragons_plus", "[1.11.9]", "CreateDragonsPlus-1.11.9.jar"),
     ("fastsuite", "[6.0.7]", "FastSuite-1.21.1-6.0.7.jar"),
 )
+TICK_STALL_DEPENDENCIES = (
+    ("sable", "[2.0.6]", "sable-neoforge-1.21.1-2.0.6.jar"),
+    ("teallib", "[1.3.teal]", "teallib-1.3.teal.jar"),
+)
 TWILIGHT_POLICY = HERE.parents[2] / "clients/cmi-expedition/tools/compat/BossDensityPolicy.java"
 TWILIGHT_CONFIG = HERE.parents[2] / "servers/cmi-expedition/deployment/config/expedition-boss-density.json"
 
@@ -162,6 +168,8 @@ def build(module, java, cp, output, mods, space_proof=False):
         cp += os.pathsep + os.pathsep.join(str(mods / jar) for _, _, jar in CURSE_DEPENDENCIES)
     if module == "guide-tome":
         cp += os.pathsep + os.pathsep.join(str(mods / jar) for _, _, jar in GUIDE_DEPENDENCIES)
+    if module == "tick-stalls":
+        cp += os.pathsep + os.pathsep.join(str(mods / jar) for _, _, jar in TICK_STALL_DEPENDENCIES)
     with tempfile.TemporaryDirectory() as temp:
         classes = Path(temp)
         if module in {"sift-compat", "beyond-compat"}:
@@ -171,7 +179,7 @@ def build(module, java, cp, output, mods, space_proof=False):
                 library = classes / "MixinSquared.jar"
                 library.write_bytes(jar.read("META-INF/jars/MixinSquared-0.3.8.jar"))
             cp += os.pathsep + str(library)
-        if module == "village-tree-lookup":
+        if module in {"village-tree-lookup", "tick-stalls"}:
             neo_api, = (Path(path) for path in cp.split(os.pathsep)
                         if Path(path).name.startswith("neoforge-") and path.endswith("-universal.jar"))
             with ZipFile(neo_api) as neo:
@@ -238,6 +246,8 @@ side="{side}"
             module_dependencies = CURSE_DEPENDENCIES
         if module == "guide-tome":
             module_dependencies = GUIDE_DEPENDENCIES
+        if module == "tick-stalls":
+            module_dependencies = TICK_STALL_DEPENDENCIES
         if module == "village-tree-lookup":
             module_dependencies.append(("expedition_structure_lookup", "[1.0.0,2)", ""))
         if module == "sift-compat":

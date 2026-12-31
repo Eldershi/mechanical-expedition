@@ -6799,6 +6799,13 @@
         "sha512": "9201af26edf339699d78b8c8fcf496c3aa43ae87d766fd7ac348ac47ea40e4d5dcf96bafc7bb90e70f427629e26afdcce3bb2b59ebc395e530be32e3eebcd38a"
       },
       {
+        "filename": "expedition-tick-stalls-neoforge-1.0.0.jar",
+        "bytes": 3204,
+        "sha1": "114cc16cc5527cc0d6eec04d72940af6636af6f6",
+        "sha256": "c1c3e286c59a85a5faab524ce583fcf62185b9e735251e30a39403ade6d94570",
+        "sha512": "55cf60b1af75985a52242743db68539159a84f2daa3af2b929c8ce96b631f40d7fbcbd1cd6ac91cd23ec559b44fb5f2a6161e5f915a252731313bf0bc28b9569"
+      },
+      {
         "filename": "expedition-sift-compat-neoforge-1.0.0.jar",
         "bytes": 4210,
         "sha1": "cd889ba01377486fc0778f80a69fc8681bb29cbb",
@@ -13865,6 +13872,13 @@
         "sha1": "76eb73affbaeb90369b1dde64a74302d3acb69e8",
         "sha256": "e7163c5073caf9a4480ecc784996860fe5aba7df3a9f0afdd09c3b9acb074b18",
         "sha512": "9201af26edf339699d78b8c8fcf496c3aa43ae87d766fd7ac348ac47ea40e4d5dcf96bafc7bb90e70f427629e26afdcce3bb2b59ebc395e530be32e3eebcd38a"
+      },
+      {
+        "filename": "expedition-tick-stalls-neoforge-1.0.0.jar",
+        "bytes": 3204,
+        "sha1": "114cc16cc5527cc0d6eec04d72940af6636af6f6",
+        "sha256": "c1c3e286c59a85a5faab524ce583fcf62185b9e735251e30a39403ade6d94570",
+        "sha512": "55cf60b1af75985a52242743db68539159a84f2daa3af2b929c8ce96b631f40d7fbcbd1cd6ac91cd23ec559b44fb5f2a6161e5f915a252731313bf0bc28b9569"
       },
       {
         "filename": "expedition-sift-compat-neoforge-1.0.0.jar",
