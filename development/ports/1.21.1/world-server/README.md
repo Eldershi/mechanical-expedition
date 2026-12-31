@@ -21,6 +21,17 @@ python3 build.py --java /path/to/java --server /path/to/server \
 - `tick-stalls` skips Sable's native physics step in dimensions with no vehicle, rope or other simulated object, and lets TealLib assign block variants without waiting for neighboring chunks to load. Install it on the dedicated server and on the client for local worlds. The idle-step condition follows the MIT-licensed [sable-lag-fix](https://github.com/laur221/sable-lag-fix).
 - `alpine` applies the Expedition mountain temperature and surface rules. Its placement modifier can enforce the treeline on selected tree features.
 
+### Updating a mod that an adapter pins
+
+Most adapters accept only the exact mod versions listed in `build.py` (`PINNED_MODS`). The game stops at startup when an installed version differs. When updating one of these mods, for example Sable or TealLib for `tick-stalls`:
+
+1. Set the new version and JAR name in `build.py`.
+2. Compare the classes and methods named in the adapter's mixins with the new mod version, and adjust the source where they changed. Drop a fix that the mod now includes.
+3. Raise the adapter version in `MODULES` and rebuild it.
+4. Replace the adapter JAR in `current/client/mods` and `current/server/mods`, then update `current/mods.lock.json` and `current/files.sha256` together with the updated mod.
+5. Run `release/package_test.py validate`. It rejects a lock that updates a pinned mod while still shipping the old adapter, and names the adapter to rebuild.
+6. Start a client and a dedicated server. For `tick-stalls`, check that a vehicle falls, lands and reloads, and that physics stays idle in dimensions with no vehicle.
+
 The shared KubeJS data overlay registers six cave dimensions under `expedition_caves`. The dimension types and noise settings use data from [Dimensions of Alex's Caves 1.0.0 for NeoForge](https://modrinth.com/mod/dimensions-of-alexs-caves-unofficial-port/version/rhCvAg77) and retain the [upstream MIT notice](alex-caves/overlay/kubejs/data/expedition_caves/license.txt). Biomes and their spawn tables resolve from the installed Alex's Caves mod. For example, `/execute in expedition_caves:magnetic_caves run locate biome alexscaves:magnetic_caves` checks the magnetic cave dimension.
 
 Compile `twilight/tests/TwilightIntegrationProbe.java` as test-only mod `expedition_twilight_integration_probe` against the target loader, Twilight Forest, and the Twilight adapter. In a disposable copy, run `expeditionspecialboss generate`, then save and stop. Set the Naga courtyard frequency to `1e-12` in that copy's config and restart. Run `expeditionspecialboss reopen` to check that the saved courtyard still resolves through native structure search from an unloaded chunk. Each command reports `EXPEDITION_SPECIAL_BOSS_PASS` on success.

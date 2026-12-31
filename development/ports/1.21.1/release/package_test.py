@@ -3,6 +3,7 @@
 
 import argparse
 import hashlib
+import importlib.util
 import json
 from pathlib import Path
 import re
@@ -38,6 +39,19 @@ BETTER_FPS_CONFIG = Path("config/betterfpsdist.json")
 L2_SPAWN_MOD = "expedition-l2-spawn-neoforge-1.0.0.jar"
 CURSE_RULES_MOD = "expedition-curse-rules-neoforge-1.0.1.jar"
 CLIENT_PERFORMANCE_MOD = "expedition-client-performance-neoforge-1.3.0.jar"
+
+
+def check_adapters(side, mods):
+    """Reject a mod update that leaves an adapter built for the previous version."""
+    source = HERE.parent / "world-server/build.py"
+    spec = importlib.util.spec_from_file_location("world_server_build", source)
+    adapters = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(adapters)
+    stale = adapters.stale_adapters({row["filename"] for row in mods})
+    if stale:
+        raise ValueError(f"The {side} lock updates mods that Expedition adapters pin. Update the pinned version in "
+                         "world-server/build.py, recheck the adapter's mixin targets, raise its version and rebuild it: "
+                         + "; ".join(f"{module} ({adapter}) was built for {jar}" for module, adapter, jar in stale))
 
 
 def json_file(path):
@@ -322,6 +336,7 @@ def main():
                 if snapshot.is_file() and (snapshot.stat().st_size != row["bytes"] or
                                            fingerprints(snapshot)["sha256"] != row["sha256"]):
                     raise ValueError(f"The {side} lock must match the checked-in mod: {row['filename']}")
+            check_adapters(side, lock[side]["mods"])
             missing = {*production_overlay.REQUIRED_MODS, L2_SPAWN_MOD, CURSE_RULES_MOD} - {
                 row["filename"] for row in lock[side]["mods"]}
             if missing:

@@ -119,8 +119,31 @@ TICK_STALL_DEPENDENCIES = (
     ("sable", "[2.0.6]", "sable-neoforge-1.21.1-2.0.6.jar"),
     ("teallib", "[1.3.teal]", "teallib-1.3.teal.jar"),
 )
+PINNED_MODS = {
+    **{module: (dependency,) for module, dependency in DEPENDENCIES.items()},
+    "alloy-furnace": ALLOY_DEPENDENCIES,
+    "create-logistics": CREATE_LOGISTICS_DEPENDENCIES,
+    "curse-rules": CURSE_DEPENDENCIES,
+    "guide-tome": GUIDE_DEPENDENCIES,
+    "item-compatibility": ITEM_COMPATIBILITY_DEPENDENCIES,
+    "raids-compat": RAID_DEPENDENCIES,
+    "space": SPACE_DEPENDENCIES,
+    "tick-stalls": TICK_STALL_DEPENDENCIES,
+}
 TWILIGHT_POLICY = HERE.parents[2] / "clients/cmi-expedition/tools/compat/BossDensityPolicy.java"
 TWILIGHT_CONFIG = HERE.parents[2] / "servers/cmi-expedition/deployment/config/expedition-boss-density.json"
+
+
+def adapter_filename(module):
+    modid, version, *_ = MODULES[module]
+    return f"{modid.replace('_', '-')}-neoforge-{version}.jar"
+
+
+def stale_adapters(filenames):
+    """List shipped adapters whose pinned mod JAR is absent, with the JAR each one was built for."""
+    return [(module, adapter_filename(module), jar)
+            for module, dependencies in PINNED_MODS.items() if adapter_filename(module) in filenames
+            for _, _, jar in dependencies if jar not in filenames]
 
 
 def classpath(server):
@@ -141,7 +164,7 @@ def build(module, java, cp, output, mods, space_proof=False):
         "backup-retention", "block-catalog", "guide-tome", "island-rail", "item-compatibility",
         "motion-guard", "teleport"
     } else "BOTH"
-    filename = f"{modid.replace('_', '-')}-neoforge-{version}.jar"
+    filename = adapter_filename(module)
     sources = sorted((HERE / module / "src").rglob("*.java"))
     if module == "alloy-furnace":
         cp += os.pathsep + os.pathsep.join(str(mods / jar) for _, _, jar in ALLOY_DEPENDENCIES)
