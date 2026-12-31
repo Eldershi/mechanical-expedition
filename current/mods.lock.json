@@ -8113,11 +8113,11 @@
         "sha512": "647b35fe1e86a50a9070831648c4a156c07d436e74206d3e784a507263e8197cf09f455713a6c8f1e1ede521632dec8b60653f001ac40629db3b896e27255773"
       },
       {
-        "filename": "expedition-client-performance-neoforge-1.3.0.jar",
-        "bytes": 10293,
-        "sha1": "0eedac945bc1246f51338481cba8ed780f9fb175",
-        "sha256": "2c98ebe35c33f96cfacd670520704e034be1424009bf9abc416bb26764b80221",
-        "sha512": "7d931aeddb4d22772d72afeb3f651627f23b4e18990a81c3f968bcf21c7a1613b4c1de91215f88ec3e3386ce9c1e36318a4f076f8fd3c689ecd31a6dc47c1000"
+        "filename": "expedition-client-performance-neoforge-1.3.1.jar",
+        "bytes": 11109,
+        "sha1": "abf109d5a11c0d5421d92e553185838617a173dd",
+        "sha256": "5271021e0b8d3ffd46edd23bac7f821ac7a7e52356283259a10d633d1773f9d8",
+        "sha512": "ba3f240271fef5c707a5f17c3b58ae64d9ac3f88e610eb025fa7e9556eb187fc2198bda84f88b950f67ffc34b1e38b04c750fcc0c765eb960d91fc174373ec54"
       },
       {
         "filename": "expedition-create-logistics-neoforge-1.0.0.jar",

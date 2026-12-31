@@ -38,7 +38,7 @@ MECHANISM_TEXTURES = Path("kubejs/assets/cmi/textures/item/mechanism")
 BETTER_FPS_CONFIG = Path("config/betterfpsdist.json")
 L2_SPAWN_MOD = "expedition-l2-spawn-neoforge-1.0.0.jar"
 CURSE_RULES_MOD = "expedition-curse-rules-neoforge-1.0.1.jar"
-CLIENT_PERFORMANCE_MOD = "expedition-client-performance-neoforge-1.3.0.jar"
+CLIENT_PERFORMANCE_MOD = "expedition-client-performance-neoforge-1.3.1.jar"
 
 
 def check_adapters(side, mods):

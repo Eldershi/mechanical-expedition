@@ -36,8 +36,8 @@
     "build": "client/build.py"
   },
   "expedition-client-performance-1.0.0.jar": {
-    "filename": "expedition-client-performance-neoforge-1.3.0.jar",
-    "sha256": "2c98ebe35c33f96cfacd670520704e034be1424009bf9abc416bb26764b80221",
+    "filename": "expedition-client-performance-neoforge-1.3.1.jar",
+    "sha256": "5271021e0b8d3ffd46edd23bac7f821ac7a7e52356283259a10d633d1773f9d8",
     "side": "CLIENT",
     "build": "client/build.py"
   },
